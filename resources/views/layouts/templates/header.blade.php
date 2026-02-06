@@ -1,0 +1,83 @@
+<!-- Top Navbar -->
+<div class=" border-bottom" style="background-color: #005399">
+    <div class="container-fluid container-xl d-flex align-items-center justify-content-between py-3">
+
+        <!-- Logo (Left) -->
+        <a href="{{ route('home') }}" class="d-flex align-items-center text-decoration-none">
+            <img src="{{ asset('templates/assets/img/logo/logo.png') }}" alt="Logo" height="40">
+        </a>
+
+        <!-- Buttons (Right) -->
+        <div class="d-flex align-items-center gap-2">
+            <a href="{{ url('/login') }}" class="btn btn-success btn-sm">
+                LMS
+            </a>
+            <a href="{{ url('/register') }}" class="btn btn-success btn-sm">
+                Library
+            </a>
+        </div>
+
+    </div>
+</div>
+
+<header id="header" class="header sticky-top bg-white">
+    <div class="container-fluid container-xl d-flex align-items-center position-relative">
+
+        <!-- Navigation Center -->
+        <nav id="navmenu" class="navmenu mx-auto">
+            <ul class="d-flex align-items-center justify-content-center list-unstyled mb-0 gap-2">
+
+                <li><a href="{{ route('home') }}" class="active">Home</a></li>
+
+                <li class="dropdown">
+                    <a href="#" class="d-flex align-items-center">
+                        <span>About</span>
+                        <i class="bi bi-chevron-down ms-1 toggle-dropdown"></i>
+                    </a>
+                    <ul class="dropdown-menu position-absolute">
+                        <li><a class="dropdown-item" href="{{ route('about.us') }}">About Us</a></li>
+                        <li><a class="dropdown-item" href="admissions.html">Faculty</a></li>
+                        <li><a class="dropdown-item" href="academics.html">Management</a></li>
+                        <li><a class="dropdown-item" href="academics.html">Our Partners</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="students-life.html">Admissions</a></li>
+
+                <li class="dropdown">
+                    <a href="#" class="d-flex align-items-center">
+                        <span>Programs</span>
+                        <i class="bi bi-chevron-down ms-1 toggle-dropdown"></i>
+                    </a>
+                    <ul class="dropdown-menu position-absolute">
+                        <li><a class="dropdown-item" href="news-details.html">Graduate Certificate</a></li>
+                        <li><a class="dropdown-item" href="event-details.html">Masters of Arts</a></li>
+                        <li><a class="dropdown-item" href="privacy.html">Professional Doctorate-DHL</a></li>
+                        <li><a class="dropdown-item" href="terms-of-service.html">Fellowship</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="contact.html">Research & Publication</a></li>
+
+                <li class="dropdown">
+                    <a href="#" class="d-flex align-items-center">
+                        <span>CMP</span>
+                        <i class="bi bi-chevron-down ms-1 toggle-dropdown"></i>
+                    </a>
+                    <ul class="dropdown-menu position-absolute">
+                        <li><a class="dropdown-item" href="news-details.html">Professional Development Training</a></li>
+                        <li><a class="dropdown-item" href="news-details.html">Webinar Training Program</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="contact.html">Alumni</a></li>
+
+            </ul>
+
+            <!-- Mobile Toggle -->
+            <i class="mobile-nav-toggle d-xl-none bi bi-list ms-3"></i>
+        </nav>
+
+    </div>
+</header>
+
