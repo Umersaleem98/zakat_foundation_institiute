@@ -21,7 +21,7 @@
 
 /* Global Colors - The following color variables are used throughout the website. Updating them here will change the color scheme of the entire website */
 :root { 
-  --background-color: #f1f5f7; /* Background color for the entire website, including individual sections */
+  --background-color: #fff; /* Background color for the entire website, including individual sections */
   --default-color: #010608; /* Default color used for the majority of the text content across the entire website */
   --heading-color: #011e2c; /* Color for headings, subheadings and title throughout the website */
   --accent-color: #04415f; /* Accent color that represents your brand on the website. It's used for buttons, links, and other elements that need to stand out */
@@ -29,6 +29,7 @@
   --contrast-color: #ffffff; /* Contrast color for text, ensuring readability against backgrounds of accent, heading, or default colors. */
  --primary-color: #005399;
     --secondary-color: #81B294;
+    --master-color: #0E1624;
 
 }
 
@@ -447,7 +448,7 @@ h6 {
 --------------------------------------------------------------*/
 .footer {
   color: var(--default-color);
-  background-color: var(--background-color);
+  background-color: var(--master-color);
   font-size: 14px;
   position: relative;
 }

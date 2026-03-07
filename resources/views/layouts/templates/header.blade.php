@@ -36,13 +36,13 @@
                     </a>
                     <ul class="dropdown-menu position-absolute">
                         <li><a class="dropdown-item" href="{{ route('about.us') }}">About Us</a></li>
-                        <li><a class="dropdown-item" href="admissions.html">Faculty</a></li>
-                        <li><a class="dropdown-item" href="academics.html">Management</a></li>
+                        <li><a class="dropdown-item" href="{{ route('faculty') }}">Faculty</a></li>
+                        {{-- <li><a class="dropdown-item" href="{{ route('management') }}">Management</a></li> --}}
                         <li><a class="dropdown-item" href="academics.html">Our Partners</a></li>
                     </ul>
                 </li>
 
-                <li><a href="students-life.html">Admissions</a></li>
+                <li><a href="{{ route('admission') }}">Admissions</a></li>
 
                 <li class="dropdown">
                     <a href="#" class="d-flex align-items-center">
@@ -50,14 +50,14 @@
                         <i class="bi bi-chevron-down ms-1 toggle-dropdown"></i>
                     </a>
                     <ul class="dropdown-menu position-absolute">
-                        <li><a class="dropdown-item" href="news-details.html">Graduate Certificate</a></li>
-                        <li><a class="dropdown-item" href="event-details.html">Masters of Arts</a></li>
-                        <li><a class="dropdown-item" href="privacy.html">Professional Doctorate-DHL</a></li>
-                        <li><a class="dropdown-item" href="terms-of-service.html">Fellowship</a></li>
+                        <li><a class="dropdown-item" href="{{ route('graducate.certificate') }}">Graduate Certificate</a></li>
+                        <li><a class="dropdown-item" href="{{ route('master-of-arts') }}">Masters of Arts</a></li>
+                        <li><a class="dropdown-item" href="{{ route('Professional-Doctorate') }}">Professional Doctorate-DHL</a></li>
+                        <li><a class="dropdown-item" href="{{ route('fellowshp') }}">Fellowship</a></li>
                     </ul>
                 </li>
 
-                <li><a href="contact.html">Research & Publication</a></li>
+                <li><a href="{{ route('research.and.publication') }}">Research & Publication</a></li>
 
                 <li class="dropdown">
                     <a href="#" class="d-flex align-items-center">
@@ -65,12 +65,12 @@
                         <i class="bi bi-chevron-down ms-1 toggle-dropdown"></i>
                     </a>
                     <ul class="dropdown-menu position-absolute">
-                        <li><a class="dropdown-item" href="news-details.html">Professional Development Training</a></li>
-                        <li><a class="dropdown-item" href="news-details.html">Webinar Training Program</a></li>
+                        <li><a class="dropdown-item" href="{{ route('professional.developement') }}">Professional Development Training</a></li>
+                        <li><a class="dropdown-item" href="{{ route('webinar.training') }}">Webinar Training Program</a></li>
                     </ul>
                 </li>
 
-                <li><a href="contact.html">Alumni</a></li>
+                <li><a href="{{ route('alumni') }}">Alumni</a></li>
 
             </ul>
 

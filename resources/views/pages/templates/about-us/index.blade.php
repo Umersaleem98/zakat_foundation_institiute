@@ -21,7 +21,7 @@
     </div><!-- End Page Title -->
 
     <!-- History Section -->
-    <section id="history" class="history section">
+    <section id="history" class="">
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
 
