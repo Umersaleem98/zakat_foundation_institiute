@@ -1,27 +1,42 @@
 <!-- Top Navbar -->
-<div class=" border-bottom" style="background-color: #005399">
-    <div class="container-fluid container-xl d-flex align-items-center justify-content-between py-3">
+<div class="border-bottom" style="background-color:#81B294">
+    <div class="container-fluid container-xl d-flex align-items-center justify-content-between p-2">
 
-        <!-- Logo (Left) -->
-        <a href="{{ route('home') }}" class="d-flex align-items-center text-decoration-none">
-            <img src="{{ asset('templates/assets/img/logo/logo.png') }}" alt="Logo" height="40">
-        </a>
+        <!-- Contact Info (Left) -->
+        <div class="d-flex align-items-center text-light">
+
+            <span class="d-flex align-items-center me-3">
+                <i class="bi bi-telephone-fill me-2"></i>
+                +1 317 223 8973
+            </span>
+
+            <span class="d-flex align-items-center">
+                <i class="bi bi-envelope-fill me-2"></i>
+                Info@zfinstitute.com
+            </span>
+
+        </div>
 
         <!-- Buttons (Right) -->
         <div class="d-flex align-items-center gap-2">
+
             <a href="{{ url('/login') }}" class="btn btn-success btn-sm">
                 LMS
             </a>
+
             <a href="{{ url('/register') }}" class="btn btn-success btn-sm">
                 Library
             </a>
+
         </div>
 
     </div>
 </div>
 
-<header id="header" class="header sticky-top bg-white">
-    <div class="container-fluid container-xl d-flex align-items-center position-relative">
+<header id="header" class="header sticky-top" style="background-color:#005399;">
+    <div class="container-fluid container-xl d-flex align-items-center position-relative" style="background-color:#005399;">
+
+        <a href="{{ route('home') }}" class="d-flex align-items-center text-decoration-none"> <img src="{{ asset('templates/assets/img/logo/logo.png') }}" alt="Logo" height="45"> </a>
 
         <!-- Navigation Center -->
         <nav id="navmenu" class="navmenu mx-auto">

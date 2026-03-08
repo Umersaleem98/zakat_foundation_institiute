@@ -5,22 +5,20 @@
 
       <!-- About -->
       <div class="col-lg-4 col-md-6 footer-about">
-        <a href="index.html" class="logo d-flex align-items-center text-decoration-none">
-          <span class="sitename fw-bold" style="color:#81B294;">College</span>
-        </a>
+               <a href="{{ route('home') }}" class="d-flex align-items-center text-decoration-none"> <img src="{{ asset('templates/assets/img/logo/logo.png') }}" alt="Logo" height="45"> </a>
 
         <div class="footer-contact pt-3">
-          <p class="text-light">A108 Adam Street</p>
-          <p class="text-light">New York, NY 535022</p>
+          <p class="text-light">2498 Perry Crossing Way, </p>
+          <p class="text-light">Suite 240, IN, 46168</p>
 
           <p class="mt-3 text-light">
             <strong>Phone:</strong>
-            <span>+1 5589 55488 55</span>
+            <span>+1 317 223 8973</span>
           </p>
 
           <p class="text-light">
             <strong>Email:</strong>
-            <span>info@example.com</span>
+            <span>Info@zfinstitute.com</span>
           </p>
         </div>
 

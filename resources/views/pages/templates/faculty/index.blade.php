@@ -1,232 +1,222 @@
-
 @include('layouts.templates.head')
+
 <body class="index-page">
+
     @include('layouts.templates.header')
 
+    <main class="main">
 
-  <main class="main">
+        <!-- Page Title -->
+        <div class="page-title light-background">
+            <div class="container d-lg-flex justify-content-between align-items-center">
+                <h1 class="mb-2 mb-lg-0">Faculty Staff</h1>
 
- <!-- Page Title -->
-    <div class="page-title light-background">
-      <div class="container d-lg-flex justify-content-between align-items-center">
-        <h1 class="mb-2 mb-lg-0">Faculty Staff</h1>
-        <nav class="breadcrumbs">
-          <ol>
-            <li><a href="index.html">Home</a></li>
-            <li class="current">Faculty Staff</li>
-          </ol>
-        </nav>
-      </div>
-    </div><!-- End Page Title -->
+                <nav class="breadcrumbs">
+                    <ol>
+                        <li><a href="{{ route('home') }}">Home</a></li>
+                        <li class="current">Faculty Staff</li>
+                    </ol>
+                </nav>
 
-    <!-- Faculty  Staff Section -->
-    <section id="faculty--staff" class="faculty--staff section">
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row mb-5">
-          <div class="col-lg-8 mx-auto">
-            <div class="faculty-search">
-              <div class="input-group">
-                <input type="text" class="form-control" placeholder="Search faculty by name, department or research area...">
-                <button class="search-btn" type="button">
-                  <i class="bi bi-search"></i>
-                </button>
-              </div>
-              <div class="search-filters mt-3 d-flex flex-wrap">
-                <div class="filter-item active">All</div>
-                <div class="filter-item">Professors</div>
-                <div class="filter-item">Associate Professors</div>
-                <div class="filter-item">Assistant Professors</div>
-                <div class="filter-item">Staff</div>  
-              </div>
             </div>
-          </div>
         </div>
 
-        <div class="faculty-grid">
-          <div class="row g-4">
-            <!-- Faculty Member 1 -->
-            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-              <div class="faculty-card">
-                <div class="faculty-image">
-                  <img src="templates/assets/img/person/person-m-3.webp" class="img-fluid" alt="Faculty Member">
-                  <div class="social-links">
-                    <a href="#"><i class="bi bi-twitter"></i></a>
-                    <a href="#"><i class="bi bi-linkedin"></i></a>
-                    <a href="#"><i class="bi bi-envelope"></i></a>
-                  </div>
-                </div>
-                <div class="faculty-info">
-                  <h3>Dr. Thomas Reynolds</h3>
-                  <p class="position">Professor of Computer Science</p>
-                  <div class="department">School of Computing</div>
-                  <div class="research-tags">
-                    <span>Artificial Intelligence</span>
-                    <span>Machine Learning</span>
-                    <span>Neural Networks</span>
-                  </div>
-                  <a href="#" class="profile-link">View Profile</a>
-                </div>
-              </div>
-            </div><!-- End Faculty Member -->
 
-            <!-- Faculty Member 2 -->
-            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-              <div class="faculty-card">
-                <div class="faculty-image">
-                  <img src="templates/assets/img/person/person-f-5.webp" class="img-fluid" alt="Faculty Member">
-                  <div class="social-links">
-                    <a href="#"><i class="bi bi-twitter"></i></a>
-                    <a href="#"><i class="bi bi-linkedin"></i></a>
-                    <a href="#"><i class="bi bi-envelope"></i></a>
-                  </div>
-                </div>
-                <div class="faculty-info">
-                  <h3>Dr. Sarah Johnson</h3>
-                  <p class="position">Associate Professor of Biology</p>
-                  <div class="department">Department of Life Sciences</div>
-                  <div class="research-tags">
-                    <span>Molecular Biology</span>
-                    <span>Genetics</span>
-                    <span>Biotechnology</span>
-                  </div>
-                  <a href="#" class="profile-link">View Profile</a>
-                </div>
-              </div>
-            </div><!-- End Faculty Member -->
+        <!-- Faculty Section -->
+        <section id="faculty--staff" class="faculty--staff section">
 
-            <!-- Faculty Member 3 -->
-            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
-              <div class="faculty-card">
-                <div class="faculty-image">
-                  <img src="templates/assets/img/person/person-m-7.webp" class="img-fluid" alt="Faculty Member">
-                  <div class="social-links">
-                    <a href="#"><i class="bi bi-twitter"></i></a>
-                    <a href="#"><i class="bi bi-linkedin"></i></a>
-                    <a href="#"><i class="bi bi-envelope"></i></a>
-                  </div>
-                </div>
-                <div class="faculty-info">
-                  <h3>Dr. Michael Chen</h3>
-                  <p class="position">Assistant Professor of Physics</p>
-                  <div class="department">Department of Physical Sciences</div>
-                  <div class="research-tags">
-                    <span>Quantum Mechanics</span>
-                    <span>Particle Physics</span>
-                    <span>Astrophysics</span>
-                  </div>
-                  <a href="#" class="profile-link">View Profile</a>
-                </div>
-              </div>
-            </div><!-- End Faculty Member -->
+            <div class="container">
 
-            <!-- Faculty Member 4 -->
-            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-              <div class="faculty-card">
-                <div class="faculty-image">
-                  <img src="templates/assets/img/person/person-f-8.webp" class="img-fluid" alt="Faculty Member">
-                  <div class="social-links">
-                    <a href="#"><i class="bi bi-twitter"></i></a>
-                    <a href="#"><i class="bi bi-linkedin"></i></a>
-                    <a href="#"><i class="bi bi-envelope"></i></a>
-                  </div>
-                </div>
-                <div class="faculty-info">
-                  <h3>Dr. Elizabeth Parker</h3>
-                  <p class="position">Professor of Literature</p>
-                  <div class="department">College of Humanities</div>
-                  <div class="research-tags">
-                    <span>Modern Literature</span>
-                    <span>Critical Theory</span>
-                    <span>Creative Writing</span>
-                  </div>
-                  <a href="#" class="profile-link">View Profile</a>
-                </div>
-              </div>
-            </div><!-- End Faculty Member -->
+                <!-- FILTER TABS -->
+                <div class="row mb-5">
+                    <div class="col-lg-8 mx-auto">
 
-            <!-- Faculty Member 5 -->
-            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-              <div class="faculty-card">
-                <div class="faculty-image">
-                  <img src="templates/assets/img/person/person-m-11.webp" class="img-fluid" alt="Faculty Member">
-                  <div class="social-links">
-                    <a href="#"><i class="bi bi-twitter"></i></a>
-                    <a href="#"><i class="bi bi-linkedin"></i></a>
-                    <a href="#"><i class="bi bi-envelope"></i></a>
-                  </div>
-                </div>
-                <div class="faculty-info">
-                  <h3>Dr. Robert Williams</h3>
-                  <p class="position">Associate Professor of Economics</p>
-                  <div class="department">Business School</div>
-                  <div class="research-tags">
-                    <span>Macroeconomics</span>
-                    <span>International Trade</span>
-                    <span>Economic Policy</span>
-                  </div>
-                  <a href="#" class="profile-link">View Profile</a>
-                </div>
-              </div>
-            </div><!-- End Faculty Member -->
+                        <div class="faculty-search">
 
-            <!-- Faculty Member 6 -->
-            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
-              <div class="faculty-card">
-                <div class="faculty-image">
-                  <img src="templates/assets/img/person/person-f-12.webp" class="img-fluid" alt="Faculty Member">
-                  <div class="social-links">
-                    <a href="#"><i class="bi bi-twitter"></i></a>
-                    <a href="#"><i class="bi bi-linkedin"></i></a>
-                    <a href="#"><i class="bi bi-envelope"></i></a>
-                  </div>
+                            <div class="search-filters mt-3 d-flex justify-content-center flex-wrap gap-2">
+
+                                <button class="filter-btn active btn btn-outline-primary btn-sm" data-filter="all">
+                                    All
+                                </button>
+
+                                <button class="filter-btn btn btn-outline-primary btn-sm" data-filter="faculty">
+                                    Faculty
+                                </button>
+
+                                <button class="filter-btn btn btn-outline-primary btn-sm" data-filter="management">
+                                    Management
+                                </button>
+
+                            </div>
+
+                        </div>
+                    </div>
                 </div>
-                <div class="faculty-info">
-                  <h3>Dr. Jennifer Lopez</h3>
-                  <p class="position">Assistant Professor of Psychology</p>
-                  <div class="department">Department of Behavioral Sciences</div>
-                  <div class="research-tags">
-                    <span>Cognitive Psychology</span>
-                    <span>Child Development</span>
-                    <span>Behavioral Studies</span>
-                  </div>
-                  <a href="#" class="profile-link">View Profile</a>
+
+
+                <!-- GRID -->
+                <div class="faculty-grid">
+                    <div class="row g-4">
+
+                        @foreach ($teams as $team)
+                            <div class="col-lg-4 col-md-6 team-item" data-category="{{ $team->status }}">
+
+                                <div class="faculty-card team-popup" data-name="{{ $team->name }}"
+                                    data-designation="{{ $team->designation }}"
+                                    data-description="{{ $team->description }}" data-email="{{ $team->email }}"
+                                    data-phone="{{ $team->phone }}" data-linkedin="{{ $team->linkedin }}"
+                                    data-photo="{{ asset('storage/' . $team->profile_photo) }}" data-bs-toggle="modal"
+                                    data-bs-target="#teamModal">
+
+                                    <div class="faculty-image">
+
+                                        <img src="{{ asset('storage/' . $team->profile_photo) }}" class="img-fluid"
+                                            alt="{{ $team->name }}">
+
+                                    </div>
+
+                                    <div class="faculty-info">
+
+                                        <h3>{{ $team->name }}</h3>
+
+                                        <p class="position">
+                                            {{ $team->designation }}
+                                        </p>
+
+                                        <div class="department">
+                                            {{ Str::limit($team->description, 80) }}
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        @endforeach
+
+                    </div>
                 </div>
-              </div>
-            </div><!-- End Faculty Member -->
-          </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PROFILE MODAL -->
+
+    <div class="modal fade" id="teamModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalName"></h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <div class="row">
+
+                        <div class="col-md-4 text-center">
+                            <img id="modalPhoto" class="img-fluid rounded mb-3">
+                        </div>
+
+                        <div class="col-md-8">
+
+                            <h5 id="modalDesignation"></h5>
+
+                            <p id="modalDescription"></p>
+
+                            <hr>
+
+                            <p>
+                                <strong>Email:</strong>
+                                <a id="modalEmail"></a>
+                            </p>
+
+                            <p>
+                                <strong>Phone:</strong>
+                                <span id="modalPhone"></span>
+                            </p>
+
+                            <p>
+                                <strong>LinkedIn:</strong>
+                                <a id="modalLinkedin" target="_blank">View Profile</a>
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
         </div>
+    </div>
 
-        <div class="pagination-container mt-5 d-flex justify-content-center" data-aos="fade-up">
-          <nav aria-label="Faculty pagination">
-            <ul class="pagination">
-              <li class="page-item disabled">
-                <a class="page-link" href="#" aria-label="Previous">
-                  <i class="bi bi-chevron-left"></i>
-                </a>
-              </li>
-              <li class="page-item active"><a class="page-link" href="#">1</a></li>
-              <li class="page-item"><a class="page-link" href="#">2</a></li>
-              <li class="page-item"><a class="page-link" href="#">3</a></li>
-              <li class="page-item">
-                <a class="page-link" href="#" aria-label="Next">
-                  <i class="bi bi-chevron-right"></i>
-                </a>
-              </li>
-            </ul>
-          </nav>
-        </div>
 
-      </div>
+    @include('layouts.templates.footer')
+    @include('layouts.templates.script')
 
-    </section><!-- /Faculty  Staff Section -->
 
-   
+    <!-- FILTER SCRIPT -->
 
-  </main>
+    <script>
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const items = document.querySelectorAll('.team-item');
 
- 
+        filterButtons.forEach(button => {
 
-@include('layouts.templates.footer')
-@include('layouts.templates.script')
+            button.addEventListener('click', () => {
+
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+
+                let filter = button.getAttribute('data-filter');
+
+                items.forEach(item => {
+
+                    if (filter === 'all' || item.dataset.category === filter) {
+                        item.style.display = "block";
+                    } else {
+                        item.style.display = "none";
+                    }
+
+                });
+
+            });
+
+        });
+    </script>
+
+
+    <!-- MODAL SCRIPT -->
+
+    <script>
+        const teamCards = document.querySelectorAll('.team-popup');
+
+        teamCards.forEach(card => {
+
+            card.addEventListener('click', function() {
+
+                document.getElementById('modalName').innerText = this.dataset.name;
+                document.getElementById('modalDesignation').innerText = this.dataset.designation;
+                document.getElementById('modalDescription').innerText = this.dataset.description;
+
+                document.getElementById('modalPhoto').src = this.dataset.photo;
+
+                document.getElementById('modalEmail').innerText = this.dataset.email;
+                document.getElementById('modalEmail').href = "mailto:" + this.dataset.email;
+
+                document.getElementById('modalPhone').innerText = this.dataset.phone;
+
+                document.getElementById('modalLinkedin').href = this.dataset.linkedin;
+
+            });
+
+        });
+    </script>
+
+</body>
