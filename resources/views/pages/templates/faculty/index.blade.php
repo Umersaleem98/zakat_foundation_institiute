@@ -6,95 +6,125 @@
 
     <main class="main">
 
-        <!-- Page Title -->
-        <div class="page-title light-background">
-            <div class="container d-lg-flex justify-content-between align-items-center">
-                <h1 class="mb-2 mb-lg-0">Faculty Staff</h1>
+        <!-- PAGE HEADER BANNER -->
+        <section class="position-relative d-flex align-items-center justify-content-center text-center text-white"
+            style="
+                background: url('{{ asset('templates/img/banners/about us.jpeg') }}') center center/cover no-repeat;
+                height: 300px;
+            ">
 
-                <nav class="breadcrumbs">
-                    <ol>
-                        <li><a href="{{ route('home') }}">Home</a></li>
-                        <li class="current">Faculty Staff</li>
-                    </ol>
-                </nav>
-
+            <div class="position-absolute top-0 start-0 w-100 h-100"
+                style="background: rgba(0,0,0,0.4);">
             </div>
-        </div>
+
+        </section>
 
 
-        <!-- Faculty Section -->
-        <section id="faculty--staff" class="faculty--staff section">
+
+        <!-- FACULTY SECTION -->
+        <section class="py-5">
 
             <div class="container">
 
-                <!-- FILTER TABS -->
+                <!-- FILTER BUTTONS -->
                 <div class="row mb-5">
-                    <div class="col-lg-8 mx-auto">
 
-                        <div class="faculty-search">
+                    <div class="col-lg-8 mx-auto text-center">
 
-                            <div class="search-filters mt-3 d-flex justify-content-center flex-wrap gap-2">
+                        <div class="d-flex justify-content-center flex-wrap gap-2">
 
-                                <button class="filter-btn active btn btn-outline-primary btn-sm" data-filter="all">
-                                    All
-                                </button>
+                            <button class="filter-btn btn btn-primary rounded-pill px-4 active"
+                                data-filter="faculty">
+                                Faculty
+                            </button>
 
-                                <button class="filter-btn btn btn-outline-primary btn-sm" data-filter="faculty">
-                                    Faculty
-                                </button>
-
-                                <button class="filter-btn btn btn-outline-primary btn-sm" data-filter="management">
-                                    Management
-                                </button>
-
-                            </div>
+                            <button class="filter-btn btn btn-outline-primary rounded-pill px-4"
+                                data-filter="management">
+                                Management
+                            </button>
 
                         </div>
+
                     </div>
+
                 </div>
 
 
-                <!-- GRID -->
-                <div class="faculty-grid">
-                    <div class="row g-4">
 
-                        @foreach ($teams as $team)
-                            <div class="col-lg-4 col-md-6 team-item" data-category="{{ $team->status }}">
+                <!-- TEAM GRID -->
+                <div class="row g-4">
 
-                                <div class="faculty-card team-popup" data-name="{{ $team->name }}"
-                                    data-designation="{{ $team->designation }}"
-                                    data-description="{{ $team->description }}" data-email="{{ $team->email }}"
-                                    data-phone="{{ $team->phone }}" data-linkedin="{{ $team->linkedin }}"
-                                    data-photo="{{ asset('storage/' . $team->profile_photo) }}" data-bs-toggle="modal"
-                                    data-bs-target="#teamModal">
+                    @foreach ($teams as $team)
 
-                                    <div class="faculty-image">
+                        @php
+                            $profileImage = $team->profile_photo
+                                ? asset('templates/assets/img/teams/' . $team->profile_photo)
+                                : asset('templates/assets/img/profiles/dummy.png');
+                        @endphp
 
-                                        <img src="{{ asset('storage/' . $team->profile_photo) }}" class="img-fluid"
-                                            alt="{{ $team->name }}">
+                        <div class="col-lg-4 col-md-6 team-item"
+                            data-category="{{ strtolower($team->status) }}">
 
-                                    </div>
+                            <div class="card border-0 shadow-sm rounded-4 h-100 overflow-hidden team-card">
 
-                                    <div class="faculty-info">
+                                <!-- IMAGE -->
+                                <div class="overflow-hidden">
 
-                                        <h3>{{ $team->name }}</h3>
+                                    <img
+                                        src="{{ $profileImage }}"
+                                        alt="{{ $team->name }}"
+                                        class="card-img-top img-fluid team-image"
+                                        onerror="this.onerror=null;this.src='{{ asset('templates/img/teams/default.jpg') }}';"
+                                    >
 
-                                        <p class="position">
-                                            {{ $team->designation }}
-                                        </p>
+                                </div>
 
-                                        <div class="department">
-                                            {{ Str::limit($team->description, 80) }}
-                                        </div>
+
+
+                                <!-- BODY -->
+                                <div class="card-body text-center d-flex flex-column">
+
+                                    <h4 class="text-primary mb-2">
+                                        {{ $team->name }}
+                                    </h4>
+
+                                    <p class="text-primary fw-semibold mb-4">
+                                        {{ $team->designation }}
+                                    </p>
+
+
+
+                                    <!-- BUTTON -->
+                                    <div class="mt-auto">
+
+                                        <button class="btn btn-primary rounded-pill px-4 view-profile-btn"
+
+                                            data-name="{{ $team->name }}"
+                                            data-designation="{{ $team->designation }}"
+                                            data-description="{{ $team->description }}"
+                                            data-email="{{ $team->email }}"
+                                            data-phone="{{ $team->phone }}"
+                                            data-linkedin="{{ $team->linkedin }}"
+
+                                            data-photo="{{ $profileImage }}"
+
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#teamModal">
+
+                                            View Profile
+
+                                        </button>
 
                                     </div>
 
                                 </div>
 
                             </div>
-                        @endforeach
 
-                    </div>
+                        </div>
+
+                    @endforeach
+
                 </div>
 
             </div>
@@ -104,47 +134,64 @@
     </main>
 
 
+
     <!-- PROFILE MODAL -->
-
     <div class="modal fade" id="teamModal" tabindex="-1">
-        <div class="modal-dialog modal-lg modal-dialog-centered">
-            <div class="modal-content">
 
-                <div class="modal-header">
-                    <h5 class="modal-title" id="modalName"></h5>
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+
+            <div class="modal-content border-0 rounded-4 shadow">
+
+                <div class="modal-header border-0 pb-0">
+
+                    <h3 class="modal-title text-primary" id="modalName"></h3>
+
                     <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+
                 </div>
 
-                <div class="modal-body">
 
-                    <div class="row">
+
+                <div class="modal-body p-4">
+
+                    <div class="row align-items-center g-4">
 
                         <div class="col-md-4 text-center">
-                            <img id="modalPhoto" class="img-fluid rounded mb-3">
+
+                            <img id="modalPhoto"
+                                class="img-fluid rounded-4 shadow-sm modal-image"
+                                onerror="this.onerror=null;this.src='{{ asset('templates/img/teams/default.jpg') }}';">
+
                         </div>
+
+
 
                         <div class="col-md-8">
 
-                            <h5 id="modalDesignation"></h5>
+                            <h4 id="modalDesignation" class="text-primary mb-3"></h4>
 
-                            <p id="modalDescription"></p>
+                            <p id="modalDescription" class="text-muted mb-4"></p>
 
-                            <hr>
+                            <div class="border-top pt-3">
 
-                            <p>
-                                <strong>Email:</strong>
-                                <a id="modalEmail"></a>
-                            </p>
+                                <p class="mb-3">
+                                    <strong>Email:</strong><br>
+                                    <a id="modalEmail" class="text-decoration-none"></a>
+                                </p>
 
-                            <p>
-                                <strong>Phone:</strong>
-                                <span id="modalPhone"></span>
-                            </p>
+                                <p class="mb-3">
+                                    <strong>Phone:</strong><br>
+                                    <span id="modalPhone"></span>
+                                </p>
 
-                            <p>
-                                <strong>LinkedIn:</strong>
-                                <a id="modalLinkedin" target="_blank">View Profile</a>
-                            </p>
+                                <p class="mb-0">
+                                    <strong>LinkedIn:</strong><br>
+                                    <a id="modalLinkedin" target="_blank" class="text-decoration-none">
+                                        View Profile
+                                    </a>
+                                </p>
+
+                            </div>
 
                         </div>
 
@@ -153,16 +200,48 @@
                 </div>
 
             </div>
+
         </div>
+
     </div>
+
 
 
     @include('layouts.templates.footer')
     @include('layouts.templates.script')
 
 
-    <!-- FILTER SCRIPT -->
 
+    <!-- CSS -->
+    <style>
+        .team-image {
+            height: 320px;
+            object-fit: cover;
+            transition: 0.4s ease;
+        }
+
+        .team-card {
+            transition: 0.3s ease;
+        }
+
+        .team-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .team-card:hover .team-image {
+            transform: scale(1.05);
+        }
+
+        .modal-image {
+            height: 320px;
+            width: 100%;
+            object-fit: cover;
+        }
+    </style>
+
+
+
+    <!-- FILTER SCRIPT -->
     <script>
         const filterButtons = document.querySelectorAll('.filter-btn');
         const items = document.querySelectorAll('.team-item');
@@ -171,19 +250,18 @@
 
             button.addEventListener('click', () => {
 
-                filterButtons.forEach(btn => btn.classList.remove('active'));
-                button.classList.add('active');
+                filterButtons.forEach(btn => {
+                    btn.classList.remove('btn-primary', 'active');
+                    btn.classList.add('btn-outline-primary');
+                });
 
-                let filter = button.getAttribute('data-filter');
+                button.classList.add('btn-primary', 'active');
+                button.classList.remove('btn-outline-primary');
+
+                const filter = button.getAttribute('data-filter');
 
                 items.forEach(item => {
-
-                    if (filter === 'all' || item.dataset.category === filter) {
-                        item.style.display = "block";
-                    } else {
-                        item.style.display = "none";
-                    }
-
+                    item.style.display = (item.dataset.category === filter) ? 'block' : 'none';
                 });
 
             });
@@ -192,26 +270,24 @@
     </script>
 
 
+
     <!-- MODAL SCRIPT -->
-
     <script>
-        const teamCards = document.querySelectorAll('.team-popup');
+        const profileButtons = document.querySelectorAll('.view-profile-btn');
 
-        teamCards.forEach(card => {
+        profileButtons.forEach(button => {
 
-            card.addEventListener('click', function() {
+            button.addEventListener('click', function() {
 
                 document.getElementById('modalName').innerText = this.dataset.name;
                 document.getElementById('modalDesignation').innerText = this.dataset.designation;
                 document.getElementById('modalDescription').innerText = this.dataset.description;
-
                 document.getElementById('modalPhoto').src = this.dataset.photo;
 
                 document.getElementById('modalEmail').innerText = this.dataset.email;
-                document.getElementById('modalEmail').href = "mailto:" + this.dataset.email;
+                document.getElementById('modalEmail').href = 'mailto:' + this.dataset.email;
 
                 document.getElementById('modalPhone').innerText = this.dataset.phone;
-
                 document.getElementById('modalLinkedin').href = this.dataset.linkedin;
 
             });

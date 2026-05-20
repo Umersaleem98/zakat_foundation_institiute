@@ -1,39 +1,81 @@
-<section id="hero" class="hero section">
-   <div class="hero-wrapper">
-        <div class="container">
-          <div class="row align-items-center">
-            <div class="col-lg-6 hero-content" data-aos="fade-right" data-aos-delay="100">
-              <h1 class="fw-bold">Welcome to ZFI</h1>
-              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas eget lacus id tortor facilisis tincidunt. Donec gravida risus at sollicitudin luctus.</p>
-              <div class="stats-row">
-                <div class="stat-item">
-                  <span class="stat-number">96%</span>
-                  <span class="stat-label">Employment Rate</span>
+<!-- Carousel Start -->
+<div class="container-fluid p-0 mb-5">
+    <div class="owl-carousel header-carousel position-relative">
+
+        <!-- Slide 1 -->
+        <div class="owl-carousel-item position-relative">
+            <img class="img-fluid"
+                 src="{{ asset('templates/img/banners/Banner.jpeg') }}"
+                 alt="Banner">
+
+            <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center"
+                 style="background: rgba(24, 29, 56, .7);">
+
+                <div class="container">
+                    <div class="row justify-content-start">
+                        <div class="col-sm-10 col-lg-8">
+
+                            <h5 class="text-primary text-uppercase mb-3 animated slideInDown">
+                                Best Online Courses
+                            </h5>
+
+                            <h1 class="display-3 text-white animated slideInDown">
+                                The Best Online Learning Platform
+                            </h1>
+
+                            <p class="fs-5 text-white mb-4 pb-2">
+                                Vero elitr justo clita lorem. Ipsum dolor at sed stet sit diam no.
+                                Kasd rebum ipsum et diam justo clita et kasd rebum sea sanctus eirmod elitr.
+                            </p>
+
+                            <a href="" class="btn btn-primary py-md-3 px-md-5 me-3 animated slideInLeft">
+                                Read More
+                            </a>
+
+                        </div>
+                    </div>
                 </div>
-                <div class="stat-item">
-                  <span class="stat-number">12:1</span>
-                  <span class="stat-label">Student-Teacher Ratio</span>
-                </div>
-                <div class="stat-item">
-                  <span class="stat-number">50+</span>
-                  <span class="stat-label">Programs</span>
-                </div>
-              </div>
-              <div class="action-buttons">
-                <a href="#" class="btn-primary">Start Your Journey</a>
-                <a href="#" class="btn-secondary">Virtual Tour</a>
-              </div>
+
             </div>
-            <div class="col-lg-6 hero-media" data-aos="zoom-in" data-aos-delay="200">
-              <img src="templates/assets/img/education/showcase-6.webp" alt="Education" class="img-fluid main-image">
-              <div class="image-overlay">
-                <div class="badge-accredited">
-                  <i class="bi bi-patch-check-fill"></i>
-                  <span>Accredited Excellence</span>
-                </div>
-              </div>
-            </div>
-          </div>
         </div>
-      </div>
-</section>
+
+        <!-- Slide 2 -->
+        <div class="owl-carousel-item position-relative">
+            <img class="img-fluid"
+                 src="{{ asset('templates/img/banners/Banner.jpeg') }}"
+                 alt="Banner">
+
+            <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center"
+                 style="background: rgba(24, 29, 56, .7);">
+
+                <div class="container">
+                    <div class="row justify-content-start">
+                        <div class="col-sm-10 col-lg-8">
+
+                            <h5 class="text-primary text-uppercase mb-3 animated slideInDown">
+                                Best Online Courses
+                            </h5>
+
+                            <h1 class="display-3 text-white animated slideInDown">
+                                Get Educated Online From Your Home
+                            </h1>
+
+                            <p class="fs-5 text-white mb-4 pb-2">
+                                Vero elitr justo clita lorem. Ipsum dolor at sed stet sit diam no.
+                                Kasd rebum ipsum et diam justo clita et kasd rebum sea sanctus eirmod elitr.
+                            </p>
+
+                            <a href="" class="btn btn-primary py-md-3 px-md-5 me-3 animated slideInLeft">
+                                Read More
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+<!-- Carousel End -->

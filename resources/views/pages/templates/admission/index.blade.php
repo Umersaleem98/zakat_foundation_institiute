@@ -1,256 +1,838 @@
-
 @include('layouts.templates.head')
+
 <body class="index-page">
+
     @include('layouts.templates.header')
 
+    <main class="main">
 
-  <main class="main">
+        <!-- PAGE HEADER BANNER -->
+        <section class="position-relative d-flex align-items-center justify-content-center text-center text-white overflow-hidden"
+            style="
+                background: linear-gradient(rgba(0,96,140,0.75), rgba(0,96,140,0.75)),
+                url('{{ asset('templates/img/banners/about us.jpeg') }}') center center/cover no-repeat;
+                height: 320px;
+            ">
 
- <!-- Page Title -->
-    <div class="page-title light-background">
-      <div class="container d-lg-flex justify-content-between align-items-center">
-        <h1 class="mb-2 mb-lg-0">Admissions</h1>
-        <nav class="breadcrumbs">
-          <ol>
-            <li><a href="index.html">Home</a></li>
-            <li class="current">Admissions</li>
-          </ol>
-        </nav>
-      </div>
-    </div><!-- End Page Title -->
+            <div class="container position-relative z-2">
 
-    <!-- Admissions Section -->
-    <section id="admissions" class="admissions section">
+                <h1 class="display-4 fw-bold mb-3 animate__animated animate__fadeInDown">
+                    About ZFI
+                </h1>
 
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
+                <p class="lead animate__animated animate__fadeInUp">
+                    Empowering Future Leaders in Philanthropy & Social Impact
+                </p>
 
-        <div class="row gy-4">
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-            <div class="application-steps">
-              <h3 class="section-subtitle">How to Apply</h3>
-              <div class="steps-wrapper">
-                <div class="step-item">
-                  <div class="step-number">01</div>
-                  <div class="step-content">
-                    <h4>Submit Application</h4>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>
-                  </div>
-                </div>
-                <div class="step-item">
-                  <div class="step-number">02</div>
-                  <div class="step-content">
-                    <h4>Send Documents</h4>
-                    <p>Aenean quis feugiat ligula. Duis hendrerit felis id aliquet cursus. Vestibulum vel ipsum eu magna blandit volutpat.</p>
-                  </div>
-                </div>
-                <div class="step-item">
-                  <div class="step-number">03</div>
-                  <div class="step-content">
-                    <h4>Interview Process</h4>
-                    <p>Pellentesque diam tellus, scelerisque quis sodales vel, dignissim eu justo. Mauris dictum felis non arcu ullamcorper.</p>
-                  </div>
-                </div>
-                <div class="step-item">
-                  <div class="step-number">04</div>
-                  <div class="step-content">
-                    <h4>Decision Letter</h4>
-                    <p>Curabitur vulputate tellus sapien, id ultrices libero egestas ac. Sed in vestibulum dui, ac consequat enim.</p>
-                  </div>
-                </div>
-              </div>
             </div>
-          </div>
 
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
-            <div class="requirements-card">
-              <h3 class="section-subtitle">Admission Requirements</h3>
-              <ul class="requirements-list">
-                <li>
-                  <i class="bi bi-check-circle"></i>
-                  <span>Completed Application Form</span>
-                </li>
-                <li>
-                  <i class="bi bi-check-circle"></i>
-                  <span>Official High School Transcripts</span>
-                </li>
-                <li>
-                  <i class="bi bi-check-circle"></i>
-                  <span>SAT or ACT Scores (Optional for 2024-2025)</span>
-                </li>
-                <li>
-                  <i class="bi bi-check-circle"></i>
-                  <span>Two Letters of Recommendation</span>
-                </li>
-                <li>
-                  <i class="bi bi-check-circle"></i>
-                  <span>Personal Essay (500-650 words)</span>
-                </li>
-                <li>
-                  <i class="bi bi-check-circle"></i>
-                  <span>Application Fee ($65 non-refundable)</span>
-                </li>
-                <li>
-                  <i class="bi bi-check-circle"></i>
-                  <span>Interview (for selected programs only)</span>
-                </li>
-              </ul>
-              <div class="special-note">
-                <i class="bi bi-info-circle"></i>
-                <p>International students require additional documentation including TOEFL/IELTS scores and visa information.</p>
-              </div>
+        </section>
+
+
+
+        <!-- ABOUT SECTION -->
+        <section class="py-5">
+
+            <div class="container">
+
+                <div class="row align-items-center g-5">
+
+                    <!-- LEFT CONTENT -->
+                    <div class="col-lg-6"
+                        data-aos="fade-right"
+                        data-aos-duration="1200">
+
+                        <span class="badge rounded-pill px-4 py-2 mb-3"
+                            style="background-color:#FAAF19; color:#000;">
+                            Our Mission
+                        </span>
+
+                        <h2 class="fw-bold mb-4"
+                            style="color:#00608C;">
+
+                            Shaping The Future of Giving
+
+                        </h2>
+
+                        <p class="text-muted fs-5 mb-4">
+
+                            Zakat Foundation Institute (ZFI) is a pioneering educational institution dedicated to advancing the field of philanthropy and preparing students for impactful careers in social responsibility.
+
+                        </p>
+
+                        <p class="text-muted mb-4">
+
+                            As a school rooted in the principles of social good and community service, ZFI is uniquely designed to provide an academic experience that combines rigorous studies in philanthropy, nonprofit management, and ethical financial stewardship.
+
+                        </p>
+
+                        <p class="text-muted">
+
+                            Our programs are crafted to educate and inspire individuals who are passionate about creating positive change through strategic giving, resource mobilization, and impactful community engagement.
+
+                        </p>
+
+                    </div>
+
+
+
+                    <!-- RIGHT CONTENT -->
+                    <div class="col-lg-6"
+                        data-aos="fade-left"
+                        data-aos-duration="1200">
+
+                        <div class="p-5 rounded-5 shadow-lg border-0 h-100"
+                            style="
+                                background: linear-gradient(135deg, #00608C 0%, #0A7AAE 100%);
+                            ">
+
+                            <span class="badge rounded-pill px-4 py-2 mb-3"
+                                style="background-color:#FAAF19; color:#000;">
+                                Educational Excellence
+                            </span>
+
+                            <h3 class="fw-bold text-white mb-4">
+
+                                Our All Encompassing Educational Approach
+
+                            </h3>
+
+                            <p class="text-white mb-0 fs-5">
+
+                                At Zakat Foundation Institute (ZFI), we believe that a comprehensive understanding of philanthropy requires a blend of historical context, theoretical knowledge, and practical application.
+
+                                Our unique educational framework is designed to cultivate well-rounded leaders in the field of philanthropy and nonprofit management.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
             </div>
-          </div>
+
+        </section>
+
+
+
+        <!-- FEATURE CARDS -->
+        <section class="py-5"
+            style="background-color:#f8fbfd;">
+
+            <div class="container">
+
+                <div class="text-center mb-5"
+                    data-aos="fade-up">
+
+                    <span class="badge rounded-pill px-4 py-2 mb-3"
+                        style="background-color:#FAAF19; color:#000;">
+
+                        Core Learning Areas
+
+                    </span>
+
+                    <h2 class="fw-bold"
+                        style="color:#00608C;">
+
+                        Learning & Impact Areas
+
+                    </h2>
+
+                </div>
+
+
+
+                <div class="row g-4">
+
+                    <!-- CARD 1 -->
+                    <div class="col-md-6 col-lg-3"
+                        data-aos="zoom-in"
+                        data-aos-delay="100">
+
+                        <div class="card border-0 shadow-lg rounded-5 h-100 p-4 bg-white">
+
+                            <div class="mb-4">
+
+                                <div class="d-inline-flex align-items-center justify-content-center rounded-circle"
+                                    style="
+                                        width:70px;
+                                        height:70px;
+                                        background-color:#00608C;
+                                    ">
+
+                                    <i class="bi bi-book text-white fs-3"></i>
+
+                                </div>
+
+                            </div>
+
+                            <h5 class="fw-bold mb-3"
+                                style="color:#00608C;">
+
+                                Learning the History and Theory of Philanthropy
+
+                            </h5>
+
+                            <p class="text-muted mb-0">
+
+                                Gain a deep understanding of the roots, evolution, and guiding principles of philanthropy.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- CARD 2 -->
+                    <div class="col-md-6 col-lg-3"
+                        data-aos="zoom-in"
+                        data-aos-delay="200">
+
+                        <div class="card border-0 shadow-lg rounded-5 h-100 p-4 bg-white">
+
+                            <div class="mb-4">
+
+                                <div class="d-inline-flex align-items-center justify-content-center rounded-circle"
+                                    style="
+                                        width:70px;
+                                        height:70px;
+                                        background-color:#FAAF19;
+                                    ">
+
+                                    <i class="bi bi-lightbulb text-dark fs-3"></i>
+
+                                </div>
+
+                            </div>
+
+                            <h5 class="fw-bold mb-3"
+                                style="color:#00608C;">
+
+                                Practical Application through Experiential Learning
+
+                            </h5>
+
+                            <p class="text-muted mb-0">
+
+                                Engage in hands-on projects and real-world case studies that connect theory with practice.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- CARD 3 -->
+                    <div class="col-md-6 col-lg-3"
+                        data-aos="zoom-in"
+                        data-aos-delay="300">
+
+                        <div class="card border-0 shadow-lg rounded-5 h-100 p-4 bg-white">
+
+                            <div class="mb-4">
+
+                                <div class="d-inline-flex align-items-center justify-content-center rounded-circle"
+                                    style="
+                                        width:70px;
+                                        height:70px;
+                                        background-color:#00608C;
+                                    ">
+
+                                    <i class="bi bi-globe text-white fs-3"></i>
+
+                                </div>
+
+                            </div>
+
+                            <h5 class="fw-bold mb-3"
+                                style="color:#00608C;">
+
+                                Focus on Muslim Philanthropy
+
+                            </h5>
+
+                            <p class="text-muted mb-0">
+
+                                Explore the rich traditions of Islamic giving including Zakat, Sadaqah, and Waqf.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- CARD 4 -->
+                    <div class="col-md-6 col-lg-3"
+                        data-aos="zoom-in"
+                        data-aos-delay="400">
+
+                        <div class="card border-0 shadow-lg rounded-5 h-100 p-4 bg-white">
+
+                            <div class="mb-4">
+
+                                <div class="d-inline-flex align-items-center justify-content-center rounded-circle"
+                                    style="
+                                        width:70px;
+                                        height:70px;
+                                        background-color:#FAAF19;
+                                    ">
+
+                                    <i class="bi bi-people text-dark fs-3"></i>
+
+                                </div>
+
+                            </div>
+
+                            <h5 class="fw-bold mb-3"
+                                style="color:#00608C;">
+
+                                Opportunities for Engagement and Impact
+
+                            </h5>
+
+                            <p class="text-muted mb-0">
+
+                                Collaborate with organizations and apply learning to real humanitarian challenges.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- CAREER PATHWAYS SECTION -->
+        <section class="py-5">
+
+            <div class="container">
+
+                <div class="row align-items-center g-5">
+
+                    <!-- LEFT IMAGE -->
+                    <div class="col-lg-6"
+                        data-aos="fade-right">
+
+                        <img src="{{ asset('templates/img/about/career.jpg') }}"
+                            class="img-fluid rounded-5 shadow-lg w-100"
+                            alt="Career Pathways"
+
+                            onerror="this.onerror=null;this.src='{{ asset('templates/assets/img/profiles/dummy.png') }}';">
+
+                    </div>
+
+
+
+                    <!-- RIGHT CONTENT -->
+                    <div class="col-lg-6"
+                        data-aos="fade-left">
+
+                        <span class="badge rounded-pill px-4 py-2 mb-3"
+                            style="background-color:#FAAF19; color:#000;">
+
+                            Career Opportunities
+
+                        </span>
+
+                        <h2 class="fw-bold mb-4"
+                            style="color:#00608C;">
+
+                            Discover Diverse Career Pathways!
+
+                        </h2>
+
+                        <p class="text-muted fs-5">
+
+                            At ZFI, we prepare our students to become leaders in philanthropy and social enterprise, equipping them with the skills needed to drive ethical financial management and effective charitable initiatives.
+
+                        </p>
+
+                        <p class="text-muted">
+
+                            Through our degree programs, students delve deeply into the study of philanthropy, understanding the complexities of financial aid, community support structures, and the socio-economic dynamics of giving.
+
+                        </p>
+
+                        <p class="text-muted">
+
+                            With access to financial aid and a curriculum tailored to foster real-world impact, our graduates leave ready to contribute in nonprofit organizations, foundations, social impact initiatives, and community development projects.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- PROGRAM SECTION -->
+        <section class="py-5"
+            style="background-color:#f8fbfd;">
+
+            <div class="container">
+
+                <div class="row align-items-center g-5">
+
+                    <!-- LEFT CONTENT -->
+                    <div class="col-lg-6"
+                        data-aos="fade-right">
+
+                        <span class="badge rounded-pill px-4 py-2 mb-3"
+                            style="background-color:#FAAF19; color:#000;">
+
+                            Programs For Everyone
+
+                        </span>
+
+                        <h2 class="fw-bold mb-4"
+                            style="color:#00608C;">
+
+                            THE PROGRAM FOR EVERYONE!
+
+                        </h2>
+
+                        <p class="text-muted fs-5">
+
+                            At ZFI, we recognize that each student’s journey is unique. Whether you’re a newcomer eager to learn the ropes or a veteran seeking to enhance your impact, we have a program that’s right for you.
+
+                        </p>
+
+                        <p class="text-muted">
+
+                            Our flexible curriculum, supportive faculty, and collaborative environment ensure that all students are empowered to achieve their goals and make a lasting difference in their communities.
+
+                        </p>
+
+                    </div>
+
+
+
+                    <!-- RIGHT IMAGE -->
+                    <div class="col-lg-6"
+                        data-aos="fade-left">
+
+                        <img src="{{ asset('templates/img/about/program.jpg') }}"
+                            class="img-fluid rounded-5 shadow-lg w-100"
+                            alt="Programs"
+
+                            onerror="this.onerror=null;this.src='{{ asset('templates/assets/img/profiles/dummy.png') }}';">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PROGRAM TIMELINE SECTION -->
+<section class="py-5 overflow-hidden"
+    style="
+        background: linear-gradient(180deg, #f8fbfd 0%, #ffffff 100%);
+    ">
+
+    <div class="container">
+
+        <!-- HEADING -->
+        <div class="text-center mb-5"
+            data-aos="fade-up">
+
+            <span class="badge rounded-pill px-4 py-2 mb-3"
+                style="background-color:#FAAF19; color:#000;">
+
+                Academic Journey
+
+            </span>
+
+            <h2 class="fw-bold mb-3"
+                style="color:#00608C;">
+
+                Our Program Timeline
+
+            </h2>
+
+            <p class="text-muted fs-5">
+
+                Explore the structured academic journey designed to develop future humanitarian and philanthropic leaders.
+
+            </p>
+
         </div>
 
-        <div class="row mt-5 gy-4">
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-            <div class="tuition-card">
-              <h3 class="section-subtitle">Tuition &amp; Fees</h3>
-              <div class="tuition-table">
-                <table class="table">
-                  <thead>
-                    <tr>
-                      <th>Program</th>
-                      <th>Tuition (per year)</th>
-                      <th>Fees</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td>Undergraduate</td>
-                      <td>$32,500</td>
-                      <td>$2,800</td>
-                    </tr>
-                    <tr>
-                      <td>Graduate</td>
-                      <td>$38,700</td>
-                      <td>$3,200</td>
-                    </tr>
-                    <tr>
-                      <td>International</td>
-                      <td>$42,300</td>
-                      <td>$4,500</td>
-                    </tr>
-                    <tr>
-                      <td>Online Programs</td>
-                      <td>$26,400</td>
-                      <td>$1,800</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-              <div class="financial-aid">
-                <h4>Financial Aid Available</h4>
-                <p>Over 75% of our students receive some form of financial assistance. Merit scholarships range from $5,000 to full tuition.</p>
-                <a href="#" class="btn btn-aid">Explore Financial Aid Options</a>
-              </div>
-            </div>
-          </div>
 
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
-            <div class="contact-form-card">
-              <h3 class="section-subtitle">Request Information</h3>
-              <form action="forms/contact.php" class="php-email-form">
-                <div class="row g-3">
-                  <div class="col-12">
-                    <input type="text" name="name" class="form-control" placeholder="Name*" required="">
-                  </div>
-                  <div class="col-md-6">
-                    <input type="email" name="email" class="form-control" placeholder="Email Address*" required="">
-                  </div>
-                  <div class="col-md-6">
-                    <input type="tel" name="phone" class="form-control" placeholder="Phone Number">
-                  </div>
-                  <div class="col-12">
-                    <select name="subject" class="form-select" required="">
-                      <option selected="" disabled="">Program of Interest*</option>
-                      <option>Undergraduate</option>
-                      <option>Graduate</option>
-                      <option>Doctoral</option>
-                      <option>Certificate</option>
-                      <option>Non-Degree</option>
-                    </select>
-                  </div>
-                  <div class="col-12">
-                    <textarea name="message" class="form-control" rows="7" placeholder="Questions or Comments"></textarea>
-                  </div>
-                  <div class="col-12">
-                    <div class="loading">Loading</div>
-                    <div class="error-message"></div>
-                    <div class="sent-message">Your message has been sent. Thank you!</div>
-                    <button type="submit" class="btn btn-request">Request Information</button>
-                  </div>
+
+        <!-- TIMELINE -->
+        <div class="position-relative">
+
+            <!-- ROW 1 -->
+            <div class="row align-items-center mb-5">
+
+                <!-- LEFT -->
+                <div class="col-lg-5"
+                    data-aos="fade-right">
+
+                    <div class="card border-0 shadow-lg rounded-5 p-4 h-100">
+
+                        <span class="badge rounded-pill px-3 py-2 mb-3 align-self-start"
+                            style="background-color:#00608C;">
+
+                            <span class="text-white fw-semibold">
+                                Fall 2025
+                            </span>
+
+                        </span>
+
+                        <h4 class="fw-bold mb-3"
+                            style="color:#00608C;">
+
+                            Realizing the Localization Agenda
+
+                        </h4>
+
+                        <p class="text-muted mb-0">
+
+                            Humanitarian Leadership Writing I (3 Cr)
+
+                        </p>
+
+                    </div>
+
                 </div>
-              </form>
+
+                <!-- CENTER DOT -->
+                <div class="col-lg-2 text-center d-none d-lg-block">
+
+                    <div class="mx-auto rounded-circle shadow"
+                        style="
+                            width:22px;
+                            height:22px;
+                            background-color:#FAAF19;
+                            border:5px solid #00608C;
+                        ">
+                    </div>
+
+                </div>
+
+                <!-- EMPTY -->
+                <div class="col-lg-5"></div>
+
             </div>
-          </div>
+
+
+
+            <!-- ROW 2 -->
+            <div class="row align-items-center mb-5">
+
+                <div class="col-lg-5"></div>
+
+                <div class="col-lg-2 text-center d-none d-lg-block">
+
+                    <div class="mx-auto rounded-circle shadow"
+                        style="
+                            width:22px;
+                            height:22px;
+                            background-color:#FAAF19;
+                            border:5px solid #00608C;
+                        ">
+                    </div>
+
+                </div>
+
+                <div class="col-lg-5"
+                    data-aos="fade-left">
+
+                    <div class="card border-0 shadow-lg rounded-5 p-4 h-100">
+
+                        <span class="badge rounded-pill px-3 py-2 mb-3 align-self-start"
+                            style="background-color:#00608C;">
+
+                            <span class="text-white fw-semibold">
+                                Spring 2026
+                            </span>
+
+                        </span>
+
+                        <h4 class="fw-bold mb-3"
+                            style="color:#00608C;">
+
+                            Understanding the Global Institutions
+
+                        </h4>
+
+                        <p class="text-muted mb-0">
+
+                            Humanitarian Leadership Writing II (3 Cr)
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ROW 3 -->
+            <div class="row align-items-center mb-5">
+
+                <div class="col-lg-5"
+                    data-aos="fade-right">
+
+                    <div class="card border-0 shadow-lg rounded-5 p-4 h-100">
+
+                        <span class="badge rounded-pill px-3 py-2 mb-3 align-self-start"
+                            style="background-color:#00608C;">
+
+                            <span class="text-white fw-semibold">
+                                Summer 2026
+                            </span>
+
+                        </span>
+
+                        <h4 class="fw-bold mb-3"
+                            style="color:#00608C;">
+
+                            Nonprofit and Voluntary Sector
+
+                        </h4>
+
+                        <p class="text-muted mb-0">
+
+                            Ethics and Values (3 Cr)
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-2 text-center d-none d-lg-block">
+
+                    <div class="mx-auto rounded-circle shadow"
+                        style="
+                            width:22px;
+                            height:22px;
+                            background-color:#FAAF19;
+                            border:5px solid #00608C;
+                        ">
+                    </div>
+
+                </div>
+
+                <div class="col-lg-5"></div>
+
+            </div>
+
+
+
+            <!-- ROW 4 -->
+            <div class="row align-items-center mb-5">
+
+                <div class="col-lg-5"></div>
+
+                <div class="col-lg-2 text-center d-none d-lg-block">
+
+                    <div class="mx-auto rounded-circle shadow"
+                        style="
+                            width:22px;
+                            height:22px;
+                            background-color:#FAAF19;
+                            border:5px solid #00608C;
+                        ">
+                    </div>
+
+                </div>
+
+                <div class="col-lg-5"
+                    data-aos="fade-left">
+
+                    <div class="card border-0 shadow-lg rounded-5 p-4 h-100">
+
+                        <span class="badge rounded-pill px-3 py-2 mb-3 align-self-start"
+                            style="background-color:#00608C;">
+
+                            <span class="text-white fw-semibold">
+                                Fall 2026
+                            </span>
+
+                        </span>
+
+                        <h4 class="fw-bold mb-3"
+                            style="color:#00608C;">
+
+                            Muslim Humanitarianism
+
+                        </h4>
+
+                        <p class="text-muted mb-0">
+
+                            Muslim Philanthropy (3 Cr)
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ROW 5 -->
+            <div class="row align-items-center mb-5">
+
+                <div class="col-lg-5"
+                    data-aos="fade-right">
+
+                    <div class="card border-0 shadow-lg rounded-5 p-4 h-100">
+
+                        <span class="badge rounded-pill px-3 py-2 mb-3 align-self-start"
+                            style="background-color:#00608C;">
+
+                            <span class="text-white fw-semibold">
+                                Spring 2027
+                            </span>
+
+                        </span>
+
+                        <h4 class="fw-bold mb-3"
+                            style="color:#00608C;">
+
+                            Fundraising Principles
+
+                        </h4>
+
+                        <p class="text-muted mb-0">
+
+                            Capstone
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-2 text-center d-none d-lg-block">
+
+                    <div class="mx-auto rounded-circle shadow"
+                        style="
+                            width:22px;
+                            height:22px;
+                            background-color:#FAAF19;
+                            border:5px solid #00608C;
+                        ">
+                    </div>
+
+                </div>
+
+                <div class="col-lg-5"></div>
+
+            </div>
+
+
+
+            <!-- ROW 6 -->
+            <div class="row align-items-center">
+
+                <div class="col-lg-5"></div>
+
+                <div class="col-lg-2 text-center d-none d-lg-block">
+
+                    <div class="mx-auto rounded-circle shadow"
+                        style="
+                            width:22px;
+                            height:22px;
+                            background-color:#FAAF19;
+                            border:5px solid #00608C;
+                        ">
+                    </div>
+
+                </div>
+
+                <div class="col-lg-5"
+                    data-aos="fade-left">
+
+                    <div class="card border-0 shadow-lg rounded-5 p-4 h-100">
+
+                        <span class="badge rounded-pill px-3 py-2 mb-3 align-self-start"
+                            style="background-color:#00608C;">
+
+                            <span class="text-white fw-semibold">
+                                Summer 2027
+                            </span>
+
+                        </span>
+
+                        <h4 class="fw-bold mb-3"
+                            style="color:#00608C;">
+
+                            Leadership Portfolio
+
+                        </h4>
+
+                        <p class="text-muted mb-0">
+
+                            6 Credits
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
         </div>
 
-        <div class="row mt-5">
-          <div class="col-12" data-aos="fade-up" data-aos-delay="100">
-            <div class="deadlines-card">
-              <h3 class="section-subtitle">Important Deadlines</h3>
-              <div class="deadlines-grid">
-                <div class="deadline-item" data-aos="zoom-in" data-aos-delay="200">
-                  <div class="deadline-date">November 1</div>
-                  <h4>Early Decision</h4>
-                  <p>For students committed to attending if accepted</p>
-                </div>
-                <div class="deadline-item" data-aos="zoom-in" data-aos-delay="300">
-                  <div class="deadline-date">January 15</div>
-                  <h4>Regular Decision</h4>
-                  <p>Main application deadline for Fall admission</p>
-                </div>
-                <div class="deadline-item" data-aos="zoom-in" data-aos-delay="400">
-                  <div class="deadline-date">March 1</div>
-                  <h4>Financial Aid</h4>
-                  <p>Priority deadline for scholarship consideration</p>
-                </div>
-                <div class="deadline-item" data-aos="zoom-in" data-aos-delay="500">
-                  <div class="deadline-date">May 1</div>
-                  <h4>Enrollment Deposit</h4>
-                  <p>Deadline to confirm attendance and secure your spot</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+    </div>
 
-        <div class="row mt-5 campus-visit">
-          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="100">
-            <div class="visit-image">
-              <img src="assets/img/education/campus-5.webp" class="img-fluid" alt="Campus Visit" loading="lazy">
-              <div class="image-caption">Experience our beautiful campus in person</div>
-            </div>
-          </div>
-          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
-            <div class="visit-content">
-              <h3>Schedule a Campus Visit</h3>
-              <p>Join us for a personalized campus tour and experience our vibrant community firsthand. Our guided tours offer an inside look at academic facilities, residence halls, and student life. You'll also have the opportunity to meet with admissions counselors, faculty members, and current students.</p>
-              <ul class="visit-options">
-                <li><i class="bi bi-calendar-check"></i> Daily campus tours (Mon-Fri, 10am &amp; 2pm)</li>
-                <li><i class="bi bi-people"></i> Information sessions with admissions staff</li>
-                <li><i class="bi bi-building"></i> Residence hall viewings</li>
-                <li><i class="bi bi-mortarboard"></i> Faculty meetings (by appointment)</li>
-              </ul>
-              <a href="#" class="btn btn-schedule">Schedule Your Visit</a>
-              <div class="virtual-option">
-                <span>Can't visit in person?</span>
-                <a href="#" class="virtual-link">Take a Virtual Tour <i class="bi bi-arrow-right"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
+</section>
 
-      </div>
+    </main>
 
-    </section><!-- /Admissions Section -->
 
-   
 
-  </main>
+    @include('layouts.templates.footer')
+    @include('layouts.templates.script')
 
- 
 
-@include('layouts.templates.footer')
-@include('layouts.templates.script')
+
+    <!-- AOS -->
+    <link rel="stylesheet"
+        href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script>
+        AOS.init({
+            once: true,
+            duration: 1000
+        });
+    </script>
+
+
+
+    <!-- ANIMATE CSS -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+</body>

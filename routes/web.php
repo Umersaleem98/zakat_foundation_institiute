@@ -11,6 +11,7 @@ use App\Http\Controllers\Home\Program\FellowshipContrller;
 use App\Http\Controllers\Home\Program\GraducateCertificateContrller;
 use App\Http\Controllers\Home\Program\MasterOfArtsContrller;
 use App\Http\Controllers\Home\Program\ProfessionalDoctorateContrller;
+use App\Http\Controllers\Home\ProgramController;
 use App\Http\Controllers\Home\ResearchandPublicationContoller;
 use App\Http\Controllers\Home\WebinarTrainingContoller;
 use Illuminate\Support\Facades\Route;
@@ -27,6 +28,7 @@ Route::get('/webinar-training', [WebinarTrainingContoller::class, 'index'])->nam
 Route::get('/alumni', [ALumniContoller::class, 'index'])->name('alumni');
 
 // programs 
+Route::get('/programs', [ProgramController::class, 'index'])->name('programs');
 Route::get('/graducate-certificate', [GraducateCertificateContrller::class, 'index'])->name('graducate.certificate');
 Route::get('/master-of-arts', [MasterOfArtsContrller::class, 'index'])->name('master-of-arts');
 Route::get('/Professional-Doctorate', [ProfessionalDoctorateContrller::class, 'index'])->name('Professional-Doctorate');

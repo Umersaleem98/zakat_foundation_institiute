@@ -1,136 +1,233 @@
-
 <style>
-/* Counter Section */
+/* ===============================
+   Counter Section
+=================================*/
 .counter-section {
-    min-height: 100vh;
-    padding: 100px 0;
-    background: url('templates/assets/img/count.png') no-repeat center center / cover;
     position: relative;
-    display: flex;
-    align-items: center;
+    padding: 100px 0;
+    background: url('{{ asset("templates/img/count-banner/count.png") }}') center center/cover no-repeat;
+    overflow: hidden;
 }
 
-/* BLUE Overlay */
+/* Dark Overlay */
 .counter-section::before {
     content: "";
     position: absolute;
     inset: 0;
-    background: rgba(0, 83, 153, 0.75); /* #005399 */
+    background: linear-gradient(
+        135deg,
+        rgba(0, 96, 140, 0.88),
+        rgba(84, 120, 147, 0.82)
+    );
 }
 
-/* Content above overlay */
+/* Content */
 .counter-section .container {
     position: relative;
     z-index: 2;
 }
 
-/* Transparent Card */
-.counter-card {
-    background: rgba(255, 255, 255, 0.15);
-    border: 1px solid rgba(255, 255, 255, 0.3);
-    padding: 40px 20px;
-    border-radius: 12px;
-    backdrop-filter: blur(6px);
-    transition: transform 0.3s ease;
-    border-left: 4px solid #81B294;
+/* Heading */
+.counter-heading {
+    margin-bottom: 70px;
 }
 
+.counter-heading h1 {
+    font-size: 48px;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.counter-heading p {
+    max-width: 760px;
+    margin: auto;
+    color: rgba(255,255,255,0.85);
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Counter Cards */
+.counter-card {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.18);
+    backdrop-filter: blur(2px);
+    border-radius: 24px;
+    padding: 45px 25px;
+    text-align: center;
+    transition: all .35s ease;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Hover Effect */
 .counter-card:hover {
-    transform: translateY(-8px);
+    transform: translateY(-10px);
+    background: rgba(255,255,255,0.18);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+/* Icon */
+.counter-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 25px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.counter-icon i {
+    font-size: 34px;
+    color: #81B294;
 }
 
 /* Counter Number */
 .counter-card h2 {
-    font-size: 48px;
-    font-weight: 700;
-    color: #ffffff;
+    font-size: 52px;
+    font-weight: 800;
+    color: #fff;
     margin-bottom: 10px;
 }
 
-/* Title */
+/* Text */
 .counter-card p {
-    color: #e6e6e6;
-    font-size: 16px;
+    color: rgba(255,255,255,0.9);
     margin: 0;
+    font-size: 17px;
+    font-weight: 500;
 }
 
-/* Section heading */
-.counter-heading h1 {
-    font-weight: 700;
-}
+/* Responsive */
+@media(max-width:768px){
 
-.counter-heading p {
-    max-width: 700px;
-    margin: 0 auto 40px;
-    color: #f1f1f1;
+    .counter-section{
+        padding: 70px 0;
+    }
+
+    .counter-heading h1{
+        font-size: 34px;
+    }
+
+    .counter-card h2{
+        font-size: 40px;
+    }
 }
 </style>
 
 
 <section class="counter-section">
+
     <div class="container">
 
         <!-- Heading -->
-        <div class="row mb-5 counter-heading">
-            <div class="col-12 text-center text-light">
-                <h1 class="text-light text-bold">ZFI Global Footprint</h1>
+        <div class="row">
+            <div class="col-lg-10 mx-auto text-center counter-heading">
+
+                <h1>
+                    ZFI Global Footprint
+                </h1>
+
                 <p>
-                    From every corner of the globe, ZFI alumni and current enrolled students unite in diversity.
-                    See where they're all from in this vibrant infographic!
+                    Bringing together students and alumni from around the world,
+                    ZFI continues to create a diverse international network focused
+                    on leadership, education, and humanitarian impact.
                 </p>
+
             </div>
         </div>
 
-        <!-- Counters -->
-        <div class="row text-center g-4">
 
-            <div class="col-md-4 col-sm-6">
+        <!-- Counter Cards -->
+        <div class="row g-4">
+
+            <!-- Countries -->
+            <div class="col-lg-4 col-md-6">
                 <div class="counter-card">
+
+                    <div class="counter-icon">
+                        <i class="bi bi-globe2"></i>
+                    </div>
+
                     <h2 class="counter" data-target="20">0</h2>
+
                     <p>Countries</p>
+
                 </div>
             </div>
 
-            <div class="col-md-4 col-sm-6">
+
+            <!-- Current Enrolled -->
+            <div class="col-lg-4 col-md-6">
                 <div class="counter-card">
+
+                    <div class="counter-icon">
+                        <i class="bi bi-people-fill"></i>
+                    </div>
+
                     <h2 class="counter" data-target="42">0</h2>
+
                     <p>Current Enrolled</p>
+
                 </div>
             </div>
 
-            <div class="col-md-4 col-sm-6">
+
+            <!-- Alumni -->
+            <div class="col-lg-4 col-md-6">
                 <div class="counter-card">
+
+                    <div class="counter-icon">
+                        <i class="bi bi-award-fill"></i>
+                    </div>
+
                     <h2 class="counter" data-target="45">0</h2>
+
                     <p>Alumni</p>
+
                 </div>
             </div>
 
         </div>
 
     </div>
+
 </section>
 
+
 <script>
-const counters = document.querySelectorAll('.counter');
-const speed = 200;
+document.addEventListener("DOMContentLoaded", () => {
 
-counters.forEach(counter => {
-    const target = +counter.dataset.target;
-    let count = 0;
+    const counters = document.querySelectorAll('.counter');
 
-    const updateCount = () => {
-        const increment = target / speed;
+    counters.forEach(counter => {
 
-        if (count < target) {
-            count += increment;
-            counter.innerText = Math.ceil(count);
-            setTimeout(updateCount, 20);
-        } else {
-            counter.innerText = target;
-        }
-    };
+        const target = +counter.getAttribute('data-target');
+        let count = 0;
 
-    updateCount();
+        const updateCounter = () => {
+
+            const increment = target / 100;
+
+            if (count < target) {
+
+                count += increment;
+
+                counter.innerText = Math.ceil(count);
+
+                requestAnimationFrame(updateCounter);
+
+            } else {
+
+                counter.innerText = target + "+";
+            }
+        };
+
+        updateCounter();
+    });
+
 });
 </script>
-

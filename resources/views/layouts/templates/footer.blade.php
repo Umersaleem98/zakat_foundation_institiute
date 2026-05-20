@@ -1,119 +1,236 @@
-<footer id="footer" class="footer position-relative bg-dark text-light">
+<style>
+.footer{
+    background: #041C32;
+    color: rgba(255,255,255,0.8);
+    padding-top: 90px;
+}
 
-  <div class="container footer-top py-5">
-    <div class="row gy-4">
+.footer-logo{
+    max-height: 70px;
+    margin-bottom: 25px;
+}
 
-      <!-- About -->
-      <div class="col-lg-4 col-md-6 footer-about">
-               <a href="{{ route('home') }}" class="d-flex align-items-center text-decoration-none"> <img src="{{ asset('templates/assets/img/logo/logo.png') }}" alt="Logo" height="45"> </a>
+.footer-title{
+    color: #fff;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
 
-        <div class="footer-contact pt-3">
-          <p class="text-light">2498 Perry Crossing Way, </p>
-          <p class="text-light">Suite 240, IN, 46168</p>
+.footer-text{
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
 
-          <p class="mt-3 text-light">
-            <strong>Phone:</strong>
-            <span>+1 317 223 8973</span>
-          </p>
+.footer-links a{
+    display: block;
+    color: rgba(255,255,255,0.8);
+    text-decoration: none;
+    margin-bottom: 14px;
+    transition: .3s;
+}
 
-          <p class="text-light">
-            <strong>Email:</strong>
-            <span>Info@zfinstitute.com</span>
-          </p>
+.footer-links a:hover{
+    color: #81B294;
+    padding-left: 5px;
+}
+
+.footer-social a{
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.1);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+    transition: .3s;
+    text-decoration: none;
+}
+
+.footer-social a:hover{
+    background: #81B294;
+    color: #111;
+    transform: translateY(-3px);
+}
+
+.footer-contact p{
+    margin-bottom: 18px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.footer-contact i{
+    color: #81B294;
+    margin-top: 5px;
+}
+
+.footer-bottom{
+    border-top: 1px solid rgba(255,255,255,0.1);
+    margin-top: 60px;
+    padding: 25px 0;
+}
+
+.footer-bottom p{
+    margin: 0;
+    color: rgba(255,255,255,0.7);
+}
+</style>
+
+
+<!-- Footer Start -->
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="row g-5">
+
+            <!-- Logo & About -->
+            <div class="col-lg-3 col-md-6">
+
+                <img src="{{ asset('templates/img/logo/logo.png') }}"
+                     class="img-fluid footer-logo"
+                     alt="Logo">
+
+                <p class="footer-text">
+                    Empowering future humanitarian leaders through education,
+                    innovation, and global collaboration.
+                </p>
+
+                <div class="footer-social">
+
+                    <a href="#">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Quick Links -->
+            <div class="col-lg-3 col-md-6">
+
+                <h4 class="footer-title">
+                    Quick Links
+                </h4>
+
+                <div class="footer-links">
+
+                    <a href="#">About Us</a>
+
+                    <a href="#">Admissions</a>
+
+                    <a href="#">Scholarships</a>
+
+                    <a href="#">Events</a>
+
+                    <a href="#">Contact Us</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Programs -->
+            <div class="col-lg-3 col-md-6">
+
+                <h4 class="footer-title">
+                    Programs
+                </h4>
+
+                <div class="footer-links">
+
+                    <a href="#">Graduate Certificate</a>
+
+                    <a href="#">Master Programs</a>
+
+                    <a href="#">Leadership Training</a>
+
+                    <a href="#">Research Programs</a>
+
+                    <a href="#">Online Learning</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Contact Info -->
+            <div class="col-lg-3 col-md-6">
+
+                <h4 class="footer-title">
+                    Contact Info
+                </h4>
+
+                <div class="footer-contact">
+
+                    <p>
+                        <i class="fa fa-map-marker-alt"></i>
+                        Chicago, Illinois, USA
+                    </p>
+
+                    <p>
+                        <i class="fa fa-phone-alt"></i>
+                        +1 234 567 890
+                    </p>
+
+                    <p>
+                        <i class="fa fa-envelope"></i>
+                        info@example.com
+                    </p>
+
+                </div>
+
+            </div>
+
         </div>
 
-        <!-- Social Icons -->
-        <div class="social-links d-flex gap-3 mt-4">
 
-          <a href="#" class="text-light footer-icon">
-            <i class="bi bi-twitter-x"></i>
-          </a>
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
 
-          <a href="#" class="text-light footer-icon">
-            <i class="bi bi-facebook"></i>
-          </a>
+            <div class="row align-items-center">
 
-          <a href="#" class="text-light footer-icon">
-            <i class="bi bi-instagram"></i>
-          </a>
+                <div class="col-md-6 text-center text-md-start">
+                    <p>
+                        © 2026 ZFI. All Rights Reserved.
+                    </p>
+                </div>
 
-          <a href="#" class="text-light footer-icon">
-            <i class="bi bi-linkedin"></i>
-          </a>
+                <div class="col-md-6 text-center text-md-end">
+
+                    <div class="footer-links d-inline-flex gap-4">
+
+                        <a href="#">Privacy Policy</a>
+
+                        <a href="#">Terms</a>
+
+                        <a href="#">Support</a>
+
+                    </div>
+
+                </div>
+
+            </div>
 
         </div>
-      </div>
-
-
-      <!-- Links -->
-      <div class="col-lg-2 col-md-3 footer-links">
-        <h5 class="fw-semibold" style="color:#81B294;">Useful Links</h5>
-
-        <ul class="list-unstyled">
-          <li><a href="#" class="text-light text-decoration-none">Home</a></li>
-          <li><a href="#" class="text-light text-decoration-none">About us</a></li>
-          <li><a href="#" class="text-light text-decoration-none">Services</a></li>
-          <li><a href="#" class="text-light text-decoration-none">Terms of service</a></li>
-          <li><a href="#" class="text-light text-decoration-none">Privacy policy</a></li>
-        </ul>
-      </div>
-
-
-      <!-- Services -->
-      <div class="col-lg-2 col-md-3 footer-links">
-        <h5 class="fw-semibold" style="color:#81B294;">Our Services</h5>
-
-        <ul class="list-unstyled">
-          <li><a href="#" class="text-light text-decoration-none">Web Design</a></li>
-          <li><a href="#" class="text-light text-decoration-none">Web Development</a></li>
-          <li><a href="#" class="text-light text-decoration-none">Product Management</a></li>
-          <li><a href="#" class="text-light text-decoration-none">Marketing</a></li>
-          <li><a href="#" class="text-light text-decoration-none">Graphic Design</a></li>
-        </ul>
-      </div>
-
-
-      <!-- Column -->
-      <div class="col-lg-2 col-md-3 footer-links">
-        <h5 class="fw-semibold" style="color:#81B294;">Resources</h5>
-
-        <ul class="list-unstyled">
-          <li><a href="#" class="text-light text-decoration-none">Molestiae accusamus</a></li>
-          <li><a href="#" class="text-light text-decoration-none">Excepturi dignissimos</a></li>
-          <li><a href="#" class="text-light text-decoration-none">Suscipit distinctio</a></li>
-          <li><a href="#" class="text-light text-decoration-none">Dilecta</a></li>
-          <li><a href="#" class="text-light text-decoration-none">Sit quas</a></li>
-        </ul>
-      </div>
-
-
-      <!-- Column -->
-      <div class="col-lg-2 col-md-3 footer-links">
-        <h5 class="fw-semibold" style="color:#81B294;">More</h5>
-
-        <ul class="list-unstyled">
-          <li><a href="#" class="text-light text-decoration-none">Ipsam</a></li>
-          <li><a href="#" class="text-light text-decoration-none">Laudantium</a></li>
-          <li><a href="#" class="text-light text-decoration-none">Dinera</a></li>
-          <li><a href="#" class="text-light text-decoration-none">Trodelas</a></li>
-          <li><a href="#" class="text-light text-decoration-none">Flexo</a></li>
-        </ul>
-      </div>
 
     </div>
-  </div>
-
-
-  <!-- Copyright -->
-  <div class="container text-center py-3 border-top border-secondary">
-    <p class="mb-1 text-light">
-      © Copyright <strong style="color:#81B294;">MyWebsite</strong>
-      All Rights Reserved
-    </p>
-
-    <small class="text-light">
-      Designed by BootstrapMade
-    </small>
-  </div>
 
 </footer>
+<!-- Footer End -->

@@ -10,8 +10,7 @@ class FacultyContoller extends Controller
 {
       public function index()
     {
-        // $teams = Team::all();   
-        $teams = Team::latest()->get();
+        $teams = Team::all();   
         return view('pages.templates.faculty.index', compact('teams'));
     }
 }

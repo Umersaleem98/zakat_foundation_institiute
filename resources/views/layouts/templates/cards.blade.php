@@ -1,145 +1,148 @@
 <style>
-/* Core Values Section */
-.core-values-section {
-    padding: 100px 0;
-    background: #ffffff;
+.core-values {
+    padding: 80px 0;
+    background: #fff;
 }
 
-/* Section Title */
-.core-values-section h3 {
-    font-weight: 700;
-    color: #005399;
-}
-
-/* Value Card */
 .value-card {
-    background: #ffffff;
-    border-radius: 16px;
-    padding: 40px 25px;
+    background: #fff;
+    padding: 35px 25px;
+    border-radius: 18px;
     text-align: center;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-    transition: all 0.35s ease;
     height: 100%;
-    border-top: 4px solid #81B294;
+    border-top: 4px solid #00608C;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    transition: .3s;
 }
 
 .value-card:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 20px 40px rgba(0,83,153,0.2);
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,96,140,0.15);
 }
 
-/* Icon Style */
 .value-icon {
-    width: 75px;
-    height: 75px;
-    margin: 0 auto 22px;
-    background: rgba(0,83,153,0.12);
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 20px;
     border-radius: 50%;
+    background: rgba(0,96,140,0.1);
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
 .value-icon i {
-    font-size: 32px;
-    color: #005399;
+    font-size: 30px;
+    color: #00608C;
 }
 
-/* Title */
 .value-card h4 {
-    font-size: 19px;
-    font-weight: 600;
+    font-size: 20px;
+    font-weight: 700;
     margin-bottom: 12px;
-    line-height: 1.35;
+    color: #111;
 }
 
-/* Description */
 .value-card p {
-    font-size: 15px;
     color: #666;
+    font-size: 15px;
+    line-height: 1.7;
     margin: 0;
-    line-height: 1.6;
 }
 </style>
-<section class="core-values-section">
+
+
+<section class="core-values">
     <div class="container">
 
         <div class="row g-4">
 
             <!-- Card 1 -->
             <div class="col-lg-4 col-md-6">
-                <div class="value-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="value-card">
                     <div class="value-icon">
                         <i class="bi bi-mortarboard"></i>
                     </div>
-                    <h4>World’s First Online Humanitarian Leadership Institute</h4>
+
+                    <h4>Online Humanitarian Leadership Institute</h4>
+
                     <p>
-                        A global hub for education, research, and professional practice in Humanitarian Leadership.
+                        A global platform for education, research, and professional development in humanitarian leadership.
                     </p>
                 </div>
             </div>
 
             <!-- Card 2 -->
             <div class="col-lg-4 col-md-6">
-                <div class="value-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="value-card">
                     <div class="value-icon">
                         <i class="bi bi-award"></i>
                     </div>
-                    <h4>Fellowships for Graduate Certificate & MA Programs</h4>
+
+                    <h4>Scholarships & Fellowships</h4>
+
                     <p>
-                        Supporting scholars pursuing Graduate and Master’s level education in Humanitarian Leadership Studies.
+                        Providing funded opportunities for Graduate Certificate and Master’s level programs.
                     </p>
                 </div>
             </div>
 
             <!-- Card 3 -->
             <div class="col-lg-4 col-md-6">
-                <div class="value-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="value-card">
                     <div class="value-icon">
-                        <i class="bi bi-currency-dollar"></i>
+                        <i class="bi bi-cash-coin"></i>
                     </div>
-                    <h4>100% Fully Funded Education</h4>
+
+                    <h4>Fully Funded Education</h4>
+
                     <p>
-                        Access world-class education in Humanitarian Leadership through fully funded scholarship opportunities.
+                        Access quality education with scholarship support for talented students worldwide.
                     </p>
                 </div>
             </div>
 
             <!-- Card 4 -->
             <div class="col-lg-4 col-md-6">
-                <div class="value-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="value-card">
                     <div class="value-icon">
                         <i class="bi bi-person-check"></i>
                     </div>
-                    <h4>Holistic Learning for Personal & Professional Growth</h4>
+
+                    <h4>Holistic Personal Growth</h4>
+
                     <p>
-                        Developing character, competence, and compassion to help you thrive in every dimension of life.
+                        Building leadership, character, and professional excellence for future changemakers.
                     </p>
                 </div>
             </div>
 
             <!-- Card 5 -->
             <div class="col-lg-4 col-md-6">
-                <div class="value-card" data-aos="fade-up" data-aos-delay="500">
+                <div class="value-card">
                     <div class="value-icon">
                         <i class="bi bi-diagram-3"></i>
                     </div>
-                    <h4>Three Programs Tailored to Your Academic Goals</h4>
+
+                    <h4>Programs for Every Goal</h4>
+
                     <p>
-                        Choose from specialized programs designed to align with your degree objectives and career pathway.
+                        Specialized academic pathways designed to match career ambitions and educational goals.
                     </p>
                 </div>
             </div>
 
             <!-- Card 6 -->
             <div class="col-lg-4 col-md-6">
-                <div class="value-card" data-aos="fade-up" data-aos-delay="600">
+                <div class="value-card">
                     <div class="value-icon">
                         <i class="bi bi-globe2"></i>
                     </div>
-                    <h4>Digital Footprint Across 20+ Countries</h4>
+
+                    <h4>Global Digital Presence</h4>
+
                     <p>
-                        Expanding global impact through a strong digital presence across more than twenty countries worldwide.
+                        Creating worldwide impact through partnerships and outreach across 20+ countries.
                     </p>
                 </div>
             </div>
