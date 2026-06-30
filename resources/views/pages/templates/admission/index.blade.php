@@ -43,7 +43,7 @@
                         data-aos-duration="1200">
 
                         <span class="badge rounded-pill px-4 py-2 mb-3"
-                            style="background-color:#FAAF19; color:#000;">
+                            style="background-color:#81B294; color:#000;">
                             Our Mission
                         </span>
 
@@ -87,7 +87,7 @@
                             ">
 
                             <span class="badge rounded-pill px-4 py-2 mb-3"
-                                style="background-color:#FAAF19; color:#000;">
+                                style="background-color:#81B294; color:#000;">
                                 Educational Excellence
                             </span>
 
@@ -127,7 +127,7 @@
                     data-aos="fade-up">
 
                     <span class="badge rounded-pill px-4 py-2 mb-3"
-                        style="background-color:#FAAF19; color:#000;">
+                        style="background-color:#81B294; color:#000;">
 
                         Core Learning Areas
 
@@ -200,7 +200,7 @@
                                     style="
                                         width:70px;
                                         height:70px;
-                                        background-color:#FAAF19;
+                                        background-color:#81B294;
                                     ">
 
                                     <i class="bi bi-lightbulb text-dark fs-3"></i>
@@ -282,7 +282,7 @@
                                     style="
                                         width:70px;
                                         height:70px;
-                                        background-color:#FAAF19;
+                                        background-color:#81B294;
                                     ">
 
                                     <i class="bi bi-people text-dark fs-3"></i>
@@ -342,7 +342,7 @@
                         data-aos="fade-left">
 
                         <span class="badge rounded-pill px-4 py-2 mb-3"
-                            style="background-color:#FAAF19; color:#000;">
+                            style="background-color:#81B294; color:#000;">
 
                             Career Opportunities
 
@@ -396,7 +396,7 @@
                         data-aos="fade-right">
 
                         <span class="badge rounded-pill px-4 py-2 mb-3"
-                            style="background-color:#FAAF19; color:#000;">
+                            style="background-color:#81B294; color:#000;">
 
                             Programs For Everyone
 
@@ -456,7 +456,7 @@
             data-aos="fade-up">
 
             <span class="badge rounded-pill px-4 py-2 mb-3"
-                style="background-color:#FAAF19; color:#000;">
+                style="background-color:#81B294; color:#000;">
 
                 Academic Journey
 
@@ -524,7 +524,7 @@
                         style="
                             width:22px;
                             height:22px;
-                            background-color:#FAAF19;
+                            background-color:#81B294;
                             border:5px solid #00608C;
                         ">
                     </div>
@@ -549,7 +549,7 @@
                         style="
                             width:22px;
                             height:22px;
-                            background-color:#FAAF19;
+                            background-color:#81B294;
                             border:5px solid #00608C;
                         ">
                     </div>
@@ -631,7 +631,7 @@
                         style="
                             width:22px;
                             height:22px;
-                            background-color:#FAAF19;
+                            background-color:#81B294;
                             border:5px solid #00608C;
                         ">
                     </div>
@@ -655,7 +655,7 @@
                         style="
                             width:22px;
                             height:22px;
-                            background-color:#FAAF19;
+                            background-color:#81B294;
                             border:5px solid #00608C;
                         ">
                     </div>
@@ -737,7 +737,7 @@
                         style="
                             width:22px;
                             height:22px;
-                            background-color:#FAAF19;
+                            background-color:#81B294;
                             border:5px solid #00608C;
                         ">
                     </div>
@@ -761,7 +761,7 @@
                         style="
                             width:22px;
                             height:22px;
-                            background-color:#FAAF19;
+                            background-color:#81B294;
                             border:5px solid #00608C;
                         ">
                     </div>

@@ -1,6 +1,6 @@
 <style>
 .footer{
-    background: #041C32;
+    background: #004C8B;
     color: rgba(255,255,255,0.8);
     padding-top: 90px;
 }

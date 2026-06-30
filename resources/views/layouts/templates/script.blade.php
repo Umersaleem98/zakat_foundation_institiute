@@ -30,6 +30,7 @@
 <script src="{{ asset('templates/lib/owlcarousel/owl.carousel.min.js') }}"></script>
 
 <!-- Template Javascript -->
+<script src="{{ asset('templates/js/bootstrap.min.js') }}"></script>
 <script src="{{ asset('templates/js/main.js') }}"></script>
 </body>
 
