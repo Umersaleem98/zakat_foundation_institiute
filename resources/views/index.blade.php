@@ -1,21 +1,26 @@
-@include('layouts.templates.head')
-    <title>Home</title>
+
+@include('layouts.home.head')
+<title>Zakat Foundation Institute</title>
+
 <body>
 
+ @include('layouts.home.topheader')
+ @include('layouts.home.header')
+ @include('layouts.home.hero')
+ @include('layouts.home.about')
+ @include('layouts.home.meetings')
+  @include('layouts.home.fact')
+ @include('layouts.home.apply')
+ @include('layouts.home.stories')
+ @include('layouts.home.partners')
+ @include('layouts.home.bot')
+ @include('layouts.home.footer')
 
-   @include('layouts.templates.header')
-   @include('layouts.templates.hero')
-   @include('layouts.templates.about')
-   @include('layouts.templates.count')
-   @include('layouts.templates.partner')
-   @include('layouts.templates.explore_program')
-   @include('layouts.templates.cards')
 
 
 
 
 
-   @include('layouts.templates.agent')
-   @include('layouts.templates.footer')
+ 
 
-@include('layouts.templates.script')
+ @include('layouts.home.script')
