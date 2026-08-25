@@ -1,185 +1,1632 @@
+<!-- ==========================================
+     APPLY NOW / ACADEMIC PROGRAMS SECTION
+========================================== -->
 <section class="apply-now" id="apply">
-  <div class="container">
-    <div class="row">
 
-      <!-- Left Application Cards -->
-      <div class="col-lg-6 align-self-center">
+    <div class="container">
+
+        <!-- ==========================================
+             SECTION HEADER
+        =========================================== -->
         <div class="row">
 
-          <!-- Programs Card -->
-          <div class="col-lg-12">
-            <div class="item">
-              <h3>EXPLORE OUR ACADEMIC PROGRAMS</h3>
+            <div class="col-lg-12">
 
-              <p>
-                Advance your career in humanitarian leadership and philanthropy
-                through ZFI's specialized graduate and professional programs.
-              </p>
+                <div class="apply-section-heading">
 
-              <div class="main-button-red">
-                <a
-                  href="https://www.zfinstitutes.com/programs/"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  Explore Programs
-                </a>
-              </div>
+                    <div class="apply-heading-badge">
+                        <span></span>
+                        ACADEMIC OPPORTUNITIES
+                        <span></span>
+                    </div>
+
+                    <h2>
+                        Explore Your Path with ZFI
+                    </h2>
+
+                    <p>
+                        Discover academic programs and fellowship opportunities
+                        designed to develop principled leaders in philanthropy,
+                        humanitarian service, and social impact.
+                    </p>
+
+                </div>
+
             </div>
-          </div>
-
-          <!-- Fellowship Card -->
-          <div class="col-lg-12">
-            <div class="item">
-              <h3>APPLY FOR A ZFI FELLOWSHIP</h3>
-
-              <p>
-                Join a community of professionals committed to strengthening
-                charitable organizations and creating meaningful social impact.
-              </p>
-
-              <div class="main-button-yellow">
-                <a
-                  href="https://www.zfinstitutes.com/fellowship/"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  Apply for Fellowship
-                </a>
-              </div>
-            </div>
-          </div>
 
         </div>
-      </div>
 
-      <!-- Right Program Accordions -->
-      <div class="col-lg-6">
-        <div class="accordions is-first-expanded">
 
-          <!-- Graduate Certificate -->
-          <article class="accordion">
-            <div class="accordion-head">
-              <span>Graduate Certificate</span>
+        <!-- ==========================================
+             MAIN CONTENT
+        ========================================== -->
+        <div class="row apply-content-row">
 
-              <span class="icon">
-                <i class="icon fa fa-chevron-right"></i>
-              </span>
+
+            <!-- ==========================================
+                 LEFT SIDE
+            ========================================== -->
+            <div class="col-lg-6">
+
+                <div class="apply-left-content">
+
+                    <!-- Intro Heading -->
+                    <div class="apply-intro">
+
+                        <span class="apply-small-title">
+                            TAKE THE NEXT STEP
+                        </span>
+
+                        <h3>
+                            Build Knowledge.<br>
+                            <strong>Create Impact.</strong>
+                        </h3>
+
+                        <p>
+                            At ZFI, education goes beyond the classroom.
+                            Our programs prepare professionals to lead with
+                            knowledge, integrity, compassion, and purpose.
+                        </p>
+
+                    </div>
+
+
+                    <!-- ==========================================
+                         PROGRAMS CARD
+                    ========================================== -->
+                    <div class="apply-feature-card">
+
+                        <div class="feature-icon blue-icon">
+                            <i class="fa fa-graduation-cap"></i>
+                        </div>
+
+                        <div class="feature-content">
+
+                            <span class="feature-label">
+                                ACADEMIC PROGRAMS
+                            </span>
+
+                            <h3>
+                                Explore Our Academic Programs
+                            </h3>
+
+                            <p>
+                                Advance your career in humanitarian leadership
+                                and philanthropy through ZFI's specialized
+                                graduate and professional programs.
+                            </p>
+
+                            <a
+                                href="https://www.zfinstitutes.com/programs/"
+                                target="_blank"
+                                rel="noopener"
+                                class="feature-link"
+                            >
+                                Explore Programs
+                                <i class="fa fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ==========================================
+                         FELLOWSHIP CARD
+                    ========================================== -->
+                    <div class="apply-feature-card fellowship-feature">
+
+                        <div class="feature-icon green-icon">
+                            <i class="fa fa-users"></i>
+                        </div>
+
+                        <div class="feature-content">
+
+                            <span class="feature-label green-label">
+                                PROFESSIONAL DEVELOPMENT
+                            </span>
+
+                            <h3>
+                                Apply for a ZFI Fellowship
+                            </h3>
+
+                            <p>
+                                Join a community of professionals committed
+                                to strengthening charitable organizations
+                                and creating meaningful social impact.
+                            </p>
+
+                            <a
+                                href="https://www.zfinstitutes.com/fellowship/"
+                                target="_blank"
+                                rel="noopener"
+                                class="feature-link green-link"
+                            >
+                                Apply for Fellowship
+                                <i class="fa fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
             </div>
 
-            <div class="accordion-body">
-              <div class="content">
-                <p>
-                  Build essential knowledge and practical skills for effective
-                  work in philanthropy, nonprofit management, and the
-                  humanitarian sector.
-                  <br><br>
 
-                  <a
-                    href="https://www.zfinstitutes.com/program-graduate-certificate/"
-                    target="_blank"
-                    rel="noopener"
-                  >
-                    Learn More About the Graduate Certificate
-                  </a>
-                </p>
-              </div>
+            <!-- ==========================================
+                 RIGHT SIDE
+            ========================================== -->
+            <div class="col-lg-6">
+
+                <div class="apply-program-box">
+
+                    <!-- Box Header -->
+                    <div class="program-box-header">
+
+                        <div>
+
+                            <span>
+                                ACADEMIC PATHWAYS
+                            </span>
+
+                            <h3>
+                                Choose Your Program
+                            </h3>
+
+                        </div>
+
+                        <div class="program-box-icon">
+                            <i class="fa fa-book"></i>
+                        </div>
+
+                    </div>
+
+
+                    <!-- ==========================================
+                         ACCORDIONS
+                    ========================================== -->
+                    <div class="accordions is-first-expanded">
+
+
+                        <!-- ==========================================
+                             GRADUATE CERTIFICATE
+                        ========================================== -->
+                        <article class="accordion">
+
+                            <div class="accordion-head">
+
+                                <div class="accordion-title">
+
+                                    <div class="program-number">
+                                        01
+                                    </div>
+
+                                    <span>
+                                        Graduate Certificate
+                                    </span>
+
+                                </div>
+
+                                <span class="icon">
+                                    <i class="icon fa fa-chevron-right"></i>
+                                </span>
+
+                            </div>
+
+
+                            <div class="accordion-body">
+
+                                <div class="content">
+
+                                    <p>
+                                        Build essential knowledge and practical
+                                        skills for effective work in philanthropy,
+                                        nonprofit management, and the humanitarian
+                                        sector.
+                                    </p>
+
+                                    <a
+                                        href="https://www.zfinstitutes.com/program-graduate-certificate/"
+                                        target="_blank"
+                                        rel="noopener"
+                                        class="program-link"
+                                    >
+                                        Learn More About the Graduate Certificate
+                                        <i class="fa fa-arrow-right"></i>
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- ==========================================
+                             MASTER OF ARTS
+                        ========================================== -->
+                        <article class="accordion">
+
+                            <div class="accordion-head">
+
+                                <div class="accordion-title">
+
+                                    <div class="program-number">
+                                        02
+                                    </div>
+
+                                    <span>
+                                        Master of Arts
+                                    </span>
+
+                                </div>
+
+                                <span class="icon">
+                                    <i class="icon fa fa-chevron-right"></i>
+                                </span>
+
+                            </div>
+
+
+                            <div class="accordion-body">
+
+                                <div class="content">
+
+                                    <p>
+                                        Develop advanced academic and professional
+                                        expertise for leadership roles in philanthropy,
+                                        charitable organizations, and the wider
+                                        social-good sector.
+                                    </p>
+
+                                    <a
+                                        href="https://www.zfinstitutes.com/programs-masters-of-arts/"
+                                        target="_blank"
+                                        rel="noopener"
+                                        class="program-link"
+                                    >
+                                        Learn More About the Master of Arts
+                                        <i class="fa fa-arrow-right"></i>
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- ==========================================
+                             PROFESSIONAL DOCTORATE
+                        ========================================== -->
+                        <article class="accordion">
+
+                            <div class="accordion-head">
+
+                                <div class="accordion-title">
+
+                                    <div class="program-number">
+                                        03
+                                    </div>
+
+                                    <span>
+                                        Professional Doctorate in Humanitarian Leadership
+                                    </span>
+
+                                </div>
+
+                                <span class="icon">
+                                    <i class="icon fa fa-chevron-right"></i>
+                                </span>
+
+                            </div>
+
+
+                            <div class="accordion-body">
+
+                                <div class="content">
+
+                                    <p>
+                                        Prepare for senior leadership through
+                                        advanced research, strategic thinking,
+                                        and practical approaches to complex
+                                        humanitarian challenges.
+                                    </p>
+
+                                    <a
+                                        href="https://www.zfinstitutes.com/program-phd/"
+                                        target="_blank"
+                                        rel="noopener"
+                                        class="program-link"
+                                    >
+                                        Learn More About the Professional Doctorate
+                                        <i class="fa fa-arrow-right"></i>
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- ==========================================
+                             FELLOWSHIP
+                        ========================================== -->
+                        <article class="accordion last-accordion">
+
+                            <div class="accordion-head">
+
+                                <div class="accordion-title">
+
+                                    <div class="program-number">
+                                        04
+                                    </div>
+
+                                    <span>
+                                        Fellowship
+                                    </span>
+
+                                </div>
+
+                                <span class="icon">
+                                    <i class="icon fa fa-chevron-right"></i>
+                                </span>
+
+                            </div>
+
+
+                            <div class="accordion-body">
+
+                                <div class="content">
+
+                                    <p>
+                                        The ZFI Fellowship supports dedicated
+                                        professionals seeking specialized education,
+                                        professional development, and greater impact
+                                        within Muslim charitable organizations.
+                                    </p>
+
+                                    <a
+                                        href="https://www.zfinstitutes.com/fellowship/"
+                                        target="_blank"
+                                        rel="noopener"
+                                        class="program-link"
+                                    >
+                                        Learn More About the Fellowship
+                                        <i class="fa fa-arrow-right"></i>
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
             </div>
-          </article>
-
-          <!-- Master of Arts -->
-          <article class="accordion">
-            <div class="accordion-head">
-              <span>Master of Arts</span>
-
-              <span class="icon">
-                <i class="icon fa fa-chevron-right"></i>
-              </span>
-            </div>
-
-            <div class="accordion-body">
-              <div class="content">
-                <p>
-                  Develop advanced academic and professional expertise for
-                  leadership roles in philanthropy, charitable organizations,
-                  and the wider social-good sector.
-                  <br><br>
-
-                  <a
-                    href="https://www.zfinstitutes.com/programs-masters-of-arts/"
-                    target="_blank"
-                    rel="noopener"
-                  >
-                    Learn More About the Master of Arts
-                  </a>
-                </p>
-              </div>
-            </div>
-          </article>
-
-          <!-- Professional Doctorate -->
-          <article class="accordion">
-            <div class="accordion-head">
-              <span>Professional Doctorate in Humanitarian Leadership</span>
-
-              <span class="icon">
-                <i class="icon fa fa-chevron-right"></i>
-              </span>
-            </div>
-
-            <div class="accordion-body">
-              <div class="content">
-                <p>
-                  Prepare for senior leadership through advanced research,
-                  strategic thinking, and practical approaches to complex
-                  humanitarian challenges.
-                  <br><br>
-
-                  <a
-                    href="https://www.zfinstitutes.com/program-phd/"
-                    target="_blank"
-                    rel="noopener"
-                  >
-                    Learn More About the Professional Doctorate
-                  </a>
-                </p>
-              </div>
-            </div>
-          </article>
-
-          <!-- Fellowship -->
-          <article class="accordion last-accordion">
-            <div class="accordion-head">
-              <span>Fellowship</span>
-
-              <span class="icon">
-                <i class="icon fa fa-chevron-right"></i>
-              </span>
-            </div>
-
-            <div class="accordion-body">
-              <div class="content">
-                <p>
-                  The ZFI Fellowship supports dedicated professionals seeking
-                  specialized education, professional development, and greater
-                  impact within Muslim charitable organizations.
-                  <br><br>
-
-                  <a
-                    href="https://www.zfinstitutes.com/fellowship/"
-                    target="_blank"
-                    rel="noopener"
-                  >
-                    Learn More About the Fellowship
-                  </a>
-                </p>
-              </div>
-            </div>
-          </article>
 
         </div>
-      </div>
 
     </div>
-  </div>
+
 </section>
+
+
+<!-- ==========================================
+     APPLY NOW SECTION CSS
+========================================== -->
+<style>
+
+    /* ==========================================
+       ZFI COLORS
+    ========================================== */
+
+    :root {
+        --zfi-blue: #055296;
+        --zfi-light-blue: #85A7D5;
+        --zfi-green: #82B295;
+
+        --zfi-dark: #17324d;
+        --zfi-text: #5b6d7d;
+        --zfi-border: #e5edf3;
+        --zfi-bg: #f8fafc;
+    }
+
+
+    /* ==========================================
+       MAIN SECTION
+    ========================================== */
+
+    .apply-now {
+
+        position: relative;
+
+        padding: 100px 0;
+
+        background:
+            #f8fafc;
+
+        overflow: hidden;
+
+    }
+
+
+    /* Very subtle top line */
+
+    .apply-now::before {
+
+        content: "";
+
+        position: absolute;
+
+        top: 0;
+
+        left: 0;
+
+        width: 100%;
+
+        height: 4px;
+
+        background:
+            linear-gradient(
+                90deg,
+                var(--zfi-blue),
+                var(--zfi-light-blue),
+                var(--zfi-green)
+            );
+
+    }
+
+
+    /* ==========================================
+       SECTION HEADER
+    ========================================== */
+
+    .apply-section-heading {
+
+        max-width: 760px;
+
+        margin: 0 auto 65px;
+
+        text-align: center;
+
+    }
+
+
+    .apply-heading-badge {
+
+        display: inline-flex;
+
+        align-items: center;
+
+        gap: 10px;
+
+        color:
+            var(--zfi-green);
+
+        font-size: 11px;
+
+        font-weight: 700;
+
+        letter-spacing: 2px;
+
+        margin-bottom: 17px;
+
+    }
+
+
+    .apply-heading-badge span {
+
+        display: block;
+
+        width: 25px;
+
+        height: 1px;
+
+        background:
+            var(--zfi-green);
+
+    }
+
+
+    .apply-section-heading h2 {
+
+        margin: 0;
+
+        color:
+            var(--zfi-blue);
+
+        font-size: 40px;
+
+        font-weight: 700;
+
+        line-height: 1.25;
+
+    }
+
+
+    .apply-section-heading p {
+
+        max-width: 690px;
+
+        margin: 18px auto 0;
+
+        color:
+            var(--zfi-text);
+
+        font-size: 15px;
+
+        line-height: 1.8;
+
+    }
+
+
+    /* ==========================================
+       CONTENT ROW
+    ========================================== */
+
+    .apply-content-row {
+
+        align-items: stretch;
+
+    }
+
+
+    /* ==========================================
+       LEFT CONTENT
+    ========================================== */
+
+    .apply-left-content {
+
+        height: 100%;
+
+        padding-right: 25px;
+
+    }
+
+
+    .apply-intro {
+
+        margin-bottom: 28px;
+
+    }
+
+
+    .apply-small-title {
+
+        display: block;
+
+        margin-bottom: 10px;
+
+        color:
+            var(--zfi-green);
+
+        font-size: 11px;
+
+        font-weight: 700;
+
+        letter-spacing: 1.7px;
+
+    }
+
+
+    .apply-intro h3 {
+
+        margin: 0 0 14px;
+
+        color:
+            var(--zfi-dark);
+
+        font-size: 31px;
+
+        font-weight: 400;
+
+        line-height: 1.25;
+
+    }
+
+
+    .apply-intro h3 strong {
+
+        color:
+            var(--zfi-blue);
+
+        font-weight: 700;
+
+    }
+
+
+    .apply-intro p {
+
+        max-width: 570px;
+
+        margin: 0;
+
+        color:
+            var(--zfi-text);
+
+        font-size: 14px;
+
+        line-height: 1.8;
+
+    }
+
+
+    /* ==========================================
+       FEATURE CARDS
+    ========================================== */
+
+    .apply-feature-card {
+
+        position: relative;
+
+        display: flex;
+
+        align-items: flex-start;
+
+        gap: 20px;
+
+        padding: 27px;
+
+        margin-bottom: 18px;
+
+        background:
+            #ffffff;
+
+        border:
+            1px solid var(--zfi-border);
+
+        border-radius: 14px;
+
+        box-shadow:
+            0 8px 30px rgba(5,82,150,0.055);
+
+        overflow: hidden;
+
+        transition:
+            all 0.35s ease;
+
+    }
+
+
+    .apply-feature-card::before {
+
+        content: "";
+
+        position: absolute;
+
+        top: 0;
+
+        left: 0;
+
+        width: 4px;
+
+        height: 100%;
+
+        background:
+            var(--zfi-blue);
+
+        transition:
+            width 0.35s ease;
+
+    }
+
+
+    .apply-feature-card:hover {
+
+        transform:
+            translateY(-4px);
+
+        border-color:
+            rgba(5,82,150,0.18);
+
+        box-shadow:
+            0 15px 40px rgba(5,82,150,0.10);
+
+    }
+
+
+    .apply-feature-card:hover::before {
+
+        width: 6px;
+
+    }
+
+
+    .fellowship-feature::before {
+
+        background:
+            var(--zfi-green);
+
+    }
+
+
+    /* ==========================================
+       FEATURE ICON
+    ========================================== */
+
+    .feature-icon {
+
+        flex:
+            0 0 52px;
+
+        width: 52px;
+
+        height: 52px;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        border-radius: 12px;
+
+        font-size: 19px;
+
+    }
+
+
+    .blue-icon {
+
+        background:
+            rgba(5,82,150,0.08);
+
+        color:
+            var(--zfi-blue);
+
+    }
+
+
+    .green-icon {
+
+        background:
+            rgba(130,178,149,0.13);
+
+        color:
+            #659978;
+
+    }
+
+
+    /* ==========================================
+       FEATURE CONTENT
+    ========================================== */
+
+    .feature-content {
+
+        flex: 1;
+
+    }
+
+
+    .feature-label {
+
+        display: block;
+
+        margin-bottom: 6px;
+
+        color:
+            var(--zfi-light-blue);
+
+        font-size: 10px;
+
+        font-weight: 700;
+
+        letter-spacing: 1.2px;
+
+    }
+
+
+    .green-label {
+
+        color:
+            var(--zfi-green);
+
+    }
+
+
+    .feature-content h3 {
+
+        margin: 0 0 9px;
+
+        color:
+            var(--zfi-blue);
+
+        font-size: 20px;
+
+        font-weight: 700;
+
+        line-height: 1.35;
+
+    }
+
+
+    .feature-content p {
+
+        margin: 0;
+
+        color:
+            var(--zfi-text);
+
+        font-size: 13.5px;
+
+        line-height: 1.7;
+
+    }
+
+
+    /* ==========================================
+       FEATURE LINK
+    ========================================== */
+
+    .feature-link {
+
+        display: inline-flex;
+
+        align-items: center;
+
+        gap: 9px;
+
+        margin-top: 15px;
+
+        color:
+            var(--zfi-blue) !important;
+
+        font-size: 12px;
+
+        font-weight: 700;
+
+        text-decoration: none !important;
+
+        transition:
+            all 0.3s ease;
+
+    }
+
+
+    .feature-link i {
+
+        font-size: 9px;
+
+        transition:
+            transform 0.3s ease;
+
+    }
+
+
+    .feature-link:hover {
+
+        color:
+            var(--zfi-green) !important;
+
+    }
+
+
+    .feature-link:hover i {
+
+        transform:
+            translateX(4px);
+
+    }
+
+
+    .green-link {
+
+        color:
+            #659978 !important;
+
+    }
+
+
+    /* ==========================================
+       RIGHT PROGRAM BOX
+    ========================================== */
+
+    .apply-program-box {
+
+        height: 100%;
+
+        padding: 30px;
+
+        background:
+            #ffffff;
+
+        border:
+            1px solid var(--zfi-border);
+
+        border-radius: 14px;
+
+        box-shadow:
+            0 10px 35px rgba(5,82,150,0.065);
+
+    }
+
+
+    /* ==========================================
+       PROGRAM HEADER
+    ========================================== */
+
+    .program-box-header {
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: space-between;
+
+        gap: 20px;
+
+        padding-bottom: 23px;
+
+        margin-bottom: 18px;
+
+        border-bottom:
+            1px solid #edf1f4;
+
+    }
+
+
+    .program-box-header span {
+
+        display: block;
+
+        margin-bottom: 5px;
+
+        color:
+            var(--zfi-green);
+
+        font-size: 10px;
+
+        font-weight: 700;
+
+        letter-spacing: 1.5px;
+
+    }
+
+
+    .program-box-header h3 {
+
+        margin: 0;
+
+        color:
+            var(--zfi-dark);
+
+        font-size: 23px;
+
+        font-weight: 700;
+
+    }
+
+
+    .program-box-icon {
+
+        flex:
+            0 0 48px;
+
+        width: 48px;
+
+        height: 48px;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        border-radius: 12px;
+
+        background:
+            var(--zfi-blue);
+
+        color:
+            #ffffff;
+
+        font-size: 17px;
+
+        box-shadow:
+            0 8px 20px rgba(5,82,150,0.16);
+
+    }
+
+
+    /* ==========================================
+       ACCORDION
+    ========================================== */
+
+    .apply-now .accordion {
+
+        margin-bottom: 10px;
+
+        background:
+            #f9fbfc;
+
+        border:
+            1px solid #e7eef3;
+
+        border-radius: 10px;
+
+        overflow: hidden;
+
+        transition:
+            all 0.3s ease;
+
+    }
+
+
+    .apply-now .accordion:hover {
+
+        border-color:
+            rgba(5,82,150,0.25);
+
+        background:
+            #ffffff;
+
+    }
+
+
+    /* ==========================================
+       ACCORDION HEADER
+    ========================================== */
+
+    .apply-now .accordion-head {
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: space-between;
+
+        gap: 15px;
+
+        min-height: 65px;
+
+        padding: 14px 17px;
+
+        cursor: pointer;
+
+        color:
+            var(--zfi-dark);
+
+        transition:
+            all 0.3s ease;
+
+    }
+
+
+    .apply-now .accordion-head:hover {
+
+        color:
+            var(--zfi-blue);
+
+    }
+
+
+    .accordion-title {
+
+        display: flex;
+
+        align-items: center;
+
+        gap: 13px;
+
+        min-width: 0;
+
+    }
+
+
+    .accordion-title > span:last-child {
+
+        color:
+            inherit;
+
+        font-size: 13.5px;
+
+        font-weight: 700;
+
+        line-height: 1.4;
+
+    }
+
+
+    /* ==========================================
+       PROGRAM NUMBER
+    ========================================== */
+
+    .program-number {
+
+        flex:
+            0 0 31px;
+
+        width: 31px;
+
+        height: 31px;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        border-radius: 8px;
+
+        background:
+            rgba(5,82,150,0.07);
+
+        color:
+            var(--zfi-blue);
+
+        font-size: 10px;
+
+        font-weight: 700;
+
+        transition:
+            all 0.3s ease;
+
+    }
+
+
+    .apply-now .accordion-head:hover
+    .program-number {
+
+        background:
+            var(--zfi-blue);
+
+        color:
+            #ffffff;
+
+    }
+
+
+    /* ==========================================
+       ACCORDION ARROW
+    ========================================== */
+
+    .apply-now .accordion-head .icon {
+
+        flex:
+            0 0 30px;
+
+        width: 30px;
+
+        height: 30px;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        border-radius: 50%;
+
+        background:
+            #ffffff;
+
+        border:
+            1px solid #e1e9ef;
+
+        color:
+            var(--zfi-blue);
+
+        font-size: 9px;
+
+        transition:
+            all 0.3s ease;
+
+    }
+
+
+    /* ==========================================
+       ACCORDION BODY
+    ========================================== */
+
+    .apply-now .accordion-body {
+
+        display: none;
+
+        padding:
+            0 17px 19px 61px;
+
+    }
+
+
+    .apply-now .accordion-body .content {
+
+        padding-top: 1px;
+
+    }
+
+
+    .apply-now .accordion-body p {
+
+        margin: 0;
+
+        color:
+            var(--zfi-text);
+
+        font-size: 12.5px;
+
+        line-height: 1.75;
+
+    }
+
+
+    /* ==========================================
+       PROGRAM LINK
+    ========================================== */
+
+    .program-link {
+
+        display: inline-flex;
+
+        align-items: center;
+
+        gap: 8px;
+
+        margin-top: 13px;
+
+        color:
+            var(--zfi-blue) !important;
+
+        font-size: 11.5px;
+
+        font-weight: 700;
+
+        text-decoration: none !important;
+
+        transition:
+            all 0.3s ease;
+
+    }
+
+
+    .program-link i {
+
+        font-size: 8px;
+
+        transition:
+            transform 0.3s ease;
+
+    }
+
+
+    .program-link:hover {
+
+        color:
+            var(--zfi-green) !important;
+
+    }
+
+
+    .program-link:hover i {
+
+        transform:
+            translateX(4px);
+
+    }
+
+
+    /* ==========================================
+       ACTIVE ACCORDION
+    ========================================== */
+
+    .apply-now .accordion.active {
+
+        background:
+            #ffffff;
+
+        border-color:
+            rgba(5,82,150,0.20);
+
+        box-shadow:
+            0 7px 22px rgba(5,82,150,0.07);
+
+    }
+
+
+    .apply-now .accordion.active
+    .program-number {
+
+        background:
+            var(--zfi-blue);
+
+        color:
+            #ffffff;
+
+    }
+
+
+    .apply-now .accordion.active
+    .accordion-head {
+
+        color:
+            var(--zfi-blue);
+
+    }
+
+
+    .apply-now .accordion.active
+    .accordion-head .icon {
+
+        background:
+            var(--zfi-blue);
+
+        border-color:
+            var(--zfi-blue);
+
+        color:
+            #ffffff;
+
+        transform:
+            rotate(90deg);
+
+    }
+
+
+    /* ==========================================
+       TABLET
+    ========================================== */
+
+    @media (max-width: 991px) {
+
+        .apply-now {
+
+            padding: 80px 0;
+
+        }
+
+
+        .apply-section-heading {
+
+            margin-bottom: 50px;
+
+        }
+
+
+        .apply-section-heading h2 {
+
+            font-size: 33px;
+
+        }
+
+
+        .apply-left-content {
+
+            padding-right: 0;
+
+            margin-bottom: 35px;
+
+        }
+
+
+        .apply-program-box {
+
+            height: auto;
+
+        }
+
+    }
+
+
+    /* ==========================================
+       MOBILE
+    ========================================== */
+
+    @media (max-width: 767px) {
+
+        .apply-now {
+
+            padding: 65px 0;
+
+        }
+
+
+        .apply-section-heading {
+
+            margin-bottom: 40px;
+
+        }
+
+
+        .apply-section-heading h2 {
+
+            font-size: 27px;
+
+        }
+
+
+        .apply-section-heading p {
+
+            font-size: 13.5px;
+
+        }
+
+
+        .apply-intro h3 {
+
+            font-size: 27px;
+
+        }
+
+
+        .apply-feature-card {
+
+            padding: 23px;
+
+        }
+
+
+        .feature-icon {
+
+            flex:
+                0 0 45px;
+
+            width: 45px;
+
+            height: 45px;
+
+            font-size: 17px;
+
+        }
+
+
+        .feature-content h3 {
+
+            font-size: 18px;
+
+        }
+
+
+        .feature-content p {
+
+            font-size: 13px;
+
+        }
+
+
+        .apply-program-box {
+
+            padding: 22px 18px;
+
+        }
+
+
+        .program-box-header h3 {
+
+            font-size: 20px;
+
+        }
+
+
+        .program-box-icon {
+
+            flex:
+                0 0 42px;
+
+            width: 42px;
+
+            height: 42px;
+
+        }
+
+
+        .apply-now .accordion-head {
+
+            min-height: 60px;
+
+            padding: 13px 14px;
+
+        }
+
+
+        .accordion-title {
+
+            gap: 10px;
+
+        }
+
+
+        .accordion-title > span:last-child {
+
+            font-size: 12.5px;
+
+        }
+
+
+        .apply-now .accordion-body {
+
+            padding:
+                0 14px 18px 53px;
+
+        }
+
+    }
+
+
+    /* ==========================================
+       SMALL MOBILE
+    ========================================== */
+
+    @media (max-width: 480px) {
+
+        .apply-section-heading h2 {
+
+            font-size: 24px;
+
+        }
+
+
+        .apply-feature-card {
+
+            flex-direction: column;
+
+            padding: 22px;
+
+        }
+
+
+        .feature-icon {
+
+            flex:
+                0 0 45px;
+
+        }
+
+
+        .feature-link {
+
+            width: 100%;
+
+            justify-content: space-between;
+
+        }
+
+
+        .program-box-header {
+
+            align-items: flex-start;
+
+        }
+
+
+        .program-box-header h3 {
+
+            font-size: 18px;
+
+        }
+
+
+        .program-number {
+
+            display: none;
+
+        }
+
+
+        .apply-now .accordion-body {
+
+            padding-left: 14px;
+
+        }
+
+
+        .apply-now .accordion-head .icon {
+
+            flex:
+                0 0 27px;
+
+            width: 27px;
+
+            height: 27px;
+
+        }
+
+    }
+
+</style>
