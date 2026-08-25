@@ -87,6 +87,569 @@
     font-size: 36px;
   }
 
+}
+
+
+/* =========================================================
+   MISSION / VISION / MOTIVATION
+========================================================= */
+
+.services {
+
+  position: relative;
+
+  width: 100%;
+
+  margin-top: -135px;
+
+  margin-bottom: 0;
+
+  padding: 0 0 70px;
+
+  z-index: 20;
+
+}
+
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.services .container {
+
+  position: relative;
+
+  z-index: 21;
+
+}
+
+
+/* =========================================================
+   OWL CAROUSEL
+========================================================= */
+
+.services .owl-service-item {
+
+  position: relative;
+
+  width: 100%;
+
+}
+
+
+.services .owl-stage {
+
+  display: flex;
+
+  align-items: stretch;
+
+}
+
+
+.services .owl-item {
+
+  display: flex;
+
+  height: auto;
+
+}
+
+
+/* =========================================================
+   CARDS
+========================================================= */
+
+.services .owl-service-item .item {
+
+  display: flex;
+
+  flex-direction: column;
+
+  width: 100%;
+
+  min-height: 390px;
+
+  margin: 0 8px;
+
+  padding: 35px 30px;
+
+  border-radius: 20px;
+
+  background-color: #055296;
+
+  text-align: center;
+
+  box-shadow:
+    0 12px 30px rgba(0, 0, 0, 0.15);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+
+}
+
+
+/* =========================================================
+   CARD HOVER
+========================================================= */
+
+.services .owl-service-item .item:hover {
+
+  transform: translateY(-6px);
+
+  box-shadow:
+    0 18px 38px rgba(0, 0, 0, 0.22);
+
+}
+
+
+/* =========================================================
+   FONT AWESOME ICON
+========================================================= */
+
+.services .owl-service-item .item .icon {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  min-height: 90px;
+
+  margin-bottom: 20px;
+
+}
+
+
+/*
+|--------------------------------------------------------------------------
+| Font Awesome Icon Color
+|--------------------------------------------------------------------------
+*/
+
+.services .owl-service-item .item .icon i {
+
+  color: #82B295;
+
+  font-size: 60px;
+
+  line-height: 1;
+
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease;
+
+}
+
+
+/* =========================================================
+   ICON HOVER
+========================================================= */
+
+.services .owl-service-item .item:hover .icon i {
+
+  color: #82B295;
+
+  transform: scale(1.08);
+
+}
+
+
+/* =========================================================
+   CARD CONTENT
+========================================================= */
+
+.services .owl-service-item .item .down-content {
+
+  display: flex;
+
+  flex: 1;
+
+  flex-direction: column;
+
+  align-items: center;
+
+}
+
+
+/* =========================================================
+   CARD HEADING
+========================================================= */
+
+.services .owl-service-item .item .down-content h4 {
+
+  min-height: 36px;
+
+  margin: 0 0 15px;
+
+  color: #ffffff;
+
+  font-family: "Poppins", sans-serif;
+
+  font-size: 22px;
+
+  font-weight: 700;
+
+  line-height: 1.4;
+
+}
+
+
+/* =========================================================
+   CARD PARAGRAPH
+========================================================= */
+
+.services .owl-service-item .item .down-content p {
+
+  margin: 0;
+
+  color: #ffffff;
+
+  font-family: "Poppins", sans-serif;
+
+  font-size: 14px;
+
+  line-height: 1.8;
+
+}
+
+
+/* =========================================================
+   OWL NAVIGATION
+========================================================= */
+
+.services .owl-nav {
+
+  display: inline-block !important;
+
+  text-align: center;
+
+  position: absolute;
+
+  width: 100%;
+
+  top: 50%;
+
+  transform: translateY(-25px);
+
+  pointer-events: none;
+
+}
+
+
+.services .owl-nav .owl-prev,
+.services .owl-nav .owl-next {
+
+  pointer-events: auto;
+
+  outline: none;
+
+  position: absolute;
+
+  width: 50px;
+
+  height: 50px;
+
+  border-radius: 50%;
+
+  background-color: #ffffff !important;
+
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.15);
+
+  transition: all 0.3s ease;
+
+}
+
+
+/* =========================================================
+   PREVIOUS BUTTON
+========================================================= */
+
+.services .owl-nav .owl-prev {
+
+  left: -65px;
+
+}
+
+
+/* =========================================================
+   NEXT BUTTON
+========================================================= */
+
+.services .owl-nav .owl-next {
+
+  right: -65px;
+
+}
+
+
+/* =========================================================
+   HIDE DEFAULT TEXT
+========================================================= */
+
+.services .owl-nav .owl-prev span,
+.services .owl-nav .owl-next span {
+
+  opacity: 0;
+
+}
+
+
+/* =========================================================
+   PREVIOUS ARROW
+========================================================= */
+
+.services .owl-nav .owl-prev::before {
+
+  display: inline-block;
+
+  font-family: "FontAwesome";
+
+  color: #1e1e1e;
+
+  font-size: 25px;
+
+  font-weight: 700;
+
+  content: "\f104";
+
+  width: 50px;
+
+  height: 50px;
+
+  border-radius: 50%;
+
+  line-height: 50px;
+
+}
+
+
+/* =========================================================
+   NEXT ARROW
+========================================================= */
+
+.services .owl-nav .owl-next::before {
+
+  display: inline-block;
+
+  font-family: "FontAwesome";
+
+  color: #1e1e1e;
+
+  font-size: 25px;
+
+  font-weight: 700;
+
+  content: "\f105";
+
+  width: 50px;
+
+  height: 50px;
+
+  border-radius: 50%;
+
+  line-height: 50px;
+
+}
+
+
+/* =========================================================
+   NAVIGATION HOVER
+========================================================= */
+
+.services .owl-nav .owl-prev:hover,
+.services .owl-nav .owl-next:hover {
+
+  background-color: #82B295 !important;
+
+  transform: scale(1.08);
+
+}
+
+
+.services .owl-nav .owl-prev:hover::before,
+.services .owl-nav .owl-next:hover::before {
+
+  color: #ffffff;
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1199px) {
+
+  .services .owl-nav .owl-prev {
+
+    left: -25px;
+
+  }
+
+  .services .owl-nav .owl-next {
+
+    right: -25px;
+
+  }
+
+}
+
+
+@media (max-width: 991px) {
+
+  .services {
+
+    margin-top: -100px;
+
+    padding-bottom: 60px;
+
+  }
+
+
+  .services .owl-service-item .item {
+
+    min-height: 410px;
+
+    padding: 30px 25px;
+
+  }
+
+
+  .services .owl-service-item .item .down-content h4 {
+
+    font-size: 20px;
+
+  }
+
+
+  .services .owl-nav .owl-prev {
+
+    left: -10px;
+
+  }
+
+
+  .services .owl-nav .owl-next {
+
+    right: -10px;
+
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 767px) {
+
+  .services {
+
+    margin-top: -55px;
+
+    padding-bottom: 45px;
+
+  }
+
+
+  .services .owl-service-item .item {
+
+    min-height: 380px;
+
+    margin: 0 5px;
+
+    padding: 30px 22px;
+
+    border-radius: 18px;
+
+  }
+
+
+  .services .owl-service-item .item .icon {
+
+    min-height: 80px;
+
+    margin-bottom: 15px;
+
+  }
+
+
+  .services .owl-service-item .item .icon i {
+
+    font-size: 52px;
+
+  }
+
+
+  .services .owl-service-item .item .down-content h4 {
+
+    min-height: auto;
+
+    font-size: 20px;
+
+  }
+
+
+  .services .owl-service-item .item .down-content p {
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+  }
+
+
+  /*
+  |--------------------------------------------------------------------------
+  | Hide Navigation on Mobile
+  |--------------------------------------------------------------------------
+  */
+
+  .services .owl-nav {
+
+    display: none !important;
+
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+  .services {
+
+    margin-top: -40px;
+
+    padding-bottom: 40px;
+
+  }
+
+
+  .services .owl-service-item .item {
+
+    min-height: 400px;
+
+    padding: 25px 18px;
+
+  }
+
+
+  .services .owl-service-item .item .icon i {
+
+    font-size: 48px;
+
+  }
+
+}
+
 </style>
 
 
@@ -162,604 +725,6 @@
 <!-- ***** Main Banner Area End ***** -->
 
 
-
-<!-- =========================================================
-     MISSION / VISION / MOTIVATION CSS
-========================================================== -->
-
-<style>
-
-  /*
-  |--------------------------------------------------------------------------
-  | Services / Mission Vision Motivation
-  |--------------------------------------------------------------------------
-  */
-
-  .services {
-
-    position: relative;
-
-    width: 100%;
-
-    /*
-     * Pull the cards upward over the bottom
-     * portion of the banner.
-     */
-    margin-top: -135px;
-
-    /*
-     * Space below the cards so the next
-     * section does not overlap.
-     */
-    margin-bottom: 0;
-
-    padding: 0 0 70px;
-
-    z-index: 20;
-
-  }
-
-
-  /*
-  |--------------------------------------------------------------------------
-  | Container
-  |--------------------------------------------------------------------------
-  */
-
-  .services .container {
-
-    position: relative;
-
-    z-index: 21;
-
-  }
-
-
-  /*
-  |--------------------------------------------------------------------------
-  | Owl Carousel
-  |--------------------------------------------------------------------------
-  */
-
-  .services .owl-service-item {
-
-    position: relative;
-
-    width: 100%;
-
-  }
-
-
-  /*
-  |--------------------------------------------------------------------------
-  | Equal Height Carousel
-  |--------------------------------------------------------------------------
-  */
-
-  .services .owl-stage {
-
-    display: flex;
-
-    align-items: stretch;
-
-  }
-
-
-  .services .owl-item {
-
-    display: flex;
-
-    height: auto;
-
-  }
-
-
-  /*
-  |--------------------------------------------------------------------------
-  | Cards
-  |--------------------------------------------------------------------------
-  */
-
-  .services .owl-service-item .item {
-
-    display: flex;
-
-    flex-direction: column;
-
-    width: 100%;
-
-    min-height: 390px;
-
-    margin: 0 8px;
-
-    padding: 35px 30px;
-
-    border-radius: 20px;
-
-    background-color: #055296;
-
-    text-align: center;
-
-    box-shadow:
-      0 12px 30px rgba(0, 0, 0, 0.15);
-
-    transition:
-      transform 0.3s ease,
-      box-shadow 0.3s ease;
-
-  }
-
-
-  /*
-  |--------------------------------------------------------------------------
-  | Card Hover
-  |--------------------------------------------------------------------------
-  */
-
-  .services .owl-service-item .item:hover {
-
-    transform: translateY(-6px);
-
-    box-shadow:
-      0 18px 38px rgba(0, 0, 0, 0.22);
-
-  }
-
-
-  /*
-  |--------------------------------------------------------------------------
-  | Card Icons
-  |--------------------------------------------------------------------------
-  */
-
-  .services .owl-service-item .item .icon {
-
-    display: flex;
-
-    align-items: center;
-
-    justify-content: center;
-
-    min-height: 90px;
-
-    margin-bottom: 20px;
-
-  }
-
-
-  .services .owl-service-item .item .icon img {
-
-    display: block;
-
-    width: 70px;
-
-    height: 70px;
-
-    object-fit: contain;
-
-  }
-
-
-  /*
-  |--------------------------------------------------------------------------
-  | Card Content
-  |--------------------------------------------------------------------------
-  */
-
-  .services .owl-service-item .item .down-content {
-
-    display: flex;
-
-    flex: 1;
-
-    flex-direction: column;
-
-    align-items: center;
-
-  }
-
-
-  /*
-  |--------------------------------------------------------------------------
-  | Card Heading
-  |--------------------------------------------------------------------------
-  */
-
-  .services .owl-service-item .item .down-content h4 {
-
-    min-height: 36px;
-
-    margin: 0 0 15px;
-
-    color: #ffffff;
-
-    font-family: "Poppins", sans-serif;
-
-    font-size: 22px;
-
-    font-weight: 700;
-
-    line-height: 1.4;
-
-  }
-
-
-  /*
-  |--------------------------------------------------------------------------
-  | Card Paragraph
-  |--------------------------------------------------------------------------
-  */
-
-  .services .owl-service-item .item .down-content p {
-
-    margin: 0;
-
-    color: #ffffff;
-
-    font-family: "Poppins", sans-serif;
-
-    font-size: 14px;
-
-    line-height: 1.8;
-
-  }
-
-
-  /*
-  |--------------------------------------------------------------------------
-  | Owl Navigation
-  |--------------------------------------------------------------------------
-  */
-
-  .services .owl-nav {
-
-    display: inline-block !important;
-
-    text-align: center;
-
-    position: absolute;
-
-    width: 100%;
-
-    top: 50%;
-
-    transform: translateY(-25px);
-
-    pointer-events: none;
-
-  }
-
-
-  .services .owl-nav .owl-prev,
-  .services .owl-nav .owl-next {
-
-    pointer-events: auto;
-
-    outline: none;
-
-    position: absolute;
-
-    width: 50px;
-
-    height: 50px;
-
-    border-radius: 50%;
-
-    background-color: #ffffff !important;
-
-    box-shadow:
-      0 8px 20px rgba(0, 0, 0, 0.15);
-
-    transition: all 0.3s ease;
-
-  }
-
-
-  /*
-  |--------------------------------------------------------------------------
-  | Previous Button
-  |--------------------------------------------------------------------------
-  */
-
-  .services .owl-nav .owl-prev {
-
-    left: -65px;
-
-  }
-
-
-  /*
-  |--------------------------------------------------------------------------
-  | Next Button
-  |--------------------------------------------------------------------------
-  */
-
-  .services .owl-nav .owl-next {
-
-    right: -65px;
-
-  }
-
-
-  /*
-  |--------------------------------------------------------------------------
-  | Hide Default Text
-  |--------------------------------------------------------------------------
-  */
-
-  .services .owl-nav .owl-prev span,
-  .services .owl-nav .owl-next span {
-
-    opacity: 0;
-
-  }
-
-
-  /*
-  |--------------------------------------------------------------------------
-  | Previous Arrow
-  |--------------------------------------------------------------------------
-  */
-
-  .services .owl-nav .owl-prev::before {
-
-    display: inline-block;
-
-    font-family: "FontAwesome";
-
-    color: #1e1e1e;
-
-    font-size: 25px;
-
-    font-weight: 700;
-
-    content: "\f104";
-
-    width: 50px;
-
-    height: 50px;
-
-    border-radius: 50%;
-
-    line-height: 50px;
-
-  }
-
-
-  /*
-  |--------------------------------------------------------------------------
-  | Next Arrow
-  |--------------------------------------------------------------------------
-  */
-
-  .services .owl-nav .owl-next::before {
-
-    display: inline-block;
-
-    font-family: "FontAwesome";
-
-    color: #1e1e1e;
-
-    font-size: 25px;
-
-    font-weight: 700;
-
-    content: "\f105";
-
-    width: 50px;
-
-    height: 50px;
-
-    border-radius: 50%;
-
-    line-height: 50px;
-
-  }
-
-
-  /*
-  |--------------------------------------------------------------------------
-  | Navigation Hover
-  |--------------------------------------------------------------------------
-  */
-
-  .services .owl-nav .owl-prev:hover,
-  .services .owl-nav .owl-next:hover {
-
-    background-color: #82B295 !important;
-
-    transform: scale(1.08);
-
-  }
-
-
-  .services .owl-nav .owl-prev:hover::before,
-  .services .owl-nav .owl-next:hover::before {
-
-    color: #ffffff;
-
-  }
-
-
-  /*
-  |--------------------------------------------------------------------------
-  | TABLET
-  |--------------------------------------------------------------------------
-  */
-
-  @media (max-width: 1199px) {
-
-    .services .owl-nav .owl-prev {
-
-      left: -25px;
-
-    }
-
-    .services .owl-nav .owl-next {
-
-      right: -25px;
-
-    }
-
-  }
-
-
-  @media (max-width: 991px) {
-
-    .services {
-
-      margin-top: -100px;
-
-      padding-bottom: 60px;
-
-    }
-
-
-    .services .owl-service-item .item {
-
-      min-height: 410px;
-
-      padding: 30px 25px;
-
-    }
-
-
-    .services .owl-service-item .item .down-content h4 {
-
-      font-size: 20px;
-
-    }
-
-
-    .services .owl-nav .owl-prev {
-
-      left: -10px;
-
-    }
-
-
-    .services .owl-nav .owl-next {
-
-      right: -10px;
-
-    }
-
-  }
-
-
-  /*
-  |--------------------------------------------------------------------------
-  | MOBILE
-  |--------------------------------------------------------------------------
-  */
-
-  @media (max-width: 767px) {
-
-    .services {
-
-      /*
-       * Smaller overlap on mobile.
-       */
-      margin-top: -55px;
-
-      padding-bottom: 45px;
-
-    }
-
-
-    .services .owl-service-item .item {
-
-      min-height: 380px;
-
-      margin: 0 5px;
-
-      padding: 30px 22px;
-
-      border-radius: 18px;
-
-    }
-
-
-    .services .owl-service-item .item .icon {
-
-      min-height: 80px;
-
-      margin-bottom: 15px;
-
-    }
-
-
-    .services .owl-service-item .item .icon img {
-
-      width: 60px;
-
-      height: 60px;
-
-    }
-
-
-    .services .owl-service-item .item .down-content h4 {
-
-      min-height: auto;
-
-      font-size: 20px;
-
-    }
-
-
-    .services .owl-service-item .item .down-content p {
-
-      font-size: 13px;
-
-      line-height: 1.7;
-
-    }
-
-
-    /*
-     * Hide navigation arrows on mobile.
-     */
-
-    .services .owl-nav {
-
-      display: none !important;
-
-    }
-
-  }
-
-
-  /*
-  |--------------------------------------------------------------------------
-  | SMALL MOBILE
-  |--------------------------------------------------------------------------
-  */
-
-  @media (max-width: 480px) {
-
-    .services {
-
-      margin-top: -40px;
-
-      padding-bottom: 40px;
-
-    }
-
-
-    .services .owl-service-item .item {
-
-      min-height: 400px;
-
-      padding: 25px 18px;
-
-    }
-
-  }
-
-</style>
-
-
-
 <!-- =========================================================
      MISSION / VISION / MOTIVATION SECTION START
 ========================================================== -->
@@ -783,10 +748,10 @@
 
             <div class="icon">
 
-              <img
-                src="templates/assets/images/service-icon-01.png"
-                alt="ZFI Mission"
-              >
+              <i
+                class="fa fa-bullseye"
+                aria-hidden="true"
+              ></i>
 
             </div>
 
@@ -809,7 +774,6 @@
           </div>
 
 
-
           <!-- =================================================
                VISION CARD
           ================================================== -->
@@ -818,10 +782,10 @@
 
             <div class="icon">
 
-              <img
-                src="templates/assets/images/service-icon-02.png"
-                alt="ZFI Vision"
-              >
+              <i
+                class="fa fa-eye"
+                aria-hidden="true"
+              ></i>
 
             </div>
 
@@ -845,7 +809,6 @@
           </div>
 
 
-
           <!-- =================================================
                MOTIVATION CARD
           ================================================== -->
@@ -854,10 +817,10 @@
 
             <div class="icon">
 
-              <img
-                src="templates/assets/images/service-icon-03.png"
-                alt="ZFI Motivation"
-              >
+              <i
+                class="fa fa-heart"
+                aria-hidden="true"
+              ></i>
 
             </div>
 
