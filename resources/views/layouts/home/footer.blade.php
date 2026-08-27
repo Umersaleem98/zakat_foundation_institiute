@@ -18,7 +18,7 @@
 
           <a
             href="https://www.zfinstitutes.com/"
-            class="zfi-footer-logo"
+            class="zfi-footer-logo bg-light p-2"
             aria-label="Zakat Foundation Institute homepage"
           >
             <img
@@ -34,45 +34,45 @@
           </p>
 
           <!-- Social Media Links -->
-          <div class="zfi-footer-social">
+       <div class="zfi-footer-social">
 
-            <a
-              href="https://www.facebook.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="ZFI on Facebook"
-            >
-              <i class="fa fa-facebook"></i>
-            </a>
+  <a
+    href="https://www.facebook.com/"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="ZFI on Facebook"
+  >
+    <i class="fa fa-facebook"></i>
+  </a>
 
-            <a
-              href="https://www.instagram.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="ZFI on Instagram"
-            >
-              <i class="fa fa-instagram"></i>
-            </a>
+  <a
+    href="https://www.instagram.com/"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="ZFI on Instagram"
+  >
+    <i class="fa fa-instagram"></i>
+  </a>
 
-            <a
-              href="https://www.linkedin.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="ZFI on LinkedIn"
-            >
-              <i class="fa fa-linkedin"></i>
-            </a>
+  <a
+    href="https://www.linkedin.com/"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="ZFI on LinkedIn"
+  >
+    <i class="fa fa-linkedin"></i>
+  </a>
 
-            <a
-              href="https://www.youtube.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="ZFI on YouTube"
-            >
-              <i class="fa fa-youtube-play"></i>
-            </a>
+  <a
+    href="https://x.com/"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="ZFI on X"
+  >
+    <i class=" fa-x-twitter"></i>
+  </a>
 
-          </div>
+</div>
         </div>
       </div>
 
@@ -211,24 +211,14 @@
     </div>
 
     <!-- Footer Bottom -->
-    <div class="zfi-footer-bottom">
+    <div class="zfi-footer-bottom text-center">
 
       <p>
         &copy; <span id="zfi-current-year">2026</span>
         Zakat Foundation Institute. All Rights Reserved.
       </p>
 
-      <div class="zfi-footer-legal">
-        <a href="https://www.zfinstitutes.com/privacy-policy/">
-          Privacy Policy
-        </a>
-
-        <span></span>
-
-        <a href="https://www.zfinstitutes.com/terms-conditions/">
-          Terms &amp; Conditions
-        </a>
-      </div>
+      
 
     </div>
 

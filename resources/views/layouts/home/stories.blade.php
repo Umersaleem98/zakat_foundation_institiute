@@ -218,53 +218,7 @@
 
   </div>
 
-  <!-- Social Media Footer -->
-  <div class="container">
-    <div class="zfi-stories-social">
 
-      <span>Connect with the ZFI community</span>
-
-      <div class="zfi-social-icons">
-
-        <a
-          href="https://www.instagram.com/"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="ZFI Instagram"
-        >
-          <i class="fa fa-instagram"></i>
-        </a>
-
-        <a
-          href="https://www.facebook.com/"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="ZFI Facebook"
-        >
-          <i class="fa fa-facebook"></i>
-        </a>
-
-        <a
-          href="https://www.linkedin.com/"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="ZFI LinkedIn"
-        >
-          <i class="fa fa-linkedin"></i>
-        </a>
-
-        <a
-          href="https://www.youtube.com/"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="ZFI YouTube"
-        >
-          <i class="fa fa-youtube-play"></i>
-        </a>
-
-      </div>
-    </div>
-  </div>
 
 </section>
 

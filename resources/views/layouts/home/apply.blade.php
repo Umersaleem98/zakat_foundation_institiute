@@ -14,14 +14,10 @@
 
                 <div class="apply-section-heading">
 
-                    <div class="apply-heading-badge">
-                        <span></span>
-                        ACADEMIC OPPORTUNITIES
-                        <span></span>
-                    </div>
+                  
 
                     <h2>
-                        Explore Your Path with ZFI
+                        Explore your Humanitarian Leadership Education with ZFI
                     </h2>
 
                     <p>
@@ -114,41 +110,7 @@
                     <!-- ==========================================
                          FELLOWSHIP CARD
                     ========================================== -->
-                    <div class="apply-feature-card fellowship-feature">
-
-                        <div class="feature-icon green-icon">
-                            <i class="fa fa-users"></i>
-                        </div>
-
-                        <div class="feature-content">
-
-                            <span class="feature-label green-label">
-                                PROFESSIONAL DEVELOPMENT
-                            </span>
-
-                            <h3>
-                                Apply for a ZFI Fellowship
-                            </h3>
-
-                            <p>
-                                Join a community of professionals committed
-                                to strengthening charitable organizations
-                                and creating meaningful social impact.
-                            </p>
-
-                            <a
-                                href="https://www.zfinstitutes.com/fellowship/"
-                                target="_blank"
-                                rel="noopener"
-                                class="feature-link green-link"
-                            >
-                                Apply for Fellowship
-                                <i class="fa fa-arrow-right"></i>
-                            </a>
-
-                        </div>
-
-                    </div>
+                  
 
                 </div>
 

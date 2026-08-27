@@ -158,7 +158,7 @@
     order: 2;
     margin-top: -3px;
     margin-left: 2px;
-    border-top: 5px solid #055296;`
+    border-top: 5px solid #055296;
     border-right: 4px solid transparent;
     border-left: 4px solid transparent;
     content: "";
@@ -269,11 +269,11 @@
     transform: scale(1.25);
   }
 
-  /* Contact link */
+  /* Library, LMS and Contact action links */
 
-  .header-area .main-nav > .nav > li:last-child > a {
-    margin-left: 7px;
-    padding: 12px 19px;
+  .header-area .main-nav > .nav > li.nav-action > a {
+    margin-left: 4px;
+    padding: 12px 16px;
     border: 1px solid #055296;
     border-radius: 30px;
     background-color: #055296;
@@ -281,11 +281,11 @@
     font-weight: 600;
   }
 
-  .header-area .main-nav > .nav > li:last-child > a::after {
+  .header-area .main-nav > .nav > li.nav-action > a::after {
     display: none;
   }
 
-  .header-area .main-nav > .nav > li:last-child > a:hover {
+  .header-area .main-nav > .nav > li.nav-action > a:hover {
     border-color: #82B295;
     background-color: #82B295;
     color: white;
@@ -375,9 +375,11 @@
       font-size: 11px;
     }
 
-    .header-area .main-nav > .nav > li:last-child > a {
-      padding-right: 14px;
-      padding-left: 14px;
+    .header-area .main-nav > .nav > li.nav-action > a {
+      margin-left: 2px;
+      padding-right: 11px;
+      padding-left: 11px;
+      font-size: 10.5px;
     }
   }
 
@@ -455,9 +457,9 @@
       display: none;
     }
 
-    .header-area .main-nav > .nav > li:last-child > a {
+    .header-area .main-nav > .nav > li.nav-action > a {
       justify-content: center;
-      margin: 0;
+      margin: 7px 0 0;
       color: #ffffff;
     }
 
@@ -750,17 +752,30 @@
                   <a href="{{ url('/events') }}">Events</a>
                 </li>
 
-                <li>
-                  <a href="{{ url('/library') }}">Library</a>
-                </li>
               </ul>
             </li>
 
-            <li>
-              <a href="{{ url('/contact') }}">
-                Contact Us
+             <li>
+              <a href="{{ url('/') }}" class="active">
+                Contact
               </a>
             </li>
+
+            <!-- Direct Library Link -->
+            <li class="nav-action">
+              <a href="{{ url('/library') }}">
+                Library
+              </a>
+            </li>
+
+            <!-- Direct LMS Link -->
+            <li class="nav-action">
+              <a href="{{ url('/lms') }}">
+                LMS
+              </a>
+            </li>
+
+           
 
           </ul>
 

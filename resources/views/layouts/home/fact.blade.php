@@ -1,3 +1,6 @@
+<!-- AOS animation library CSS -->
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
 <!-- ***** ZFI Global Footprint Section Start ***** -->
 <section class="zfi-footprint" id="global-footprint">
   <div class="zfi-footprint-overlay"></div>
@@ -26,7 +29,14 @@
 
       <!-- Countries -->
       <div class="col-lg-4 col-md-6 col-sm-12">
-        <div class="zfi-stat-card">
+        <div
+          class="zfi-stat-card"
+          data-aos="zoom-in-up"
+          data-aos-duration="850"
+          data-aos-delay="0"
+          data-aos-offset="80"
+          data-aos-once="true"
+        >
           <div class="zfi-stat-icon">
             <i class="fa fa-globe"></i>
           </div>
@@ -44,7 +54,14 @@
 
       <!-- Currently Enrolled -->
       <div class="col-lg-4 col-md-6 col-sm-12">
-        <div class="zfi-stat-card">
+        <div
+          class="zfi-stat-card"
+          data-aos="zoom-in-up"
+          data-aos-duration="850"
+          data-aos-delay="150"
+          data-aos-offset="80"
+          data-aos-once="true"
+        >
           <div class="zfi-stat-icon">
             <i class="fa fa-graduation-cap"></i>
           </div>
@@ -62,7 +79,14 @@
 
       <!-- Alumni -->
       <div class="col-lg-4 col-md-6 col-sm-12">
-        <div class="zfi-stat-card">
+        <div
+          class="zfi-stat-card"
+          data-aos="zoom-in-up"
+          data-aos-duration="850"
+          data-aos-delay="300"
+          data-aos-offset="80"
+          data-aos-once="true"
+        >
           <div class="zfi-stat-icon">
             <i class="fa fa-users"></i>
           </div>
@@ -97,6 +121,11 @@
     background-repeat: no-repeat;
     background-size: cover;
     background-attachment: fixed;
+  }
+
+  .zfi-footprint,
+  .zfi-footprint * {
+    box-sizing: border-box;
   }
 
   /* Background overlay */
@@ -209,22 +238,13 @@
       background-color 0.4s ease,
       border-color 0.4s ease,
       box-shadow 0.4s ease;
-    animation: zfiCardEntrance 0.8s ease both;
   }
 
-  .zfi-stats-row > div:nth-child(2) .zfi-stat-card {
-    animation-delay: 0.15s;
-  }
-
-  .zfi-stats-row > div:nth-child(3) .zfi-stat-card {
-    animation-delay: 0.3s;
-  }
-
-  .zfi-stat-card:hover {
+  .zfi-stat-card.aos-animate:hover {
     border-color: rgba(130, 178, 149, 0.85);
     background: rgba(255, 255, 255, 0.2);
     box-shadow: 0 25px 60px rgba(0, 28, 58, 0.35);
-    transform: translateY(-12px);
+    transform: translateY(-12px) !important;
   }
 
   /* Icons */
@@ -249,6 +269,20 @@
   .zfi-stat-card:hover .zfi-stat-icon {
     background-color: #ffffff;
     transform: rotateY(360deg);
+  }
+
+  /* Icon pop starts after each card enters the viewport */
+
+  .zfi-stat-card.aos-animate .zfi-stat-icon {
+    animation: zfiIconPop 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  }
+
+  .zfi-stats-row > div:nth-child(2) .zfi-stat-card.aos-animate .zfi-stat-icon {
+    animation-delay: 0.15s;
+  }
+
+  .zfi-stats-row > div:nth-child(3) .zfi-stat-card.aos-animate .zfi-stat-icon {
+    animation-delay: 0.3s;
   }
 
   /* Numbers */
@@ -292,15 +326,20 @@
 
   /* Animations */
 
-  @keyframes zfiCardEntrance {
-    from {
+  @keyframes zfiIconPop {
+    0% {
       opacity: 0;
-      transform: translateY(45px);
+      transform: scale(0.45) rotate(-14deg);
     }
 
-    to {
+    65% {
       opacity: 1;
-      transform: translateY(0);
+      transform: scale(1.12) rotate(4deg);
+    }
+
+    100% {
+      opacity: 1;
+      transform: scale(1) rotate(0);
     }
   }
 
@@ -380,14 +419,51 @@
     .zfi-stat-icon {
       transition: none;
     }
+
+    [data-aos] {
+      opacity: 1 !important;
+      transform: none !important;
+      transition: none !important;
+    }
   }
 </style>
 
+<!-- AOS animation library JavaScript -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
 <script>
-  document.addEventListener("DOMContentLoaded", function () {
-    const footprintSection = document.querySelector("#global-footprint");
-    const counters = document.querySelectorAll(".zfi-counter");
+  (function () {
+    "use strict";
+
+    function initializeZfiFootprint() {
+    const footprintSection = document.getElementById("global-footprint");
+
+    if (!footprintSection || footprintSection.dataset.initialized === "true") {
+      if (typeof AOS !== "undefined") AOS.refresh();
+      return;
+    }
+
+    footprintSection.dataset.initialized = "true";
+
+    const counters = footprintSection.querySelectorAll(".zfi-counter");
     let countersStarted = false;
+
+    if (typeof AOS !== "undefined") {
+      AOS.init({
+        once: true,
+        duration: 850,
+        easing: "ease-out-cubic",
+        offset: 80,
+        anchorPlacement: "top-bottom",
+        disable: function () {
+          return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        }
+      });
+
+      setTimeout(function () {
+        AOS.refresh();
+      }, 300);
+    }
 
     function startCounters() {
       if (countersStarted) return;
@@ -441,5 +517,18 @@
     } else {
       startCounters();
     }
-  });
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", initializeZfiFootprint);
+    } else {
+      initializeZfiFootprint();
+    }
+
+    if (typeof jQuery !== "undefined") {
+      jQuery(window).on("elementor/frontend/init", function () {
+        setTimeout(initializeZfiFootprint, 400);
+      });
+    }
+  })();
 </script>

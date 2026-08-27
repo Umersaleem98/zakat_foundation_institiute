@@ -20,12 +20,10 @@
 
                 <div class="executive-section-heading">
 
-                    <span class="executive-label">
-                        Leadership Message
-                    </span>
+                   
 
                     <h2>
-                        Message from the Executive Director
+                        Message from Our Leadership
                     </h2>
 
                     <div class="heading-line"></div>
@@ -35,6 +33,77 @@
             </div>
         </div>
 
+
+        <!-- Leadership slider -->
+        <div class="leadership-slider" aria-roledescription="carousel">
+
+          <!-- Chairman Message: First Slide -->
+          <article class="leadership-slide is-active" data-slide="0" aria-hidden="false">
+            <div class="row align-items-center executive-wrapper">
+              <div class="col-lg-5 col-md-12">
+                <div class="executive-image-wrapper">
+                  <div class="image-decoration decoration-one"></div>
+                  <div class="image-decoration decoration-two"></div>
+
+                  <div class="executive-image-card">
+                    <img
+                      src="templates/assets/images/team/chairman.jpg.jpeg"
+                      alt="Mr. Halil Demir - Chairman"
+                      class="executive-image"
+                    >
+                    <div class="executive-image-overlay"></div>
+                    <div class="executive-identity">
+                      <div class="identity-accent"></div>
+                      <div>
+                        <h3>Mr. Halil Demir</h3>
+                        <span>Chairman</span>
+                        <small>Zakat Foundation Institute</small>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-lg-7 col-md-12">
+                <div class="executive-content">
+                  <div class="content-top">
+                    
+                    <div>
+                      <h3>Message from Our Chairman</h3>
+                    </div>
+                  </div>
+
+                  <div class="message-text chairman-message-text">
+                    <p>
+                     Education is among the most enduring forms of empowerment. At Zakat Foundation Institute (ZFI), we believe that meaningful humanitarian progress begins with leaders who are intellectually prepared, ethically grounded, and deeply committed to service.
+                    </p>
+                    <p>
+                      ZFI was established to respond to a critical need within the humanitarian and nonprofit sectors: leadership that combines academic rigor with moral clarity and real-world relevance. Our programs are designed to cultivate individuals who can think critically, lead responsibly, and serve communities with integrity.
+                    </p>
+                    <p>
+                      This mission is made possible through the continued support of Zakat Foundation of America (ZFA). By investing in education, ZFA enables ZFI to develop programs that strengthen individuals, institutions, and communities for the long term.
+                    </p>
+                    <p>
+                     We are grateful to ZFA's donors whose trust and generosity support this vision. Their contributions help ensure that education remains a catalyst for ethical leadership and sustainable impact across the globe.
+                    </p>
+                  </div>
+
+                  <div class="executive-footer">
+                    <div class="executive-signature">
+                      <span class="signature-line"></span>
+                      <div>
+                        <strong>Mr. Halil Demir</strong>
+                        <small>Chairman, Zakat Foundation Institute</small>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Executive Director Message: Second Slide -->
+          <article class="leadership-slide" data-slide="1" aria-hidden="true">
 
         <!-- ==========================================
              MAIN CONTENT
@@ -102,19 +171,13 @@
                     <!-- Glass Header -->
                     <div class="content-top">
 
-                        <span class="quote-icon">
-                            <i class="fa fa-quote-left"></i>
-                        </span>
+                        
 
                         <div>
 
-                            <span class="message-label">
-                                A Message from Our Leadership
-                            </span>
 
-                            <h3>
-                                Knowledge, Compassion &amp; Service
-                            </h3>
+
+                            <h3>Message from Our Executive Director</h3>
 
                         </div>
 
@@ -247,6 +310,25 @@
                 </div>
 
             </div>
+
+        </div>
+
+          </article>
+
+          <div class="leadership-controls" aria-label="Leadership message controls">
+            <button class="leadership-arrow leadership-prev" type="button" aria-label="Previous message">
+              <i class="fa fa-arrow-left" aria-hidden="true"></i>
+            </button>
+
+            <div class="leadership-dots" role="tablist" aria-label="Choose a leadership message">
+              <button class="leadership-dot is-active" type="button" data-go-to="0" aria-label="Show Chairman message" aria-selected="true"></button>
+              <button class="leadership-dot" type="button" data-go-to="1" aria-label="Show Executive Director message" aria-selected="false"></button>
+            </div>
+
+            <button class="leadership-arrow leadership-next" type="button" aria-label="Next message">
+              <i class="fa fa-arrow-right" aria-hidden="true"></i>
+            </button>
+          </div>
 
         </div>
 
@@ -1470,4 +1552,189 @@
 
     }
 
+    /* ==========================================
+       LEADERSHIP SLIDER
+    ========================================== */
+
+    .leadership-slider {
+        position: relative;
+        z-index: 2;
+    }
+
+    .leadership-slide {
+        display: none;
+    }
+
+    .leadership-slide.is-active {
+        display: block;
+        animation: leadershipSlideIn 0.65s cubic-bezier(.22,.61,.36,1) both;
+    }
+
+    .leadership-controls {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 18px;
+        margin-top: 42px;
+    }
+
+    .leadership-arrow {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 48px;
+        padding: 0;
+        border: 1px solid rgba(5, 82, 150, 0.18);
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.72);
+        color: var(--zfi-blue);
+        box-shadow: 0 10px 28px rgba(22, 50, 79, 0.12);
+        cursor: pointer;
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        transition: transform 0.3s ease, color 0.3s ease,
+                    background-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .leadership-arrow:hover,
+    .leadership-arrow:focus-visible {
+        color: #fff;
+        background-color: var(--zfi-blue);
+        box-shadow: 0 14px 30px rgba(5, 82, 150, 0.25);
+        transform: translateY(-3px);
+        outline: none;
+    }
+
+    .leadership-dots {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        padding: 10px 14px;
+        border: 1px solid rgba(255, 255, 255, 0.72);
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.52);
+        box-shadow: 0 8px 24px rgba(22, 50, 79, 0.08);
+    }
+
+    .leadership-dot {
+        width: 10px;
+        height: 10px;
+        padding: 0;
+        border: 0;
+        border-radius: 999px;
+        background-color: rgba(5, 82, 150, 0.25);
+        cursor: pointer;
+        transition: width 0.3s ease, background-color 0.3s ease;
+    }
+
+    .leadership-dot.is-active {
+        width: 30px;
+        background-color: var(--zfi-green);
+    }
+
+    @keyframes leadershipSlideIn {
+        from {
+            opacity: 0;
+            transform: translateX(32px);
+        }
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+
+    @media (max-width: 767px) {
+        .leadership-controls {
+            margin-top: 30px;
+        }
+
+        .leadership-arrow {
+            width: 44px;
+            height: 44px;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .leadership-slide.is-active {
+            animation: none;
+        }
+
+        .leadership-arrow,
+        .leadership-dot {
+            transition: none;
+        }
+    }
+
 </style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const slider = document.querySelector('.leadership-slider');
+
+    if (!slider) return;
+
+    const slides = Array.from(slider.querySelectorAll('.leadership-slide'));
+    const dots = Array.from(slider.querySelectorAll('.leadership-dot'));
+    const previousButton = slider.querySelector('.leadership-prev');
+    const nextButton = slider.querySelector('.leadership-next');
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let currentSlide = 0;
+    let autoPlayTimer;
+
+    function showSlide(index) {
+        currentSlide = (index + slides.length) % slides.length;
+
+        slides.forEach(function (slide, slideIndex) {
+            const active = slideIndex === currentSlide;
+            slide.classList.toggle('is-active', active);
+            slide.setAttribute('aria-hidden', String(!active));
+        });
+
+        dots.forEach(function (dot, dotIndex) {
+            const active = dotIndex === currentSlide;
+            dot.classList.toggle('is-active', active);
+            dot.setAttribute('aria-selected', String(active));
+        });
+    }
+
+    function startAutoPlay() {
+        if (reduceMotion) return;
+        window.clearInterval(autoPlayTimer);
+        autoPlayTimer = window.setInterval(function () {
+            showSlide(currentSlide + 1);
+        }, 9000);
+    }
+
+    previousButton.addEventListener('click', function () {
+        showSlide(currentSlide - 1);
+        startAutoPlay();
+    });
+
+    nextButton.addEventListener('click', function () {
+        showSlide(currentSlide + 1);
+        startAutoPlay();
+    });
+
+    dots.forEach(function (dot) {
+        dot.addEventListener('click', function () {
+            showSlide(Number(dot.dataset.goTo));
+            startAutoPlay();
+        });
+    });
+
+    slider.addEventListener('mouseenter', function () {
+        window.clearInterval(autoPlayTimer);
+    });
+
+    slider.addEventListener('mouseleave', startAutoPlay);
+    slider.addEventListener('focusin', function () {
+        window.clearInterval(autoPlayTimer);
+    });
+
+    slider.addEventListener('focusout', startAutoPlay);
+
+    showSlide(0);
+    startAutoPlay();
+});
+</script>

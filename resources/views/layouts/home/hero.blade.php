@@ -1,35 +1,46 @@
+<!-- AOS animation library CSS -->
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
 
 <style>
+/* Keep sizing consistent inside WordPress themes */
+.main-banner,
+.main-banner *,
+.services,
+.services * { box-sizing: border-box; }
 
 .main-banner {
   position: relative;
-  max-height: 100%;
+  height: 100vh;
+  min-height: 650px;
   overflow: hidden;
   margin-bottom: -7px;
 }
 
 #bg-video {
-    min-width: 100%;
-    min-height: 100vh;
-    max-width: 100%;
-    max-height: 100vh;
-    object-fit: cover;
-    z-index: -1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
-#bg-video::-webkit-media-controls {
-    display: none !important;
-}
+#bg-video::-webkit-media-controls { display: none !important; }
 
 .video-overlay {
-    position: absolute;
-    background-color: rgba(31,39,43,0.75);
-    top: 0;
-    left: 0;
-    bottom: 0;
-    right: 0;
-    width: 100%;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  background: linear-gradient(90deg, rgba(18,31,39,.88) 0%, rgba(31,39,43,.72) 55%, rgba(31,39,43,.48) 100%);
 }
+
+.main-banner .container,
+.services .container {
+  width: min(1170px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+.main-banner .container,
+.main-banner .row,
+.main-banner .col-lg-12 { height: 100%; }
 
 .main-banner .caption {
   position: absolute;
@@ -38,822 +49,333 @@
 }
 
 .main-banner .caption h6 {
-  margin-top: 0px;
-  font-size: 15px;
-  text-transform: uppercase;
-  font-weight: 600;
+  margin: 0;
   color: #fff;
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
   letter-spacing: 1px;
+  text-transform: uppercase;
 }
 
 .main-banner .caption h2 {
-  margin-top: 20px;
-  margin-bottom: 20px;
-  font-size: 36px;
-  text-transform: uppercase;
-  font-weight: 800;
+  max-width: 780px;
+  margin: 20px 0;
   color: #fff;
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(36px, 4.3vw, 62px);
+  font-weight: 800;
   letter-spacing: 1px;
+  line-height: 1.14;
+  text-transform: uppercase;
 }
 
 .main-banner .caption h2 em {
+  color: #82b295;
   font-style: normal;
-  color: #82B295;
   font-weight: 900;
 }
 
 .main-banner .caption p {
-  color: #fff;
-  font-size: 14px;
-  max-width: 570px;
-}
-
-.main-banner .caption .main-button-red {
-  margin-top: 30px;
-}
-
-
-/* =========================================================
-   BANNER RESPONSIVE
-========================================================= */
-
-@media screen and (max-width: 767px) {
-
-  .main-banner .caption h6 {
-    font-weight: 500;
-  }
-
-  .main-banner .caption h2 {
-    font-size: 36px;
-  }
-
-}
-
-
-/* =========================================================
-   MISSION / VISION / MOTIVATION
-========================================================= */
-
-.services {
-
-  position: relative;
-
-  width: 100%;
-
-  margin-top: -135px;
-
-  margin-bottom: 0;
-
-  padding: 0 0 70px;
-
-  z-index: 20;
-
-}
-
-
-/* =========================================================
-   CONTAINER
-========================================================= */
-
-.services .container {
-
-  position: relative;
-
-  z-index: 21;
-
-}
-
-
-/* =========================================================
-   OWL CAROUSEL
-========================================================= */
-
-.services .owl-service-item {
-
-  position: relative;
-
-  width: 100%;
-
-}
-
-
-.services .owl-stage {
-
-  display: flex;
-
-  align-items: stretch;
-
-}
-
-
-.services .owl-item {
-
-  display: flex;
-
-  height: auto;
-
-}
-
-
-/* =========================================================
-   CARDS
-========================================================= */
-
-.services .owl-service-item .item {
-
-  display: flex;
-
-  flex-direction: column;
-
-  width: 100%;
-
-  min-height: 390px;
-
-  margin: 0 8px;
-
-  padding: 35px 30px;
-
-  border-radius: 20px;
-
-  background-color: #055296;
-
-  text-align: center;
-
-  box-shadow:
-    0 12px 30px rgba(0, 0, 0, 0.15);
-
-  transition:
-    transform 0.3s ease,
-    box-shadow 0.3s ease;
-
-}
-
-
-/* =========================================================
-   CARD HOVER
-========================================================= */
-
-.services .owl-service-item .item:hover {
-
-  transform: translateY(-6px);
-
-  box-shadow:
-    0 18px 38px rgba(0, 0, 0, 0.22);
-
-}
-
-
-/* =========================================================
-   FONT AWESOME ICON
-========================================================= */
-
-.services .owl-service-item .item .icon {
-
-  display: flex;
-
-  align-items: center;
-
-  justify-content: center;
-
-  min-height: 90px;
-
-  margin-bottom: 20px;
-
-}
-
-
-/*
-|--------------------------------------------------------------------------
-| Font Awesome Icon Color
-|--------------------------------------------------------------------------
-*/
-
-.services .owl-service-item .item .icon i {
-
-  color: #82B295;
-
-  font-size: 60px;
-
-  line-height: 1;
-
-  transition:
-    transform 0.3s ease,
-    color 0.3s ease;
-
-}
-
-
-/* =========================================================
-   ICON HOVER
-========================================================= */
-
-.services .owl-service-item .item:hover .icon i {
-
-  color: #82B295;
-
-  transform: scale(1.08);
-
-}
-
-
-/* =========================================================
-   CARD CONTENT
-========================================================= */
-
-.services .owl-service-item .item .down-content {
-
-  display: flex;
-
-  flex: 1;
-
-  flex-direction: column;
-
-  align-items: center;
-
-}
-
-
-/* =========================================================
-   CARD HEADING
-========================================================= */
-
-.services .owl-service-item .item .down-content h4 {
-
-  min-height: 36px;
-
-  margin: 0 0 15px;
-
-  color: #ffffff;
-
-  font-family: "Poppins", sans-serif;
-
-  font-size: 22px;
-
-  font-weight: 700;
-
-  line-height: 1.4;
-
-}
-
-
-/* =========================================================
-   CARD PARAGRAPH
-========================================================= */
-
-.services .owl-service-item .item .down-content p {
-
+  max-width: 650px;
   margin: 0;
-
-  color: #ffffff;
-
+  color: rgba(255,255,255,.94);
   font-family: "Poppins", sans-serif;
-
   font-size: 14px;
-
   line-height: 1.8;
-
 }
 
+.main-banner .caption .main-button-red { margin-top: 30px; }
 
-/* =========================================================
-   OWL NAVIGATION
-========================================================= */
+.main-banner .caption .main-button-red a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 25px;
+  border-radius: 30px;
+  background: #055296;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  text-transform: uppercase;
+  box-shadow: 0 12px 28px rgba(0,0,0,.22);
+  transition: transform .3s ease, background-color .3s ease, box-shadow .3s ease;
+}
 
-.services .owl-nav {
+.main-banner .caption .main-button-red a:hover {
+  background: #82b295;
+  transform: translateY(-3px);
+  box-shadow: 0 16px 34px rgba(0,0,0,.28);
+}
 
-  display: inline-block !important;
-
-  text-align: center;
-
-  position: absolute;
-
+/* Mission, Vision and Motivation cards */
+.services {
+  position: relative;
+  z-index: 20;
   width: 100%;
-
-  top: 50%;
-
-  transform: translateY(-25px);
-
-  pointer-events: none;
-
+  margin-top: -135px;
+  padding: 0 0 70px;
 }
 
+.services .container { position: relative; z-index: 21; }
 
-.services .owl-nav .owl-prev,
-.services .owl-nav .owl-next {
+.services-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
 
-  pointer-events: auto;
+.service-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 390px;
+  overflow: hidden;
+  padding: 35px 30px;
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: 20px;
+  background: linear-gradient(145deg, #0661aa 0%, #055296 52%, #033f78 100%);
+  box-shadow: 0 12px 30px rgba(0,0,0,.15);
+  text-align: center;
+  transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
+}
 
-  outline: none;
-
+.service-card::before {
   position: absolute;
-
-  width: 50px;
-
-  height: 50px;
-
+  top: -80px;
+  right: -80px;
+  width: 190px;
+  height: 190px;
   border-radius: 50%;
-
-  background-color: #ffffff !important;
-
-  box-shadow:
-    0 8px 20px rgba(0, 0, 0, 0.15);
-
-  transition: all 0.3s ease;
-
+  background: rgba(130,178,149,.13);
+  content: "";
+  transition: transform .45s ease, background-color .45s ease;
 }
 
-
-/* =========================================================
-   PREVIOUS BUTTON
-========================================================= */
-
-.services .owl-nav .owl-prev {
-
-  left: -65px;
-
+.service-card::after {
+  position: absolute;
+  right: 28px;
+  bottom: 0;
+  left: 28px;
+  height: 4px;
+  border-radius: 4px 4px 0 0;
+  background: #82b295;
+  content: "";
+  transform: scaleX(.25);
+  transform-origin: center;
+  transition: transform .35s ease;
 }
 
-
-/* =========================================================
-   NEXT BUTTON
-========================================================= */
-
-.services .owl-nav .owl-next {
-
-  right: -65px;
-
+/* Hover starts only after AOS finishes, preventing transform conflict */
+.service-card.aos-animate:hover {
+  border-color: rgba(130,178,149,.55);
+  box-shadow: 0 22px 45px rgba(0,0,0,.24);
+  transform: translateY(-10px) !important;
 }
 
-
-/* =========================================================
-   HIDE DEFAULT TEXT
-========================================================= */
-
-.services .owl-nav .owl-prev span,
-.services .owl-nav .owl-next span {
-
-  opacity: 0;
-
+.service-card:hover::before {
+  background: rgba(130,178,149,.2);
+  transform: scale(1.18);
 }
 
+.service-card:hover::after { transform: scaleX(1); }
 
-/* =========================================================
-   PREVIOUS ARROW
-========================================================= */
+.service-card .icon {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 92px;
+  height: 92px;
+  margin: 0 auto 22px;
+  border: 1px solid rgba(255,255,255,.13);
+  border-radius: 50%;
+  background: rgba(255,255,255,.08);
+  box-shadow: inset 0 0 0 8px rgba(255,255,255,.025);
+}
 
-.services .owl-nav .owl-prev::before {
+.service-card.aos-animate .icon { animation: zfiIconPop .8s cubic-bezier(.2,.8,.2,1) both; }
+.service-card:nth-child(2).aos-animate .icon { animation-delay: .15s; }
+.service-card:nth-child(3).aos-animate .icon { animation-delay: .3s; }
 
-  display: inline-block;
+.service-card .icon i {
+  color: #82b295;
+  font-size: 52px;
+  line-height: 1;
+  transition: color .35s ease, transform .35s ease;
+}
 
-  font-family: "FontAwesome";
+.service-card:hover .icon i {
+  color: #a3d1b5;
+  transform: scale(1.1) rotate(-5deg);
+}
 
-  color: #1e1e1e;
+.service-card .down-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+}
 
-  font-size: 25px;
-
+.service-card .down-content h4 {
+  margin: 0 0 15px;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  font-size: 22px;
   font-weight: 700;
-
-  content: "\f104";
-
-  width: 50px;
-
-  height: 50px;
-
-  border-radius: 50%;
-
-  line-height: 50px;
-
+  line-height: 1.4;
 }
 
-
-/* =========================================================
-   NEXT ARROW
-========================================================= */
-
-.services .owl-nav .owl-next::before {
-
-  display: inline-block;
-
-  font-family: "FontAwesome";
-
-  color: #1e1e1e;
-
-  font-size: 25px;
-
-  font-weight: 700;
-
-  content: "\f105";
-
-  width: 50px;
-
-  height: 50px;
-
-  border-radius: 50%;
-
-  line-height: 50px;
-
+.service-card .down-content p {
+  margin: 0;
+  color: rgba(255,255,255,.94);
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  line-height: 1.8;
 }
 
-
-/* =========================================================
-   NAVIGATION HOVER
-========================================================= */
-
-.services .owl-nav .owl-prev:hover,
-.services .owl-nav .owl-next:hover {
-
-  background-color: #82B295 !important;
-
-  transform: scale(1.08);
-
+@keyframes zfiIconPop {
+  0% { opacity: 0; transform: scale(.45) rotate(-14deg); }
+  65% { opacity: 1; transform: scale(1.12) rotate(4deg); }
+  100% { opacity: 1; transform: scale(1) rotate(0); }
 }
-
-
-.services .owl-nav .owl-prev:hover::before,
-.services .owl-nav .owl-next:hover::before {
-
-  color: #ffffff;
-
-}
-
-
-/* =========================================================
-   TABLET
-========================================================= */
-
-@media (max-width: 1199px) {
-
-  .services .owl-nav .owl-prev {
-
-    left: -25px;
-
-  }
-
-  .services .owl-nav .owl-next {
-
-    right: -25px;
-
-  }
-
-}
-
 
 @media (max-width: 991px) {
-
-  .services {
-
-    margin-top: -100px;
-
-    padding-bottom: 60px;
-
-  }
-
-
-  .services .owl-service-item .item {
-
-    min-height: 410px;
-
-    padding: 30px 25px;
-
-  }
-
-
-  .services .owl-service-item .item .down-content h4 {
-
-    font-size: 20px;
-
-  }
-
-
-  .services .owl-nav .owl-prev {
-
-    left: -10px;
-
-  }
-
-
-  .services .owl-nav .owl-next {
-
-    right: -10px;
-
-  }
-
+  .main-banner { min-height: 680px; }
+  .services { margin-top: -100px; padding-bottom: 60px; }
+  .services-card-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .service-card { min-height: 390px; padding: 30px 25px; }
+  .service-card:last-child { grid-column: 1 / -1; width: calc(50% - 12px); justify-self: center; }
+  .service-card .down-content h4 { font-size: 20px; }
 }
-
-
-/* =========================================================
-   MOBILE
-========================================================= */
 
 @media (max-width: 767px) {
-
-  .services {
-
-    margin-top: -55px;
-
-    padding-bottom: 45px;
-
-  }
-
-
-  .services .owl-service-item .item {
-
-    min-height: 380px;
-
-    margin: 0 5px;
-
-    padding: 30px 22px;
-
-    border-radius: 18px;
-
-  }
-
-
-  .services .owl-service-item .item .icon {
-
-    min-height: 80px;
-
-    margin-bottom: 15px;
-
-  }
-
-
-  .services .owl-service-item .item .icon i {
-
-    font-size: 52px;
-
-  }
-
-
-  .services .owl-service-item .item .down-content h4 {
-
-    min-height: auto;
-
-    font-size: 20px;
-
-  }
-
-
-  .services .owl-service-item .item .down-content p {
-
-    font-size: 13px;
-
-    line-height: 1.7;
-
-  }
-
-
-  /*
-  |--------------------------------------------------------------------------
-  | Hide Navigation on Mobile
-  |--------------------------------------------------------------------------
-  */
-
-  .services .owl-nav {
-
-    display: none !important;
-
-  }
-
+  .main-banner { height: 85vh; min-height: 620px; }
+  .main-banner .container, .services .container { width: calc(100% - 28px); }
+  .main-banner .caption { right: 14px; left: 14px; }
+  .main-banner .caption h6 { font-size: 13px; font-weight: 500; }
+  .main-banner .caption h2 { font-size: clamp(30px, 9vw, 40px); }
+  .main-banner .caption p { font-size: 13px; line-height: 1.7; }
+  .services { margin-top: -55px; padding-bottom: 45px; }
+  .services-card-grid { grid-template-columns: 1fr; gap: 20px; }
+  .service-card, .service-card:last-child { grid-column: auto; width: 100%; min-height: auto; padding: 30px 22px; border-radius: 18px; }
+  .service-card .icon { width: 82px; height: 82px; margin-bottom: 18px; }
+  .service-card .icon i { font-size: 46px; }
+  .service-card .down-content h4 { font-size: 20px; }
+  .service-card .down-content p { font-size: 13px; line-height: 1.7; }
 }
-
-
-/* =========================================================
-   SMALL MOBILE
-========================================================= */
 
 @media (max-width: 480px) {
-
-  .services {
-
-    margin-top: -40px;
-
-    padding-bottom: 40px;
-
-  }
-
-
-  .services .owl-service-item .item {
-
-    min-height: 400px;
-
-    padding: 25px 18px;
-
-  }
-
-
-  .services .owl-service-item .item .icon i {
-
-    font-size: 48px;
-
-  }
-
+  .services { margin-top: -40px; padding-bottom: 40px; }
+  .service-card { padding: 27px 18px; }
+  .service-card .icon i { font-size: 43px; }
 }
 
+@media (prefers-reduced-motion: reduce) {
+  [data-aos] { opacity: 1 !important; transform: none !important; transition: none !important; }
+  .service-card, .service-card .icon, .service-card .icon i, .service-card::before, .service-card::after { animation: none !important; transition: none !important; }
+}
 </style>
 
-
-<!-- ***** Main Banner Area Start ***** -->
-
-<section
-  class="section main-banner"
-  id="top"
-  data-section="section1"
->
-
-  <video
-    autoplay
-    muted
-    loop
-    playsinline
-    id="bg-video"
-  >
-
-    <source
-      src="templates/assets/images/course-video.mp4"
-      type="video/mp4"
-    >
-
+<!-- Main Banner Area Start -->
+<section class="section main-banner" id="top" data-section="section1">
+  <video autoplay muted loop playsinline id="bg-video">
+    <source src="templates/assets/images/course-video.mp4" type="video/mp4">
     Your browser does not support the video.
-
   </video>
 
-
   <div class="video-overlay header-text">
-
     <div class="container">
-
       <div class="row">
-
         <div class="col-lg-12">
-
           <div class="caption">
-
             <h6>Zakat Foundation Institute</h6>
-
-            <h2>
-              Empowering the Future of Muslim Philanthropy
-            </h2>
-
-            <p>
-              Gain specialized knowledge, practical skills, and professional
-              training to create meaningful impact in the humanitarian and
-              social-good sectors. Join a global learning community committed
-              to integrity, inclusion, and positive change.
-            </p>
-
-            <div class="main-button-red">
-
-              <a href="apply.html">
-                Apply Now
-              </a>
-
-            </div>
-
+            <h2>Empowering the Future of Humanitarian Leadership</h2>
+            <p>Gain specialized knowledge, practical skills, and professional training to create meaningful impact in the humanitarian and social-good sectors. Join a global learning community committed to integrity, inclusion, and positive change.</p>
+            <div class="main-button-red"><a href="apply.html">Apply Now</a></div>
           </div>
-
         </div>
-
       </div>
-
     </div>
-
   </div>
-
 </section>
+<!-- Main Banner Area End -->
 
-<!-- ***** Main Banner Area End ***** -->
-
-
-<!-- =========================================================
-     MISSION / VISION / MOTIVATION SECTION START
-========================================================== -->
-
-<section class="services">
-
+<!-- Mission / Vision / Motivation Start -->
+<section class="services" aria-label="Mission, vision and motivation">
   <div class="container">
+    <div class="services-card-grid">
 
-    <div class="row">
-
-      <div class="col-lg-12">
-
-        <div class="owl-service-item owl-carousel">
-
-
-          <!-- =================================================
-               MISSION CARD
-          ================================================== -->
-
-          <div class="item">
-
-            <div class="icon">
-
-              <i
-                class="fa fa-bullseye"
-                aria-hidden="true"
-              ></i>
-
-            </div>
-
-
-            <div class="down-content">
-
-              <h4>
-                Our Mission
-              </h4>
-
-              <p>
-                Our mission is to offer a solution-oriented educational
-                experience that accelerates and empowers the social good sector
-                through specialized knowledge and professional skills, serving
-                the goals of global humanitarianism and philanthropy.
-              </p>
-
-            </div>
-
-          </div>
-
-
-          <!-- =================================================
-               VISION CARD
-          ================================================== -->
-
-          <div class="item">
-
-            <div class="icon">
-
-              <i
-                class="fa fa-eye"
-                aria-hidden="true"
-              ></i>
-
-            </div>
-
-
-            <div class="down-content">
-
-              <h4>
-                Our Vision
-              </h4>
-
-              <p>
-                We envision building a diverse, multi-generational alumni body
-                that develops sustainable, evolving, and socially responsive
-                projects. These projects will foster inclusive cultures of
-                compassion and mutual respect and help change the world for the
-                better.
-              </p>
-
-            </div>
-
-          </div>
-
-
-          <!-- =================================================
-               MOTIVATION CARD
-          ================================================== -->
-
-          <div class="item">
-
-            <div class="icon">
-
-              <i
-                class="fa fa-heart"
-                aria-hidden="true"
-              ></i>
-
-            </div>
-
-
-            <div class="down-content">
-
-              <h4>
-                Our Motivation
-              </h4>
-
-              <p>
-                No human being should be subjected to preventable poverty,
-                hunger, or displacement when the world possesses the knowledge,
-                tools, resources, and ability required to respond effectively
-                to humanitarian challenges.
-              </p>
-
-            </div>
-
-          </div>
-
-
+      <article class="service-card" data-aos="zoom-in-up" data-aos-duration="850" data-aos-delay="0" data-aos-offset="80" data-aos-once="true">
+        <div class="icon"><i class="fa fa-bullseye" aria-hidden="true"></i></div>
+        <div class="down-content">
+          <h4>Our Mission</h4>
+          <p>Our mission is to offer a solution-oriented educational experience that accelerates and empowers the social good sector through specialized knowledge and professional skills, serving the goals of global humanitarianism and philanthropy.</p>
         </div>
+      </article>
 
-      </div>
+      <article class="service-card" data-aos="zoom-in-up" data-aos-duration="850" data-aos-delay="150" data-aos-offset="80" data-aos-once="true">
+        <div class="icon"><i class="fa fa-eye" aria-hidden="true"></i></div>
+        <div class="down-content">
+          <h4>Our Vision</h4>
+          <p>We envision building a diverse, multi-generational alumni body that develops sustainable, evolving, and socially responsive projects. These projects will foster inclusive cultures of compassion and mutual respect and help change the world for the better.</p>
+        </div>
+      </article>
+
+      <article class="service-card" data-aos="zoom-in-up" data-aos-duration="850" data-aos-delay="300" data-aos-offset="80" data-aos-once="true">
+        <div class="icon"><i class="fa fa-heart" aria-hidden="true"></i></div>
+        <div class="down-content">
+          <h4>Our Motivation</h4>
+          <p>No human being should be subjected to preventable poverty, hunger, or displacement when the world possesses the knowledge, tools, resources, and ability required to respond effectively to humanitarian challenges.</p>
+        </div>
+      </article>
 
     </div>
-
   </div>
-
 </section>
+<!-- Mission / Vision / Motivation End -->
 
-<!-- =========================================================
-     MISSION / VISION / MOTIVATION SECTION END
-========================================================== -->
-```
+<!-- AOS animation library JavaScript -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+(function () {
+  "use strict";
+
+  function initializeZfiAnimations() {
+    if (typeof AOS === "undefined") return;
+
+    AOS.init({
+      once: true,
+      duration: 850,
+      easing: "ease-out-cubic",
+      offset: 80,
+      delay: 0,
+      anchorPlacement: "top-bottom",
+      disable: function () {
+        return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      }
+    });
+
+    setTimeout(function () { AOS.refresh(); }, 300);
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initializeZfiAnimations);
+  } else {
+    initializeZfiAnimations();
+  }
+
+  if (typeof jQuery !== "undefined") {
+    jQuery(window).on("elementor/frontend/init", function () {
+      setTimeout(initializeZfiAnimations, 400);
+    });
+  }
+})();
+</script>
