@@ -1,5 +1,7 @@
 <?php
 
+use App\Http\Controllers\Admin\DashboardController;
+use App\Http\Controllers\Auth\AuthenticatedSessionController;
 use App\Http\Controllers\Home\About\AboutController;
 use App\Http\Controllers\Home\Alumni\AlumniController;
 use App\Http\Controllers\Home\Contact\ContactController;
@@ -7,23 +9,164 @@ use App\Http\Controllers\Home\Program\ProgramController;
 use App\Http\Controllers\Home\Resources\ResourcesController;
 use Illuminate\Support\Facades\Route;
 
+/*
+|--------------------------------------------------------------------------
+| Public Website Routes
+|--------------------------------------------------------------------------
+*/
+
 Route::get('/', function () {
     return view('index');
+})->name('home');
+
+/*
+|--------------------------------------------------------------------------
+| About Routes
+|--------------------------------------------------------------------------
+*/
+
+Route::get('/who-we-are', [
+    AboutController::class,
+    'index',
+])->name('who.we.are');
+
+Route::get('/management', [
+    AboutController::class,
+    'Management',
+])->name('management');
+
+Route::get('/faculty', [
+    AboutController::class,
+    'Faculty',
+])->name('faculty');
+
+Route::get('/partners', [
+    AboutController::class,
+    'Partners',
+])->name('partners');
+
+/*
+|--------------------------------------------------------------------------
+| Resource Routes
+|--------------------------------------------------------------------------
+*/
+
+Route::get('/research/publication', [
+    ResourcesController::class,
+    'Research',
+])->name('research.publication');
+
+Route::get('/training/program', [
+    ResourcesController::class,
+    'Training_program',
+])->name('training.program');
+
+/*
+|--------------------------------------------------------------------------
+| Contact Route
+|--------------------------------------------------------------------------
+*/
+
+Route::get('/contact-us', [
+    ContactController::class,
+    'index',
+])->name('contact.us');
+
+/*
+|--------------------------------------------------------------------------
+| Program Routes
+|--------------------------------------------------------------------------
+*/
+
+Route::get('/programs', [
+    ProgramController::class,
+    'index',
+])->name('programs.index');
+
+Route::get('/graduate-certificate', [
+    ProgramController::class,
+    'GraducateCertificate',
+])->name('graducate.certificate');
+
+Route::get('/master-of-arts', [
+    ProgramController::class,
+    'MasterofArts',
+])->name('master.of.arts');
+
+Route::get('/doctorate/programs', [
+    ProgramController::class,
+    'DoctorateProgram',
+])->name('doctorate.program');
+
+Route::get('/fellowship-program', [
+    ProgramController::class,
+    'FellowShip',
+])->name('fellowship.program');
+
+/*
+|--------------------------------------------------------------------------
+| Alumni Route
+|--------------------------------------------------------------------------
+*/
+
+Route::get('/alumni', [
+    AlumniController::class,
+    'index',
+])->name('alumni.index');
+
+/*
+|--------------------------------------------------------------------------
+| Guest Authentication Routes
+|--------------------------------------------------------------------------
+|
+| Only users who are not logged in can access these routes.
+|
+*/
+
+Route::middleware('guest')->group(function () {
+    Route::get('/login', [
+        AuthenticatedSessionController::class,
+        'create',
+    ])->name('login');
+
+    Route::post('/login', [
+        AuthenticatedSessionController::class,
+        'store',
+    ])->name('login.store');
 });
 
-Route::get('Who-We-Are', [AboutController::class, 'index'])->name('who.we.are');
-Route::get('Management', [AboutController::class, 'Management'])->name('management');
-Route::get('faculty', [AboutController::class, 'Faculty'])->name('faculty');
-Route::get('partners', [AboutController::class, 'Partners'])->name('partners');
+/*
+|--------------------------------------------------------------------------
+| Authenticated Admin Routes
+|--------------------------------------------------------------------------
+|
+| Only logged-in users can access these routes.
+|
+*/
 
-Route::get('Research/Publication', [ResourcesController::class, 'Research'])->name('research.publication');
-Route::get('training/program', [ResourcesController::class, 'Training_program'])->name('training.program');
-Route::get('contact-us', [ContactController::class, 'index'])->name('contact.us');
+Route::middleware('auth')->group(function () {
+    Route::get('/dashboard', [
+        DashboardController::class,
+        'index',
+    ])->name('dashboard');
 
-Route::get('programs', [ProgramController::class, 'index'])->name('programs.index');
-Route::get('graducate.certificate', [ProgramController::class, 'GraducateCertificate'])->name('graducate.certificate');
-Route::get('master-of-arts', [ProgramController::class, 'MasterofArts'])->name('master.of.arts');
-Route::get('doctorate/prgrams', [ProgramController::class, 'DoctorateProgram'])->name('doctorate.program');
-Route::get('graducate/certificate', [ProgramController::class, 'FellowShip'])->name('fellowship.program');
+    Route::post('/logout', [
+        AuthenticatedSessionController::class,
+        'destroy',
+    ])->name('logout');
+});
 
-Route::get('alumni', [AlumniController::class, 'index'])->name('alumni.index');
+/*
+|--------------------------------------------------------------------------
+| Optional Admin Entry Route
+|--------------------------------------------------------------------------
+|
+| /admin sends logged-in users to dashboard and guests to login.
+|
+*/
+
+Route::get('/admin', function () {
+    return auth()->check()
+        ? redirect()->route('dashboard')
+        : redirect()->route('login');
+})->name('admin.entry');
