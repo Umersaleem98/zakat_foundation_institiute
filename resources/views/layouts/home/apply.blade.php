@@ -13,11 +13,13 @@
             <div class="col-lg-12">
 
                 <div class="apply-section-heading">
-
-                  
-
+                    <span class="apply-heading-badge">
+                        <span></span>
+                        STUDY AT ZFI
+                        <span></span>
+                    </span>
                     <h2>
-                        Explore your Humanitarian Leadership Education with ZFI
+                        Shape Your Future in Humanitarian Leadership
                     </h2>
 
                     <p>
@@ -42,7 +44,7 @@
             <!-- ==========================================
                  LEFT SIDE
             ========================================== -->
-            <div class="col-lg-6">
+            <div class="col-lg-5">
 
                 <div class="apply-left-content">
 
@@ -54,8 +56,7 @@
                         </span>
 
                         <h3>
-                            Build Knowledge.<br>
-                            <strong>Create Impact.</strong>
+                            Build Knowledge. <strong>Create Impact.</strong>
                         </h3>
 
                         <p>
@@ -110,7 +111,41 @@
                     <!-- ==========================================
                          FELLOWSHIP CARD
                     ========================================== -->
-                  
+                    <div class="apply-feature-card fellowship-feature">
+
+                        <div class="feature-icon green-icon">
+                            <i class="fa fa-users"></i>
+                        </div>
+
+                        <div class="feature-content">
+
+                            <span class="feature-label green-label">
+                                PROFESSIONAL FELLOWSHIP
+                            </span>
+
+                            <h3>
+                                Join the ZFI Fellowship
+                            </h3>
+
+                            <p>
+                                Connect learning with practice through a focused
+                                fellowship created for professionals serving Muslim
+                                charitable and humanitarian organizations.
+                            </p>
+
+                            <a
+                                href="https://www.zfinstitutes.com/fellowship/"
+                                target="_blank"
+                                rel="noopener"
+                                class="feature-link green-link"
+                            >
+                                Explore the Fellowship
+                                <i class="fa fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
 
                 </div>
 
@@ -120,7 +155,7 @@
             <!-- ==========================================
                  RIGHT SIDE
             ========================================== -->
-            <div class="col-lg-6">
+            <div class="col-lg-7">
 
                 <div class="apply-program-box">
 
@@ -189,6 +224,12 @@
                                         sector.
                                     </p>
 
+                                    <ul class="program-details">
+                                        <li><i class="fa fa-check"></i><span><strong>Focus:</strong> Essential sector knowledge and practical skills</span></li>
+                                        <li><i class="fa fa-check"></i><span><strong>Best for:</strong> Emerging and working professionals</span></li>
+                                        <li><i class="fa fa-check"></i><span><strong>Outcome:</strong> Career-ready humanitarian expertise</span></li>
+                                    </ul>
+
                                     <a
                                         href="https://www.zfinstitutes.com/program-graduate-certificate/"
                                         target="_blank"
@@ -242,6 +283,12 @@
                                         charitable organizations, and the wider
                                         social-good sector.
                                     </p>
+
+                                    <ul class="program-details">
+                                        <li><i class="fa fa-check"></i><span><strong>Focus:</strong> Advanced leadership and applied scholarship</span></li>
+                                        <li><i class="fa fa-check"></i><span><strong>Best for:</strong> Professionals seeking greater responsibility</span></li>
+                                        <li><i class="fa fa-check"></i><span><strong>Outcome:</strong> Strategic leadership capability</span></li>
+                                    </ul>
 
                                     <a
                                         href="https://www.zfinstitutes.com/programs-masters-of-arts/"
@@ -297,6 +344,12 @@
                                         humanitarian challenges.
                                     </p>
 
+                                    <ul class="program-details">
+                                        <li><i class="fa fa-check"></i><span><strong>Focus:</strong> Research, strategy, and organizational change</span></li>
+                                        <li><i class="fa fa-check"></i><span><strong>Best for:</strong> Senior leaders and experienced practitioners</span></li>
+                                        <li><i class="fa fa-check"></i><span><strong>Outcome:</strong> Evidence-based executive leadership</span></li>
+                                    </ul>
+
                                     <a
                                         href="https://www.zfinstitutes.com/program-phd/"
                                         target="_blank"
@@ -304,60 +357,6 @@
                                         class="program-link"
                                     >
                                         Learn More About the Professional Doctorate
-                                        <i class="fa fa-arrow-right"></i>
-                                    </a>
-
-                                </div>
-
-                            </div>
-
-                        </article>
-
-
-                        <!-- ==========================================
-                             FELLOWSHIP
-                        ========================================== -->
-                        <article class="accordion last-accordion">
-
-                            <div class="accordion-head">
-
-                                <div class="accordion-title">
-
-                                    <div class="program-number">
-                                        04
-                                    </div>
-
-                                    <span>
-                                        Fellowship
-                                    </span>
-
-                                </div>
-
-                                <span class="icon">
-                                    <i class="icon fa fa-chevron-right"></i>
-                                </span>
-
-                            </div>
-
-
-                            <div class="accordion-body">
-
-                                <div class="content">
-
-                                    <p>
-                                        The ZFI Fellowship supports dedicated
-                                        professionals seeking specialized education,
-                                        professional development, and greater impact
-                                        within Muslim charitable organizations.
-                                    </p>
-
-                                    <a
-                                        href="https://www.zfinstitutes.com/fellowship/"
-                                        target="_blank"
-                                        rel="noopener"
-                                        class="program-link"
-                                    >
-                                        Learn More About the Fellowship
                                         <i class="fa fa-arrow-right"></i>
                                     </a>
 
@@ -412,6 +411,8 @@
         padding: 100px 0;
 
         background:
+            radial-gradient(circle at 8% 18%, rgba(130,178,149,0.12), transparent 28%),
+            radial-gradient(circle at 92% 82%, rgba(5,82,150,0.09), transparent 30%),
             #f8fafc;
 
         overflow: hidden;
@@ -443,6 +444,22 @@
                 var(--zfi-green)
             );
 
+    }
+
+    .apply-now::after {
+        position: absolute;
+        inset: 0;
+        background-image:
+            linear-gradient(rgba(5,82,150,0.022) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(5,82,150,0.022) 1px, transparent 1px);
+        background-size: 46px 46px;
+        content: "";
+        pointer-events: none;
+    }
+
+    .apply-now .container {
+        position: relative;
+        z-index: 1;
     }
 
 
@@ -502,7 +519,7 @@
         margin: 0;
 
         color:
-            var(--zfi-blue);
+            var(--zfi-dark);
 
         font-size: 40px;
 
@@ -537,6 +554,16 @@
 
         align-items: stretch;
 
+        padding: 12px;
+
+        border: 1px solid rgba(5,82,150,0.08);
+
+        border-radius: 24px;
+
+        background: rgba(255,255,255,0.55);
+
+        box-shadow: 0 28px 70px rgba(23,50,77,0.08);
+
     }
 
 
@@ -548,7 +575,7 @@
 
         height: 100%;
 
-        padding-right: 25px;
+        padding: 30px 24px 12px 18px;
 
     }
 
@@ -644,7 +671,7 @@
         border:
             1px solid var(--zfi-border);
 
-        border-radius: 14px;
+        border-radius: 16px;
 
         box-shadow:
             0 8px 30px rgba(5,82,150,0.055);
@@ -679,6 +706,18 @@
 
     }
 
+    .apply-feature-card::after {
+        position: absolute;
+        top: -45px;
+        right: -45px;
+        width: 110px;
+        height: 110px;
+        border-radius: 50%;
+        background: rgba(5,82,150,0.035);
+        content: "";
+        pointer-events: none;
+    }
+
 
     .apply-feature-card:hover {
 
@@ -706,6 +745,10 @@
         background:
             var(--zfi-green);
 
+    }
+
+    .fellowship-feature::after {
+        background: rgba(130,178,149,0.07);
     }
 
 
@@ -895,7 +938,7 @@
 
         height: 100%;
 
-        padding: 30px;
+        padding: 34px;
 
         background:
             #ffffff;
@@ -903,10 +946,10 @@
         border:
             1px solid var(--zfi-border);
 
-        border-radius: 14px;
+        border-radius: 18px;
 
         box-shadow:
-            0 10px 35px rgba(5,82,150,0.065);
+            0 18px 45px rgba(5,82,150,0.08);
 
     }
 
@@ -932,6 +975,20 @@
         border-bottom:
             1px solid #edf1f4;
 
+    }
+
+    .program-box-header::before {
+        display: block;
+        width: 4px;
+        height: 48px;
+        margin-right: -4px;
+        border-radius: 10px;
+        background: linear-gradient(to bottom, var(--zfi-blue), var(--zfi-green));
+        content: "";
+    }
+
+    .program-box-header > div:first-of-type {
+        flex: 1;
     }
 
 
@@ -1019,6 +1076,10 @@
         transition:
             all 0.3s ease;
 
+    }
+
+    .apply-now .accordion:last-child {
+        margin-bottom: 0;
     }
 
 
@@ -1216,6 +1277,47 @@
 
         line-height: 1.75;
 
+    }
+
+    /* Structured information shown inside each open program */
+
+    .program-details {
+        display: grid;
+        gap: 8px;
+        margin: 16px 0 0;
+        padding: 14px;
+        border: 1px solid rgba(5,82,150,0.07);
+        border-radius: 9px;
+        background: #f6f9fb;
+        list-style: none;
+    }
+
+    .program-details li {
+        display: flex;
+        align-items: flex-start;
+        gap: 9px;
+        color: var(--zfi-text);
+        font-size: 11.5px;
+        line-height: 1.55;
+    }
+
+    .program-details li i {
+        flex: 0 0 17px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 17px;
+        height: 17px;
+        margin-top: 1px;
+        border-radius: 50%;
+        background: rgba(130,178,149,0.16);
+        color: #659978;
+        font-size: 7px;
+    }
+
+    .program-details strong {
+        color: var(--zfi-dark);
+        font-weight: 700;
     }
 
 
@@ -1589,6 +1691,305 @@
 
         }
 
+    }
+
+    /* =====================================================
+       COMPACT, WELL-DEFINED LAYOUT
+    ====================================================== */
+
+    .apply-now {
+        padding: 70px 0;
+    }
+
+    .apply-section-heading {
+        max-width: 720px;
+        margin-bottom: 36px;
+    }
+
+    .apply-heading-badge {
+        margin-bottom: 11px;
+    }
+
+    .apply-section-heading h2 {
+        color: var(--zfi-dark);
+        font-size: clamp(29px, 3.8vw, 37px);
+        line-height: 1.2;
+    }
+
+    .apply-section-heading p {
+        margin-top: 12px;
+        font-size: 14px;
+        line-height: 1.65;
+    }
+
+    .apply-content-row {
+        padding: 8px;
+        border-radius: 20px;
+    }
+
+    .apply-left-content {
+        padding: 22px 12px 10px 14px;
+    }
+
+    .apply-intro {
+        position: relative;
+        margin-bottom: 18px;
+        padding: 18px 18px 18px 21px;
+        overflow: hidden;
+        border-radius: 14px;
+        background: linear-gradient(135deg, var(--zfi-dark), var(--zfi-blue));
+        box-shadow: 0 12px 28px rgba(5,82,150,.14);
+    }
+
+    .apply-intro::after {
+        position: absolute;
+        top: -55px;
+        right: -45px;
+        width: 135px;
+        height: 135px;
+        border: 25px solid rgba(255,255,255,.05);
+        border-radius: 50%;
+        content: "";
+    }
+
+    .apply-small-title {
+        margin-bottom: 6px;
+        color: #b5d9c3;
+        font-size: 9px;
+        letter-spacing: 1.5px;
+    }
+
+    .apply-intro h3 {
+        position: relative;
+        z-index: 1;
+        margin-bottom: 7px;
+        color: #fff;
+        font-size: 22px;
+        line-height: 1.3;
+    }
+
+    .apply-intro h3 strong {
+        color: #b5d9c3;
+    }
+
+    .apply-intro p {
+        position: relative;
+        z-index: 1;
+        color: rgba(255,255,255,.72);
+        font-size: 12px;
+        line-height: 1.65;
+    }
+
+    .apply-feature-card {
+        gap: 14px;
+        margin-bottom: 11px;
+        padding: 18px;
+        border-radius: 13px;
+    }
+
+    .apply-feature-card:last-child {
+        margin-bottom: 0;
+    }
+
+    .feature-icon {
+        flex-basis: 44px;
+        width: 44px;
+        height: 44px;
+        border-radius: 10px;
+        font-size: 16px;
+    }
+
+    .feature-label {
+        margin-bottom: 4px;
+        font-size: 8.5px;
+    }
+
+    .feature-content h3 {
+        margin-bottom: 5px;
+        font-size: 16px;
+    }
+
+    .feature-content p {
+        font-size: 11.5px;
+        line-height: 1.55;
+    }
+
+    .feature-link {
+        margin-top: 9px;
+        font-size: 10.5px;
+    }
+
+    .apply-program-box {
+        padding: 24px;
+        border-radius: 16px;
+    }
+
+    .program-box-header {
+        gap: 14px;
+        margin-bottom: 13px;
+        padding-bottom: 15px;
+    }
+
+    .program-box-header::before {
+        height: 40px;
+    }
+
+    .program-box-header h3 {
+        font-size: 20px;
+    }
+
+    .program-box-icon {
+        flex-basis: 42px;
+        width: 42px;
+        height: 42px;
+        border-radius: 10px;
+        font-size: 15px;
+    }
+
+    .apply-now .accordion {
+        margin-bottom: 8px;
+        border-radius: 9px;
+    }
+
+    .apply-now .accordion-head {
+        min-height: 55px;
+        padding: 11px 14px;
+    }
+
+    .accordion-title {
+        gap: 10px;
+    }
+
+    .accordion-title > span:last-child {
+        font-size: 12.5px;
+    }
+
+    .program-number {
+        flex-basis: 28px;
+        width: 28px;
+        height: 28px;
+        font-size: 9px;
+    }
+
+    .apply-now .accordion-head .icon {
+        flex-basis: 27px;
+        width: 27px;
+        height: 27px;
+    }
+
+    .apply-now .accordion-body {
+        padding: 0 14px 15px 52px;
+    }
+
+    .apply-now .accordion-body p {
+        font-size: 11.5px;
+        line-height: 1.6;
+    }
+
+    .program-details {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 7px;
+        margin-top: 11px;
+        padding: 9px;
+    }
+
+    .program-details li {
+        display: grid;
+        grid-template-columns: 17px minmax(0, 1fr);
+        gap: 6px;
+        font-size: 9.5px;
+        line-height: 1.45;
+    }
+
+    .program-link {
+        margin-top: 10px;
+        font-size: 10px;
+    }
+
+    @media (max-width: 991px) {
+        .apply-now {
+            padding: 62px 0;
+        }
+
+        .apply-left-content {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            margin-bottom: 18px;
+            padding: 12px;
+        }
+
+        .apply-intro {
+            grid-column: 1 / -1;
+            margin-bottom: 0;
+        }
+
+        .apply-feature-card {
+            height: 100%;
+            margin-bottom: 0;
+        }
+
+        .apply-program-box {
+            margin: 0 4px 4px;
+        }
+    }
+
+    @media (max-width: 767px) {
+        .apply-now {
+            padding: 52px 0;
+        }
+
+        .apply-section-heading {
+            margin-bottom: 27px;
+        }
+
+        .apply-content-row {
+            margin-right: 0;
+            margin-left: 0;
+        }
+
+        .apply-left-content {
+            grid-template-columns: 1fr;
+        }
+
+        .apply-intro {
+            grid-column: auto;
+        }
+
+        .apply-program-box {
+            padding: 19px 16px;
+        }
+
+        .program-details {
+            grid-template-columns: 1fr;
+        }
+
+        .program-details li {
+            display: flex;
+            font-size: 10px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .apply-feature-card {
+            flex-direction: row;
+            padding: 17px;
+        }
+
+        .feature-icon {
+            flex-basis: 42px;
+            width: 42px;
+            height: 42px;
+        }
+
+        .feature-link {
+            width: auto;
+            justify-content: flex-start;
+        }
+
+        .apply-now .accordion-body {
+            padding-left: 14px;
+        }
     }
 
 </style>

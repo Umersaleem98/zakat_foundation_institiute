@@ -1,4 +1,4 @@
-<!-- ZFI PARTNERS SLIDER: COMPLETE HTML, CSS & JAVASCRIPT -->
+<!-- ZFI PARTNERS: PRIME PARTNER + RESPONSIVE THREE-CARD GRID -->
 <section class="zfi-partners-section" id="our-partners">
     <div class="zfi-partners-overlay"></div>
     <div class="zfi-partners-shape shape-one"></div>
@@ -17,9 +17,50 @@
             </div>
         </div>
 
-        <div class="zfi-slider" aria-roledescription="carousel" aria-label="Strategic partners">
-            <div class="zfi-slider-viewport">
-                <div class="zfi-slider-track">
+        <!-- Prime Partner: always visible above the partner slider -->
+        <article class="zfi-prime-partner">
+            <div class="zfi-prime-partner-badge">
+                <i class="fa fa-star" aria-hidden="true"></i>
+                Prime Partner
+            </div>
+
+            <div class="zfi-prime-partner-logo">
+                <img
+                    src="https://www.zfinstitutes.com/wp-content/uploads/2026/01/zfi_usa.jpg"
+                    alt="Zakat Foundation of America"
+                >
+            </div>
+
+            <div class="zfi-prime-partner-content">
+                <span>Our Foundational Humanitarian Partner</span>
+                <h3>Zakat Foundation of America</h3>
+                <p>
+                    Zakat Foundation of America is ZFI's prime partner and a leading
+                    international humanitarian organization. Its commitment to emergency
+                    relief, education, sustainable development, and community empowerment
+                    provides the foundation for our shared mission to prepare principled
+                    leaders and create lasting global impact.
+                </p>
+                <a
+                    href="https://www.zakat.org/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="zfi-prime-partner-button"
+                >
+                    Visit Zakat Foundation of America
+                    <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                </a>
+            </div>
+        </article>
+
+        <div class="zfi-network-heading">
+            <span>Our Collaborative Network</span>
+            <h3>Partners Advancing Our Shared Vision</h3>
+            <p>Explore the organizations working alongside ZFI in education, development, and social impact.</p>
+        </div>
+
+        <div class="zfi-partners-grid" aria-label="Strategic partners">
+            <div class="zfi-partners-grid-inner">
 
                     <div class="zfi-partner-slide">
                         <article class="zfi-partner-card">
@@ -44,25 +85,6 @@
                         <article class="zfi-partner-card">
                             <span class="zfi-partner-number">02</span>
                             <div class="zfi-partner-logo"><img
-                                    src="https://www.zfinstitutes.com/wp-content/uploads/2026/01/zfi_usa.jpg"
-                                    alt="Zakat Foundation of America" loading="lazy"></div>
-                            <div class="zfi-partner-content">
-                                <span class="zfi-partner-category">Humanitarian Partner</span>
-                                <h3>Zakat Foundation of America</h3>
-                                <p>Zakat Foundation of America is an international humanitarian organization delivering
-                                    emergency relief, education, sustainable development, and support to vulnerable
-                                    communities around the world.</p>
-                                <a href="https://www.zakat.org/" target="_blank" rel="noopener noreferrer"
-                                    class="zfi-partner-button">Visit Partner <i class="fa fa-arrow-right"
-                                        aria-hidden="true"></i></a>
-                            </div>
-                        </article>
-                    </div>
-
-                    <div class="zfi-partner-slide">
-                        <article class="zfi-partner-card">
-                            <span class="zfi-partner-number">03</span>
-                            <div class="zfi-partner-logo"><img
                                     src="https://www.zfinstitutes.com/wp-content/uploads/2026/08/logo-2.png"
                                     alt="NAMA Foundation" loading="lazy"></div>
                             <div class="zfi-partner-content">
@@ -80,7 +102,7 @@
 
                     <div class="zfi-partner-slide">
                         <article class="zfi-partner-card">
-                            <span class="zfi-partner-number">04</span>
+                            <span class="zfi-partner-number">03</span>
                             <div class="zfi-partner-logo"><img
                                     src="https://www.zfinstitutes.com/wp-content/uploads/2026/08/logo.png"
                                     alt="Africa Education and Development Trust" loading="lazy"></div>
@@ -97,19 +119,7 @@
                         </article>
                     </div>
 
-                </div>
             </div>
-
-            <div class="zfi-slider-footer">
-                <div class="zfi-slider-dots" role="tablist" aria-label="Select slide"></div>
-                <div class="zfi-slider-arrows">
-                    <button class="zfi-slider-arrow zfi-slider-prev" type="button" aria-label="Previous partners"><i
-                            class="fa fa-arrow-left" aria-hidden="true"></i></button>
-                    <button class="zfi-slider-arrow zfi-slider-next" type="button" aria-label="Next partners"><i
-                            class="fa fa-arrow-right" aria-hidden="true"></i></button>
-                </div>
-            </div>
-            <p class="zfi-slider-status" aria-live="polite"></p>
         </div>
     </div>
 </section>
@@ -200,6 +210,177 @@
         margin: 23px auto 0;
         border-radius: 20px;
         background: linear-gradient(90deg, var(--blue), var(--green))
+    }
+
+    /* Prime partner feature */
+
+    .zfi-prime-partner {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(220px, .75fr) minmax(0, 1.6fr);
+        align-items: center;
+        gap: clamp(35px, 6vw, 76px);
+        max-width: 1180px;
+        margin: 0 auto 72px;
+        padding: clamp(32px, 5vw, 58px);
+        overflow: hidden;
+        border: 1px solid rgba(255,255,255,.22);
+        border-radius: 28px;
+        background:
+            linear-gradient(125deg, rgba(5,82,150,.97), rgba(18,62,91,.98));
+        box-shadow: 0 28px 70px rgba(5,82,150,.22);
+    }
+
+    .zfi-prime-partner::before {
+        position: absolute;
+        top: -130px;
+        right: -95px;
+        width: 330px;
+        height: 330px;
+        border: 65px solid rgba(255,255,255,.045);
+        border-radius: 50%;
+        content: "";
+    }
+
+    .zfi-prime-partner::after {
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        width: 42%;
+        height: 4px;
+        background: linear-gradient(90deg, transparent, var(--green));
+        content: "";
+    }
+
+    .zfi-prime-partner-badge {
+        position: absolute;
+        top: 22px;
+        right: 24px;
+        z-index: 2;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 9px 14px;
+        border: 1px solid rgba(255,255,255,.18);
+        border-radius: 999px;
+        background: rgba(255,255,255,.1);
+        color: #d6eadf;
+        font: 700 10px/1.3 "Poppins", sans-serif;
+        letter-spacing: 1.3px;
+        text-transform: uppercase;
+        backdrop-filter: blur(10px);
+    }
+
+    .zfi-prime-partner-badge i {
+        color: #b8d9c5;
+        font-size: 10px;
+    }
+
+    .zfi-prime-partner-logo {
+        position: relative;
+        z-index: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 230px;
+        padding: 35px;
+        border: 1px solid rgba(255,255,255,.75);
+        border-radius: 20px;
+        background: #fff;
+        box-shadow: 0 20px 45px rgba(0,0,0,.18);
+    }
+
+    .zfi-prime-partner-logo img {
+        display: block;
+        width: 100%;
+        max-width: 270px;
+        max-height: 150px;
+        object-fit: contain;
+    }
+
+    .zfi-prime-partner-content {
+        position: relative;
+        z-index: 1;
+        padding-top: 22px;
+    }
+
+    .zfi-prime-partner-content > span {
+        display: block;
+        margin-bottom: 9px;
+        color: #a9d0b8;
+        font: 700 10px/1.4 "Poppins", sans-serif;
+        letter-spacing: 1.7px;
+        text-transform: uppercase;
+    }
+
+    .zfi-prime-partner-content h3 {
+        margin: 0 0 15px;
+        color: #fff;
+        font: 700 clamp(25px, 3vw, 34px)/1.25 "Poppins", sans-serif;
+    }
+
+    .zfi-prime-partner-content p {
+        max-width: 660px;
+        margin: 0 0 25px;
+        color: rgba(255,255,255,.76);
+        font: 400 13.5px/1.85 "Poppins", sans-serif;
+    }
+
+    .zfi-prime-partner-button {
+        display: inline-flex;
+        align-items: center;
+        gap: 11px;
+        padding: 13px 20px;
+        border: 1px solid rgba(255,255,255,.15);
+        border-radius: 9px;
+        background: var(--green);
+        color: var(--dark) !important;
+        font: 700 10px/1.4 "Poppins", sans-serif;
+        letter-spacing: .6px;
+        text-decoration: none !important;
+        text-transform: uppercase;
+        transition: transform .3s, background-color .3s, box-shadow .3s;
+    }
+
+    .zfi-prime-partner-button:hover {
+        background: #fff;
+        transform: translateY(-3px);
+        box-shadow: 0 12px 28px rgba(0,0,0,.18);
+    }
+
+    .zfi-prime-partner-button i {
+        transition: transform .3s;
+    }
+
+    .zfi-prime-partner-button:hover i {
+        transform: translateX(4px);
+    }
+
+    .zfi-network-heading {
+        max-width: 760px;
+        margin: 0 auto 32px;
+        text-align: center;
+    }
+
+    .zfi-network-heading span {
+        display: block;
+        margin-bottom: 7px;
+        color: var(--green);
+        font: 700 10px/1.4 "Poppins", sans-serif;
+        letter-spacing: 1.6px;
+        text-transform: uppercase;
+    }
+
+    .zfi-network-heading h3 {
+        margin: 0 0 9px;
+        color: var(--dark);
+        font: 700 26px/1.35 "Poppins", sans-serif;
+    }
+
+    .zfi-network-heading p {
+        margin: 0;
+        color: var(--text);
+        font: 400 13px/1.7 "Poppins", sans-serif;
     }
 
     .zfi-slider {
@@ -465,6 +646,22 @@
             font-size: 36px
         }
 
+        .zfi-prime-partner {
+            grid-template-columns: minmax(190px,.75fr) minmax(0,1.4fr);
+            gap: 35px;
+            margin-bottom: 60px;
+            padding: 42px 34px;
+        }
+
+        .zfi-prime-partner-logo {
+            min-height: 200px;
+            padding: 25px;
+        }
+
+        .zfi-prime-partner-content h3 {
+            font-size: 25px;
+        }
+
         .zfi-partner-card {
             min-height: 550px;
             padding: 27px
@@ -500,6 +697,46 @@
             font-size: 13px
         }
 
+        .zfi-prime-partner {
+            grid-template-columns: 1fr;
+            gap: 28px;
+            margin-bottom: 52px;
+            padding: 64px 25px 30px;
+            border-radius: 23px;
+        }
+
+        .zfi-prime-partner-badge {
+            top: 18px;
+            right: 18px;
+        }
+
+        .zfi-prime-partner-logo {
+            min-height: 185px;
+            padding: 25px;
+        }
+
+        .zfi-prime-partner-content {
+            padding-top: 0;
+            text-align: center;
+        }
+
+        .zfi-prime-partner-content p {
+            font-size: 13px;
+        }
+
+        .zfi-prime-partner-button {
+            justify-content: center;
+        }
+
+        .zfi-network-heading {
+            margin-bottom: 25px;
+            padding: 0 12px;
+        }
+
+        .zfi-network-heading h3 {
+            font-size: 22px;
+        }
+
         .zfi-partner-slide {
             flex-basis: 100%
         }
@@ -530,6 +767,21 @@
             padding: 20px
         }
 
+        .zfi-prime-partner {
+            padding-right: 20px;
+            padding-left: 20px;
+        }
+
+        .zfi-prime-partner-logo {
+            min-height: 160px;
+            padding: 20px;
+        }
+
+        .zfi-prime-partner-button {
+            width: 100%;
+            font-size: 9px;
+        }
+
         .zfi-slider-arrow {
             width: 43px;
             height: 43px
@@ -546,6 +798,237 @@
         .zfi-partner-logo,
         .zfi-partner-logo img {
             transition: none
+        }
+    }
+
+    /* =====================================================
+       COMPACT THREE-CARD GRID REFINEMENT
+    ====================================================== */
+
+    .zfi-partners-section {
+        padding: 78px 0 72px;
+    }
+
+    .zfi-partners-heading {
+        margin-bottom: 35px;
+    }
+
+    .zfi-partners-heading h2 {
+        font-size: clamp(30px, 4vw, 40px);
+    }
+
+    .zfi-partners-heading-line {
+        margin-top: 18px;
+    }
+
+    .zfi-prime-partner {
+        grid-template-columns: 205px minmax(0, 1fr);
+        gap: 38px;
+        margin-bottom: 42px;
+        padding: 30px 38px;
+        border-radius: 22px;
+    }
+
+    .zfi-prime-partner-logo {
+        min-height: 150px;
+        padding: 22px;
+        border-radius: 16px;
+    }
+
+    .zfi-prime-partner-logo img {
+        max-height: 105px;
+    }
+
+    .zfi-prime-partner-content {
+        padding-top: 9px;
+    }
+
+    .zfi-prime-partner-content h3 {
+        margin-bottom: 9px;
+        font-size: clamp(23px, 2.8vw, 30px);
+    }
+
+    .zfi-prime-partner-content p {
+        margin-bottom: 17px;
+        font-size: 12.5px;
+        line-height: 1.7;
+    }
+
+    .zfi-prime-partner-button {
+        padding: 11px 17px;
+    }
+
+    .zfi-network-heading {
+        margin-bottom: 24px;
+    }
+
+    .zfi-network-heading h3 {
+        font-size: 23px;
+    }
+
+    .zfi-partners-grid {
+        max-width: 1180px;
+        margin: 0 auto;
+    }
+
+    .zfi-partners-grid-inner {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .zfi-partners-grid .zfi-partner-slide {
+        min-width: 0;
+        padding: 0;
+    }
+
+    .zfi-partners-grid .zfi-partner-card {
+        min-height: 100%;
+        padding: 23px;
+        border: 1px solid rgba(5,82,150,.09);
+        border-radius: 20px;
+        background: rgba(255,255,255,.85);
+        box-shadow: 0 14px 38px rgba(5,82,150,.09);
+        backdrop-filter: blur(12px);
+    }
+
+    .zfi-partners-grid .zfi-partner-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 22px 48px rgba(5,82,150,.14);
+    }
+
+    .zfi-partners-grid .zfi-partner-number {
+        top: 16px;
+        right: 18px;
+        font-size: 54px;
+    }
+
+    .zfi-partners-grid .zfi-partner-logo {
+        height: 128px;
+        margin-bottom: 20px;
+        padding: 20px;
+        border-radius: 15px;
+    }
+
+    .zfi-partners-grid .zfi-partner-logo img {
+        max-height: 83px;
+    }
+
+    .zfi-partners-grid .zfi-partner-content h3 {
+        min-height: 52px;
+        margin-bottom: 9px;
+        font-size: 17px;
+        line-height: 1.45;
+    }
+
+    .zfi-partners-grid .zfi-partner-content p {
+        margin-bottom: 18px;
+        font-size: 11.5px;
+        line-height: 1.7;
+    }
+
+    .zfi-partners-grid .zfi-partner-button {
+        padding: 9px 15px;
+        font-size: 9.5px;
+    }
+
+    @media(max-width:991px) {
+        .zfi-partners-section {
+            padding: 68px 0 62px;
+        }
+
+        .zfi-prime-partner {
+            grid-template-columns: 185px minmax(0, 1fr);
+            gap: 28px;
+            margin-bottom: 38px;
+            padding: 28px;
+        }
+
+        .zfi-prime-partner-logo {
+            min-height: 145px;
+        }
+
+        .zfi-partners-grid-inner {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .zfi-partners-grid .zfi-partner-content h3 {
+            min-height: auto;
+        }
+    }
+
+    @media(max-width:767px) {
+        .zfi-partners-section {
+            padding: 58px 0 55px;
+        }
+
+        .zfi-partners-heading {
+            margin-bottom: 28px;
+        }
+
+        .zfi-prime-partner {
+            grid-template-columns: 1fr;
+            gap: 20px;
+            padding: 58px 22px 25px;
+        }
+
+        .zfi-prime-partner-logo {
+            min-height: 135px;
+        }
+
+        .zfi-prime-partner-content {
+            padding-top: 0;
+        }
+
+        .zfi-prime-partner-content p {
+            font-size: 12px;
+        }
+
+        .zfi-network-heading {
+            margin-bottom: 20px;
+        }
+
+        .zfi-partners-grid-inner {
+            grid-template-columns: 1fr;
+            gap: 16px;
+        }
+
+        .zfi-partners-grid .zfi-partner-card {
+            display: grid;
+            grid-template-columns: 115px minmax(0, 1fr);
+            gap: 18px;
+            padding: 18px;
+        }
+
+        .zfi-partners-grid .zfi-partner-logo {
+            height: 112px;
+            margin: 0;
+            padding: 13px;
+        }
+
+        .zfi-partners-grid .zfi-partner-content h3 {
+            font-size: 16px;
+        }
+
+        .zfi-partners-grid .zfi-partner-content p {
+            margin-bottom: 12px;
+        }
+    }
+
+    @media(max-width:480px) {
+        .zfi-partners-grid .zfi-partner-card {
+            display: flex;
+            padding: 20px;
+        }
+
+        .zfi-partners-grid .zfi-partner-logo {
+            width: 100%;
+            height: 115px;
+            margin-bottom: 16px;
+        }
+
+        .zfi-prime-partner-button {
+            width: 100%;
         }
     }
 </style>

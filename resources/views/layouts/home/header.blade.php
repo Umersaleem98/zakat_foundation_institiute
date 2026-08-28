@@ -269,7 +269,7 @@
     transform: scale(1.25);
   }
 
-  /* Library, LMS and Contact action links */
+  /* Only Library and LMS use the action-button style */
 
   .header-area .main-nav > .nav > li.nav-action > a {
     margin-left: 4px;
@@ -440,7 +440,6 @@
     }
 
     .header-area .main-nav > .nav > li:last-child {
-      padding-top: 10px;
       border-bottom: 0;
     }
 
@@ -461,6 +460,10 @@
       justify-content: center;
       margin: 7px 0 0;
       color: #ffffff;
+    }
+
+    .header-area .main-nav > .nav > li:not(.nav-action) + li.nav-action {
+      padding-top: 6px;
     }
 
     /* Mobile dropdowns */
@@ -612,25 +615,20 @@
 
               <ul class="sub-menu">
                 <li>
-                  <a href="{{ url('/about-us') }}">Who We Are</a>
+                  <a href="{{ route('who.we.are') }}">Who We Are</a>
                 </li>
 
-                <li>
-                  <a href="{{ url('/mission-vision') }}">
-                    Mission &amp; Vision
-                  </a>
-                </li>
 
                 <li>
-                  <a href="{{ url('/leadership') }}">Leadership</a>
+                  <a href="{{ route('management') }}">Management</a>
+                </li>
+                <li>
+                  <a href="{{ route('faculty') }}">Management</a>
                 </li>
 
-                <li>
-                  <a href="{{ url('/faculty') }}">Faculty</a>
-                </li>
 
                 <li>
-                  <a href="{{ url('/partners') }}">Our Partners</a>
+                  <a href="{{ route('partners') }}">Our Partners</a>
                 </li>
               </ul>
             </li>
@@ -647,80 +645,39 @@
 
               <ul class="sub-menu">
                 <li>
-                  <a href="{{ url('/programs') }}">
+                  <a href="{{route('programs.index') }}">
                     All Programs
                   </a>
                 </li>
-
                 <li>
-                  <a href="{{ url('/program-graduate-certificate') }}">
-                    Graduate Certificate
+                  <a href="{{route('graducate.certificate') }}">
+                    Graducate Certificate
                   </a>
                 </li>
 
                 <li>
-                  <a href="{{ url('/programs-masters-of-arts') }}">
+                  <a href="{{route('master.of.arts') }}">
                     Master of Arts
                   </a>
                 </li>
 
                 <li>
-                  <a href="{{ url('/program-phd') }}">
-                    Professional Doctorate-DHL
+                  <a href="{{route('doctorate.program') }}">
+                     Professional Doctorate in Humanitarian Leadership
+                  </a>
+                </li>
+                <li>
+                  <a href="{{route('fellowship.program') }}">
+                     Fellowship
                   </a>
                 </li>
 
-                <li>
-                  <a href="{{ url('/fellowship') }}">
-                    Fellowship
-                  </a>
-                </li>
+                
+              
               </ul>
             </li>
 
-            <!-- Admissions Dropdown -->
-            <li class="has-sub">
-              <a
-                href="javascript:void(0)"
-                class="submenu-toggle"
-                aria-expanded="false"
-              >
-                Admissions
-              </a>
-
-              <ul class="sub-menu">
-                <li>
-                  <a href="{{ url('/admissions') }}">
-                    Admission Overview
-                  </a>
-                </li>
-
-                <li>
-                  <a href="{{ url('/admission-requirements') }}">
-                    Requirements
-                  </a>
-                </li>
-
-                <li>
-                  <a href="{{ url('/application-process') }}">
-                    Application Process
-                  </a>
-                </li>
-
-                <li>
-                  <a href="{{ url('/tuition-fees') }}">
-                    Tuition &amp; Fees
-                  </a>
-                </li>
-
-                <li>
-                  <a href="{{ url('/apply') }}">
-                    Apply Now
-                  </a>
-                </li>
-              </ul>
-            </li>
-
+           
             <!-- Resources Dropdown -->
             <li class="has-sub">
               <a
@@ -733,20 +690,13 @@
 
               <ul class="sub-menu">
                 <li>
-                  <a href="{{ url('/research') }}">Research</a>
+                  <a href="{{ route('research.publication') }}">Research</a>
+                </li>
+                <li>
+                  <a href="{{ route('training.program') }}">Training Program</a>
                 </li>
 
-                <li>
-                  <a href="{{ url('/publications') }}">
-                    Publications
-                  </a>
-                </li>
-
-                <li>
-                  <a href="{{ url('/news') }}">
-                    News &amp; Updates
-                  </a>
-                </li>
+            
 
                 <li>
                   <a href="{{ url('/events') }}">Events</a>
@@ -755,8 +705,15 @@
               </ul>
             </li>
 
-             <li>
-              <a href="{{ url('/') }}" class="active">
+            <!-- Direct Contact Link -->
+            <li>
+              <a href="{{ route('alumni.index') }}">
+                Alumni
+              </a>
+            </li>
+            <!-- Direct Contact Link -->
+            <li>
+              <a href="{{ route('contact.us') }}">
                 Contact
               </a>
             </li>
