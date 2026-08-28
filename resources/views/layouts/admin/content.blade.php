@@ -1,3 +1,20 @@
+  
+   <div class="d-flex align-items-center gap-2 mb-1">
+                            <h1 class="page-title mb-0">
+                                Assalamu alaikum, {{ $firstName }}
+                            </h1>
+
+                            <span class="badge rounded-pill text-bg-success">
+                                {{ $userTypeLabel }}
+                            </span>
+                        </div>
+
+                        <p class="page-sub">
+                            Here's what's happening across ZFI's programs
+                            and admissions today,
+                            {{ now()->format('M d, Y') }}.
+                        </p>
+  
   <!-- CHARTS ROW -->
                 <div class="row-gap grid-8-4 fade-in">
                     <div class="card-zfi">

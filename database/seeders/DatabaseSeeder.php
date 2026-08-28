@@ -19,6 +19,7 @@ class DatabaseSeeder extends Seeder
 
         $this->call([
             RoleUserSeeder::class,
+            TeamSeeder::class,
         ]);
     }
 }

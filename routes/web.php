@@ -7,6 +7,8 @@ use App\Http\Controllers\Home\Alumni\AlumniController;
 use App\Http\Controllers\Home\Contact\ContactController;
 use App\Http\Controllers\Home\Program\ProgramController;
 use App\Http\Controllers\Home\Resources\ResourcesController;
+use App\Http\Controllers\Admin\AdminTeamController;
+use App\Http\Controllers\Home\HomeController;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -15,9 +17,7 @@ use Illuminate\Support\Facades\Route;
 |--------------------------------------------------------------------------
 */
 
-Route::get('/', function () {
-    return view('index');
-})->name('home');
+Route::get("/", [HomeController::class, 'index'])->name('home');
 
 /*
 |--------------------------------------------------------------------------
@@ -170,3 +170,57 @@ Route::get('/admin', function () {
         ? redirect()->route('dashboard')
         : redirect()->route('login');
 })->name('admin.entry');
+
+// All team members
+Route::get(
+    '/admin/teams',
+    [AdminTeamController::class, 'index']
+)->name('admin.teams.index');
+
+// Create team member page
+Route::get(
+    '/admin/teams/create',
+    [AdminTeamController::class, 'create']
+)->name('admin.teams.create');
+
+// Store team member
+Route::post(
+    '/admin/teams',
+    [AdminTeamController::class, 'store']
+)->name('admin.teams.store');
+
+// Management team
+Route::get(
+    '/admin/teams/management',
+    [AdminTeamController::class, 'management']
+)->name('admin.teams.management');
+
+// Faculty team
+Route::get(
+    '/admin/teams/faculty',
+    [AdminTeamController::class, 'faculty']
+)->name('admin.teams.faculty');
+
+// Edit team member page
+Route::get(
+    '/admin/teams/{team}/edit',
+    [AdminTeamController::class, 'edit']
+)->name('admin.teams.edit');
+
+// Update team member
+Route::put(
+    '/admin/teams/{team}',
+    [AdminTeamController::class, 'update']
+)->name('admin.teams.update');
+
+// Change active/inactive status
+Route::patch(
+    '/admin/teams/{team}/status',
+    [AdminTeamController::class, 'changeStatus']
+)->name('admin.teams.status');
+
+// Delete team member
+Route::delete(
+    '/admin/teams/{team}',
+    [AdminTeamController::class, 'destroy']
+)->name('admin.teams.destroy');

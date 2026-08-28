@@ -25,11 +25,9 @@
         </div>
 
         <!-- Real dashboard route -->
-        <a
-            href="{{ route('dashboard') }}"
+        <a href="{{ route('dashboard') }}"
             class="nav-item text-decoration-none
-                {{ request()->routeIs('dashboard') ? 'active' : '' }}"
-        >
+                {{ request()->routeIs('dashboard') ? 'active' : '' }}">
             <i class="bi bi-grid-1x2-fill"></i>
 
             <span class="label">
@@ -43,13 +41,8 @@
         </div>
 
         <!-- Students dropdown -->
-        <div
-            class="nav-item has-sub"
-            role="button"
-            tabindex="0"
-            data-submenu="studentsSubmenu"
-            aria-expanded="false"
-        >
+        <div class="nav-item has-sub" role="button" tabindex="0" data-submenu="studentsSubmenu"
+            aria-expanded="false">
             <i class="bi bi-mortarboard"></i>
 
             <span class="label">
@@ -63,10 +56,7 @@
             <i class="bi bi-chevron-right chev"></i>
         </div>
 
-        <div
-            class="submenu"
-            id="studentsSubmenu"
-        >
+        <div class="submenu" id="studentsSubmenu">
             <a href="#" class="dummy-link">
                 All Students
             </a>
@@ -90,13 +80,7 @@
         </div>
 
         <!-- Alumni dropdown -->
-        <div
-            class="nav-item has-sub"
-            role="button"
-            tabindex="0"
-            data-submenu="alumniSubmenu"
-            aria-expanded="false"
-        >
+        <div class="nav-item has-sub" role="button" tabindex="0" data-submenu="alumniSubmenu" aria-expanded="false">
             <i class="bi bi-globe-americas"></i>
 
             <span class="label">
@@ -106,10 +90,7 @@
             <i class="bi bi-chevron-right chev"></i>
         </div>
 
-        <div
-            class="submenu"
-            id="alumniSubmenu"
-        >
+        <div class="submenu" id="alumniSubmenu">
             <a href="#" class="dummy-link">
                 Alumni Directory
             </a>
@@ -128,53 +109,75 @@
             <span>Organization</span>
         </div>
 
-        <!-- Team dropdown -->
-        <div
-            class="nav-item has-sub"
-            role="button"
-            tabindex="0"
-            data-submenu="teamSubmenu"
-            aria-expanded="false"
-        >
-            <i class="bi bi-person-workspace"></i>
+      <!-- Team dropdown -->
+<div
+    class="nav-item has-sub
+        {{ request()->routeIs('admin.teams.*') ? 'active' : '' }}"
+    role="button"
+    tabindex="0"
+    data-submenu="teamSubmenu"
+    aria-expanded="{{ request()->routeIs('admin.teams.*') ? 'true' : 'false' }}"
+>
+    <i class="bi bi-person-workspace"></i>
 
-            <span class="label">
-                Team
-            </span>
+    <span class="label">
+        Team
+    </span>
 
-            <span class="nav-badge">
-                8
-            </span>
+    <i class="bi bi-chevron-right chev"></i>
+</div>
 
-            <i class="bi bi-chevron-right chev"></i>
-        </div>
+<!-- Team submenu -->
+<div
+    class="submenu
+        {{ request()->routeIs('admin.teams.*') ? 'show' : '' }}"
+    id="teamSubmenu"
+>
+    <!-- All team members -->
+    <a
+        href="{{ route('admin.teams.index') }}"
+        class="{{ request()->routeIs('admin.teams.index') ? 'active' : '' }}"
+    >
+        <i class="bi bi-people"></i>
 
-        <div
-            class="submenu"
-            id="teamSubmenu"
-        >
-            <a href="#" class="dummy-link">
-                Team Members
-            </a>
+        <span>All Team Members</span>
+    </a>
 
-            <a href="#" class="dummy-link">
-                Add Team Member
-            </a>
+    <!-- Management team -->
+    <a
+        href="{{ route('admin.teams.management') }}"
+        class="{{ request()->routeIs('admin.teams.management') ? 'active' : '' }}"
+    >
+        <i class="bi bi-person-badge"></i>
 
-            <a href="#" class="dummy-link">
-                Roles &amp; Permissions
-            </a>
-        </div>
+        <span>Management</span>
+    </a>
+
+    <!-- Faculty team -->
+    <a
+        href="{{ route('admin.teams.faculty') }}"
+        class="{{ request()->routeIs('admin.teams.faculty') ? 'active' : '' }}"
+    >
+        <i class="bi bi-mortarboard"></i>
+
+        <span>Faculty</span>
+    </a>
+
+    <!-- Add team member -->
+    <a
+        href="{{ route('admin.teams.create') }}"
+        class="{{ request()->routeIs('admin.teams.create') ? 'active' : '' }}"
+    >
+        <i class="bi bi-person-plus"></i>
+
+        <span>Add Team Member</span>
+    </a>
+</div>
     </div>
 
     <!-- Sidebar footer -->
     <div class="sidebar-footer">
-        <button
-            type="button"
-            class="collapse-btn"
-            id="collapseBtn"
-            aria-label="Collapse sidebar"
-        >
+        <button type="button" class="collapse-btn" id="collapseBtn" aria-label="Collapse sidebar">
             <i class="bi bi-layout-sidebar-inset"></i>
 
             <span>Collapse</span>
