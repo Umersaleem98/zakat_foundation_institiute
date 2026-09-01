@@ -1,15 +1,19 @@
 <?php
 
+use App\Http\Controllers\Admin\AdminAlumniController;
+use App\Http\Controllers\Admin\AdminStudentStoriesController;
+use App\Http\Controllers\Admin\AdminTeamController;
 use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Auth\AuthenticatedSessionController;
 use App\Http\Controllers\Home\About\AboutController;
 use App\Http\Controllers\Home\Alumni\AlumniController;
 use App\Http\Controllers\Home\Contact\ContactController;
+use App\Http\Controllers\Home\HomeController;
 use App\Http\Controllers\Home\Program\ProgramController;
 use App\Http\Controllers\Home\Resources\ResourcesController;
-use App\Http\Controllers\Admin\AdminTeamController;
-use App\Http\Controllers\Home\HomeController;
 use Illuminate\Support\Facades\Route;
+
+
 
 /*
 |--------------------------------------------------------------------------
@@ -71,6 +75,12 @@ Route::get('/contact-us', [
     ContactController::class,
     'index',
 ])->name('contact.us');
+Route::post(
+    '/contact/submit',
+    [ContactController::class, 'store']
+)
+    ->middleware('throttle:5,1')
+    ->name('contact.submit');
 
 /*
 |--------------------------------------------------------------------------
@@ -224,3 +234,86 @@ Route::delete(
     '/admin/teams/{team}',
     [AdminTeamController::class, 'destroy']
 )->name('admin.teams.destroy');
+
+// Display all alumni
+Route::get('/admin/alumni', [AdminAlumniController::class, 'index'])
+    ->middleware('auth')
+    ->name('admin.alumni.index');
+
+// Display the create form
+Route::get('/admin/alumni/create', [AdminAlumniController::class, 'create'])
+    ->middleware('auth')
+    ->name('admin.alumni.create');
+
+// Save a new alumni story
+Route::post('/admin/alumni', [AdminAlumniController::class, 'store'])
+    ->middleware('auth')
+    ->name('admin.alumni.store');
+
+// Display one alumni record
+Route::get('/admin/alumni/{alumni}', [AdminAlumniController::class, 'show'])
+    ->middleware('auth')
+    ->name('admin.alumni.show');
+
+// Display the edit form
+Route::get('/admin/alumni/{alumni}/edit', [AdminAlumniController::class, 'edit'])
+    ->middleware('auth')
+    ->name('admin.alumni.edit');
+
+// Update an alumni record
+Route::put('/admin/alumni/{alumni}', [AdminAlumniController::class, 'update'])
+    ->middleware('auth')
+    ->name('admin.alumni.update');
+
+// Delete an alumni record
+Route::delete('/admin/alumni/{alumni}', [AdminAlumniController::class, 'destroy'])
+    ->middleware('auth')
+    ->name('admin.alumni.destroy');
+
+    // Display all student stories
+Route::get(
+    '/admin/student-stories',
+    [AdminStudentStoriesController::class, 'index']
+)
+    ->middleware('auth')
+    ->name('admin.student-stories.index');
+
+// Display create form
+Route::get(
+    '/admin/student-stories/create',
+    [AdminStudentStoriesController::class, 'create']
+)
+    ->middleware('auth')
+    ->name('admin.student-stories.create');
+
+// Store new story
+Route::post(
+    '/admin/student-stories',
+    [AdminStudentStoriesController::class, 'store']
+)
+    ->middleware('auth')
+    ->name('admin.student-stories.store');
+
+// Display edit form
+Route::get(
+    '/admin/student-stories/{studentStory}/edit',
+    [AdminStudentStoriesController::class, 'edit']
+)
+    ->middleware('auth')
+    ->name('admin.student-stories.edit');
+
+// Update story
+Route::put(
+    '/admin/student-stories/{studentStory}',
+    [AdminStudentStoriesController::class, 'update']
+)
+    ->middleware('auth')
+    ->name('admin.student-stories.update');
+
+// Delete story
+Route::delete(
+    '/admin/student-stories/{studentStory}',
+    [AdminStudentStoriesController::class, 'destroy']
+)
+    ->middleware('auth')
+    ->name('admin.student-stories.destroy');

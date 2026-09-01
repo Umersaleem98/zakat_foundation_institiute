@@ -3,1085 +3,2179 @@
 <title>Alumni | Zakat Foundation Institute</title>
 
 <style>
+
+    /* =========================================================
+       ZFI ALUMNI PAGE
+
+       Theme:
+       Primary   : #0C4A79
+       Secondary : #82B295
+       Accent    : #9C0E25
+    ========================================================== */
+
     :root {
-        --a-blue: #07569b;
-        --a-blue-dark: #063d6d;
-        --a-navy: #102f49;
-        --a-green: #7caf8e;
-        --a-green-dark: #527e62;
-        --a-ink: #263b49;
-        --a-muted: #687985;
-        --a-light: #f4f8fa;
-        --a-white: #fff;
-        --a-border: #dce7ec;
-        --a-gold: #d4b16a;
-        --a-shadow: 0 18px 48px rgba(16, 47, 73, .11)
+        --zfi-primary: #0C4A79;
+        --zfi-secondary: #82B295;
+        --zfi-accent: #9C0E25;
+
+        --zfi-white: #ffffff;
+        --zfi-light: #f7f9fb;
+        --zfi-soft-green: #f5faf7;
+
+        --zfi-dark: #17222b;
+        --zfi-text: #66717c;
+        --zfi-border: #e6ebef;
+
+        --zfi-shadow:
+            0 15px 40px rgba(12, 74, 121, 0.07);
     }
 
-    * {
-        box-sizing: border-box
-    }
 
     html {
-        scroll-behavior: smooth
+        scroll-behavior: smooth;
     }
+
 
     body {
-        overflow-x: hidden
+        overflow-x: hidden;
     }
 
-    .alumni-page {
-        color: var(--a-ink);
-        font-family: "Poppins", sans-serif;
-        background: #fff
-    }
 
-    .alumni-page h1,
-    .alumni-page h2,
-    .alumni-page h3,
-    .alumni-page p {
-        margin-top: 0
-    }
+    /* =========================================================
+       PAGE HEADER
+    ========================================================== */
 
-    .alumni-container {
-        width: min(1180px, calc(100% - 40px));
-        margin-inline: auto
-    }
-
-    .alumni-hero {
+    .zfi-page-header {
         position: relative;
-        isolation: isolate;
-        display: flex;
-        min-height: 350px;
-        align-items: center;
-        overflow: hidden;
-        color: #fff;
-        background: linear-gradient(90deg, rgba(7, 41, 67, .96), rgba(7, 63, 112, .8) 53%, rgba(7, 86, 155, .48)), url('https://www.zfinstitutes.com/wp-content/uploads/2026/05/ZFI-press-release-3-22-21-1024x576.webp') center 44%/cover no-repeat
-    }
 
-    .alumni-hero:after {
-        position: absolute;
-        inset: auto 0 0;
-        z-index: -1;
-        height: 5px;
-        content: "";
-        background: linear-gradient(90deg, var(--a-gold), var(--a-green), var(--a-blue))
-    }
-
-    .alumni-hero__content {
-        max-width: 830px;
-        padding: 54px 0
-    }
-
-    .alumni-eyebrow {
-        display: inline-flex;
-        align-items: center;
-        gap: 9px;
-        margin-bottom: 14px;
-        color: #e4f3e9;
-        font-size: .76rem;
-        font-weight: 700;
-        letter-spacing: .16em;
-        text-transform: uppercase
-    }
-
-    .alumni-eyebrow:before {
-        width: 29px;
-        height: 2px;
-        content: "";
-        background: var(--a-gold)
-    }
-
-    .alumni-hero h1 {
-        margin-bottom: 14px;
-        color: #fff;
-        font-size: clamp(2.2rem, 5vw, 4rem);
-        font-weight: 700;
-        letter-spacing: -.045em;
-        line-height: 1.08
-    }
-
-    .alumni-hero p {
-        max-width: 690px;
-        margin-bottom: 20px;
-        color: rgba(255, 255, 255, .87);
-        line-height: 1.75
-    }
-
-    .alumni-breadcrumbs {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 8px;
-        align-items: center;
-        font-size: .84rem
-    }
-
-    .alumni-breadcrumbs a {
-        color: #dcf0e2;
-        text-decoration: none
-    }
-
-    .alumni-breadcrumbs a:hover {
-        color: #fff
-    }
-
-    .alumni-section {
-        padding: 82px 0
-    }
-
-    .alumni-section--soft {
-        background: var(--a-light)
-    }
-
-    .alumni-kicker {
-        display: block;
-        margin-bottom: 9px;
-        color: var(--a-green-dark);
-        font-size: .75rem;
-        font-weight: 700;
-        letter-spacing: .14em;
-        text-transform: uppercase
-    }
-
-    .alumni-title {
-        margin-bottom: 16px;
-        color: var(--a-navy);
-        font-size: clamp(1.85rem, 3.4vw, 2.85rem);
-        font-weight: 700;
-        letter-spacing: -.035em;
-        line-height: 1.2
-    }
-
-    .alumni-title:after {
-        display: block;
-        width: 56px;
-        height: 4px;
-        margin-top: 17px;
-        border-radius: 99px;
-        content: "";
-        background: var(--a-green)
-    }
-
-    .alumni-center {
-        max-width: 770px;
-        margin: 0 auto 38px;
-        text-align: center
-    }
-
-    .alumni-center .alumni-title:after {
-        margin-inline: auto
-    }
-
-    .alumni-center p {
-        margin-bottom: 0;
-        color: var(--a-muted);
-        line-height: 1.76
-    }
-
-    .alumni-intro {
-        display: grid;
-        grid-template-columns: .8fr 1.2fr;
-        gap: 45px;
-        align-items: start
-    }
-
-    .alumni-intro__copy {
-        padding: 27px 30px;
-        border: 1px solid var(--a-border);
-        border-left: 4px solid var(--a-blue);
-        border-radius: 0 17px 17px 0;
-        background: var(--a-light);
-        box-shadow: 0 10px 28px rgba(16, 47, 73, .06)
-    }
-
-    .alumni-intro__copy p {
-        margin-bottom: 0;
-        color: var(--a-muted);
-        line-height: 1.88
-    }
-
-    .alumni-stats {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 14px;
-        margin-top: 30px
-    }
-
-    .alumni-stat {
-        padding: 22px 18px;
-        border: 1px solid var(--a-border);
-        border-radius: 14px;
-        text-align: center;
-        background: #fff
-    }
-
-    .alumni-stat strong {
-        display: block;
-        margin-bottom: 4px;
-        color: var(--a-blue);
-        font-size: 1.6rem
-    }
-
-    .alumni-stat span {
-        color: var(--a-muted);
-        font-size: .76rem;
-        font-weight: 600
-    }
-
-    .alumni-tools {
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-        justify-content: space-between;
-        gap: 15px;
-        margin-bottom: 29px
-    }
-
-    .alumni-filters {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 8px
-    }
-
-    .alumni-filter {
-        padding: 10px 15px;
-        border: 1px solid var(--a-border);
-        border-radius: 99px;
-        color: var(--a-muted);
-        font: 600 .76rem "Poppins", sans-serif;
-        background: #fff;
-        cursor: pointer
-    }
-
-    .alumni-filter.is-active {
-        border-color: var(--a-blue);
-        color: #fff;
-        background: var(--a-blue)
-    }
-
-    .alumni-search {
-        position: relative;
-        width: min(100%, 320px)
-    }
-
-    .alumni-search input {
         width: 100%;
-        height: 44px;
-        padding: 10px 15px 10px 40px;
-        border: 1px solid var(--a-border);
-        border-radius: 10px;
-        color: var(--a-ink);
-        font: 400 .82rem "Poppins", sans-serif;
-        background: #fff;
-        outline: none
-    }
+        height: 350px;
+        min-height: 350px;
 
-    .alumni-search input:focus {
-        border-color: var(--a-blue);
-        box-shadow: 0 0 0 3px rgba(7, 86, 155, .1)
-    }
-
-    .alumni-search:before {
-        position: absolute;
-        top: 11px;
-        left: 15px;
-        color: var(--a-blue);
-        content: "⌕";
-        font-size: 1.1rem
-    }
-
-    .alumni-grid {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 22px;
-        align-items: start
-    }
-
-    .alumni-card {
-        min-width: 0;
-        overflow: hidden;
-        border: 1px solid var(--a-border);
-        border-radius: 18px;
-        background: #fff;
-        box-shadow: 0 11px 32px rgba(16, 47, 73, .07);
-        transition: transform .3s ease, box-shadow .3s ease
-    }
-
-    .alumni-card:hover {
-        transform: translateY(-6px);
-        box-shadow: 0 22px 47px rgba(16, 47, 73, .14)
-    }
-
-    .alumni-card[hidden] {
-        display: none
-    }
-
-    .alumni-card__head {
-        position: relative;
         display: flex;
-        min-height: 145px;
         align-items: center;
-        gap: 18px;
-        padding: 25px;
-        color: #fff;
-        background: radial-gradient(circle at 100% 0, rgba(124, 175, 142, .46), transparent 42%), var(--a-navy)
-    }
 
-    .alumni-avatar {
-        display: grid;
-        flex: 0 0 72px;
-        width: 72px;
-        height: 72px;
-        place-items: center;
-        border: 2px solid rgba(255, 255, 255, .28);
-        border-radius: 50%;
-        color: #fff;
-        font-size: 1.25rem;
-        font-weight: 700;
-        letter-spacing: .03em;
-        background: linear-gradient(145deg, var(--a-blue), var(--a-green-dark));
-        box-shadow: 0 10px 25px rgba(0, 0, 0, .18)
-    }
-
-    .alumni-card__head h3 {
-        margin-bottom: 5px;
-        color: #fff;
-        font-size: 1.12rem;
-        line-height: 1.35
-    }
-
-    .alumni-card__head p {
-        margin-bottom: 0;
-        color: rgba(255, 255, 255, .72);
-        font-size: .76rem
-    }
-
-    .alumni-country {
-        display: inline-flex;
-        margin-top: 8px;
-        padding: 5px 9px;
-        border-radius: 99px;
-        color: #e3f3e8;
-        font-size: .66rem;
-        font-weight: 700;
-        background: rgba(255, 255, 255, .1)
-    }
-
-    .alumni-card__body {
-        padding: 23px
-    }
-
-    .alumni-card__summary {
-        display: -webkit-box;
         overflow: hidden;
-        margin-bottom: 17px;
-        color: var(--a-muted);
-        font-size: .85rem;
-        line-height: 1.72;
-        -webkit-box-orient: vertical;
-        -webkit-line-clamp: 4
+
+        background-image:
+            linear-gradient(
+                90deg,
+                rgba(12, 74, 121, 0.95) 0%,
+                rgba(12, 74, 121, 0.82) 48%,
+                rgba(12, 74, 121, 0.40) 100%
+            ),
+            url("{{ asset('templates/images/banners/about-banner.jpg') }}");
+
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
     }
 
-    .alumni-card details {
-        border-top: 1px solid var(--a-border)
-    }
 
-    .alumni-card summary {
-        position: relative;
-        padding: 16px 25px;
-        color: var(--a-blue);
-        font-size: .78rem;
-        font-weight: 700;
-        cursor: pointer;
-        list-style: none
-    }
+    .zfi-page-header::after {
+        content: "";
 
-    .alumni-card summary::-webkit-details-marker {
-        display: none
-    }
-
-    .alumni-card summary:after {
         position: absolute;
-        right: 24px;
-        content: "+"
+        left: 0;
+        right: 0;
+        bottom: 0;
+
+        height: 5px;
+
+        background: linear-gradient(
+            90deg,
+            var(--zfi-secondary),
+            var(--zfi-primary),
+            var(--zfi-accent)
+        );
     }
 
-    .alumni-card details[open] summary:after {
-        content: "−"
+
+    .zfi-page-header .container {
+        position: relative;
+        z-index: 2;
     }
 
-    .alumni-card__story {
-        padding: 0 24px 23px
+
+    .zfi-page-header-content {
+        max-width: 820px;
     }
 
-    .alumni-card__story p {
-        color: var(--a-muted);
-        font-size: .83rem;
-        line-height: 1.72
-    }
 
-    .alumni-card__story p:last-child {
-        margin-bottom: 0
-    }
+    /* =========================================================
+       BREADCRUMB
+    ========================================================== */
 
-    .alumni-empty {
-        display: none;
-        padding: 35px;
-        border: 1px dashed var(--a-border);
-        border-radius: 15px;
-        color: var(--a-muted);
-        text-align: center;
-        background: #fff
-    }
-
-    .alumni-empty.is-visible {
-        display: block
-    }
-
-    .alumni-voice {
-        display: grid;
-        grid-template-columns: 1fr auto;
-        gap: 30px;
-        align-items: center;
-        padding: 42px 45px;
-        border-radius: 22px;
-        color: #fff;
-        background: radial-gradient(circle at 90% 0, rgba(212, 177, 106, .35), transparent 35%), var(--a-blue-dark);
-        box-shadow: var(--a-shadow)
-    }
-
-    .alumni-voice h2 {
-        margin-bottom: 9px;
-        color: #fff;
-        font-size: clamp(1.65rem, 3vw, 2.35rem)
-    }
-
-    .alumni-voice p {
-        max-width: 690px;
-        margin-bottom: 0;
-        color: rgba(255, 255, 255, .79);
-        line-height: 1.75
-    }
-
-    .alumni-button {
+    .zfi-breadcrumb {
         display: inline-flex;
-        min-height: 46px;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 9px;
+
+        margin-bottom: 18px;
+        padding: 8px 16px;
+
+        color: var(--zfi-white);
+
+        background: rgba(255, 255, 255, 0.10);
+
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        border-radius: 30px;
+
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+
+        font-size: 12px;
+        font-weight: 500;
+    }
+
+
+    .zfi-breadcrumb a {
+        color: rgba(255, 255, 255, 0.90);
+
+        text-decoration: none;
+
+        transition: color 0.3s ease;
+    }
+
+
+    .zfi-breadcrumb a:hover {
+        color: var(--zfi-secondary);
+    }
+
+
+    .zfi-breadcrumb .separator {
+        color: var(--zfi-secondary);
+    }
+
+
+    /* =========================================================
+       HEADER CONTENT
+    ========================================================== */
+
+    .zfi-page-header h1 {
+        margin: 0 0 15px;
+
+        color: var(--zfi-white);
+
+        font-size: clamp(38px, 5vw, 58px);
+        font-weight: 700;
+        line-height: 1.1;
+    }
+
+
+    .zfi-page-header p {
+        max-width: 700px;
+
+        margin: 0;
+
+        color: rgba(255, 255, 255, 0.88);
+
+        font-size: 17px;
+        line-height: 1.7;
+    }
+
+
+    /* =========================================================
+       COMMON SECTION
+    ========================================================== */
+
+    .zfi-section {
+        padding: 85px 0;
+    }
+
+
+    .zfi-bg-white {
+        background: var(--zfi-white);
+    }
+
+
+    .zfi-bg-light {
+        background: var(--zfi-light);
+    }
+
+
+    .zfi-section-heading {
+        max-width: 820px;
+
+        margin: 0 auto 45px;
+
+        text-align: center;
+    }
+
+
+    .zfi-section-label {
+        display: inline-block;
+
+        margin-bottom: 13px;
+
+        color: var(--zfi-accent);
+
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 1.4px;
+        text-transform: uppercase;
+    }
+
+
+    .zfi-section-label::before {
+        content: "";
+
+        display: inline-block;
+
+        width: 28px;
+        height: 2px;
+
+        margin-right: 10px;
+
+        vertical-align: middle;
+
+        background: var(--zfi-secondary);
+    }
+
+
+    .zfi-section-title {
+        margin: 0 0 18px;
+
+        color: var(--zfi-primary);
+
+        font-size: clamp(30px, 4vw, 44px);
+        font-weight: 700;
+        line-height: 1.2;
+    }
+
+
+    .zfi-section-description {
+        margin: 0;
+
+        color: var(--zfi-text);
+
+        font-size: 15px;
+        line-height: 1.9;
+    }
+
+
+    /* =========================================================
+       BUTTON
+    ========================================================== */
+
+    .zfi-button {
+        min-height: 44px;
+
+        display: inline-flex;
         align-items: center;
         justify-content: center;
-        padding: 11px 20px;
-        border: 1px solid var(--a-green);
-        border-radius: 9px;
-        color: var(--a-navy);
-        font-size: .82rem;
+        gap: 8px;
+
+        padding: 11px 18px;
+
+        color: var(--zfi-white) !important;
+        background: var(--zfi-primary);
+
+        border: 1px solid var(--zfi-primary);
+        border-radius: 8px;
+
+        font-size: 11px;
         font-weight: 700;
-        text-decoration: none;
-        background: #b9d9c4;
-        transition: .25s ease
+
+        text-decoration: none !important;
+
+        transition:
+            transform 0.3s ease,
+            background-color 0.3s ease,
+            border-color 0.3s ease;
     }
 
-    .alumni-button:hover {
-        color: var(--a-navy);
-        text-decoration: none;
-        background: #fff;
-        transform: translateY(-2px)
+
+    .zfi-button:hover {
+        color: var(--zfi-white) !important;
+        background: var(--zfi-accent);
+
+        border-color: var(--zfi-accent);
+
+        transform: translateY(-2px);
     }
 
-    .alumni-reveal {
-        opacity: 0;
-        transform: translateY(25px);
-        transition: opacity .7s ease, transform .7s ease
+
+    /* =========================================================
+       ALUMNI INTRODUCTION
+    ========================================================== */
+
+    .zfi-alumni-intro-content p {
+        margin-bottom: 18px;
+
+        color: var(--zfi-text);
+
+        font-size: 15px;
+        line-height: 1.9;
     }
 
-    .alumni-reveal.is-visible {
-        opacity: 1;
-        transform: none
+
+    .zfi-alumni-intro-highlight {
+        padding: 27px 28px;
+
+        background: var(--zfi-soft-green);
+
+        border: 1px solid rgba(130, 178, 149, 0.35);
+        border-left: 5px solid var(--zfi-secondary);
+        border-radius: 0 15px 15px 0;
     }
 
-    @media(max-width:991px) {
-        .alumni-hero {
-            min-height: 320px
-        }
 
-        .alumni-intro {
-            grid-template-columns: 1fr
-        }
+    .zfi-alumni-intro-highlight p {
+        margin: 0;
 
-        .alumni-grid {
-            grid-template-columns: repeat(2, minmax(0, 1fr))
-        }
+        color: var(--zfi-text);
 
-        .alumni-voice {
-            grid-template-columns: 1fr
-        }
+        font-size: 14px;
+        line-height: 1.85;
     }
 
-    @media(max-width:767px) {
-        .alumni-container {
-            width: min(100% - 28px, 1180px)
-        }
 
-        .alumni-hero {
-            min-height: 290px
-        }
+    /* =========================================================
+       STATISTICS
+    ========================================================== */
 
-        .alumni-hero__content {
-            padding: 44px 0
-        }
-
-        .alumni-section {
-            padding: 60px 0
-        }
-
-        .alumni-stats,
-        .alumni-grid {
-            grid-template-columns: 1fr
-        }
-
-        .alumni-tools {
-            align-items: stretch;
-            flex-direction: column
-        }
-
-        .alumni-search {
-            width: 100%
-        }
-
-        .alumni-voice {
-            padding: 32px 24px
-        }
-
-        .alumni-button {
-            width: 100%
-        }
+    .zfi-alumni-stats {
+        margin-top: 30px;
     }
 
-    @media(prefers-reduced-motion:reduce) {
-        html {
-            scroll-behavior: auto
-        }
 
-        .alumni-reveal {
-            opacity: 1;
-            transform: none;
-            transition: none
-        }
-
-        .alumni-card,
-        .alumni-button {
-            transition: none
-        }
+    .zfi-stat-column {
+        display: flex;
     }
+
+
+    .zfi-stat-card {
+        width: 100%;
+        height: 100%;
+
+        padding: 24px 18px;
+
+        text-align: center;
+
+        background: var(--zfi-white);
+
+        border: 1px solid var(--zfi-border);
+        border-radius: 14px;
+
+        box-shadow:
+            0 8px 24px rgba(12, 74, 121, 0.05);
+
+        transition:
+            transform 0.3s ease,
+            border-color 0.3s ease,
+            box-shadow 0.3s ease;
+    }
+
+
+    .zfi-stat-card:hover {
+        transform: translateY(-4px);
+
+        border-color: rgba(130, 178, 149, 0.65);
+
+        box-shadow:
+            0 14px 30px rgba(12, 74, 121, 0.08);
+    }
+
+
+    .zfi-stat-value {
+        display: block;
+
+        margin-bottom: 7px;
+
+        color: var(--zfi-primary);
+
+        font-size: 30px;
+        font-weight: 700;
+        line-height: 1;
+    }
+
+
+    .zfi-stat-label {
+        color: var(--zfi-text);
+
+        font-size: 11px;
+        font-weight: 600;
+    }
+
+
+    /* =========================================================
+       DIRECTORY TOOLBAR
+    ========================================================== */
+
+    .zfi-alumni-toolbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 18px;
+
+        margin-bottom: 35px;
+    }
+
+
+    /* =========================================================
+       COHORT FILTER
+    ========================================================== */
+
+    .zfi-alumni-filters {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+
+    .zfi-alumni-filter {
+        padding: 9px 14px;
+
+        color: var(--zfi-text);
+        background: var(--zfi-white);
+
+        border: 1px solid var(--zfi-border);
+        border-radius: 30px;
+
+        font-family: inherit;
+        font-size: 10px;
+        font-weight: 700;
+
+        cursor: pointer;
+
+        transition:
+            color 0.3s ease,
+            background-color 0.3s ease,
+            border-color 0.3s ease,
+            transform 0.3s ease;
+    }
+
+
+    .zfi-alumni-filter:hover {
+        color: var(--zfi-primary);
+
+        border-color: var(--zfi-secondary);
+
+        transform: translateY(-2px);
+    }
+
+
+    .zfi-alumni-filter.is-active {
+        color: var(--zfi-white);
+        background: var(--zfi-primary);
+
+        border-color: var(--zfi-primary);
+    }
+
+
+    /* =========================================================
+       SEARCH
+    ========================================================== */
+
+    .zfi-alumni-search {
+        position: relative;
+
+        width: 100%;
+        max-width: 330px;
+    }
+
+
+    .zfi-alumni-search i {
+        position: absolute;
+
+        top: 50%;
+        left: 15px;
+
+        color: var(--zfi-secondary);
+
+        font-size: 12px;
+
+        transform: translateY(-50%);
+    }
+
+
+    .zfi-alumni-search input {
+        width: 100%;
+        height: 44px;
+
+        padding: 10px 15px 10px 40px;
+
+        color: var(--zfi-dark);
+        background: var(--zfi-white);
+
+        border: 1px solid var(--zfi-border);
+        border-radius: 9px;
+
+        font-family: inherit;
+        font-size: 12px;
+
+        outline: none;
+
+        transition:
+            border-color 0.3s ease,
+            box-shadow 0.3s ease;
+    }
+
+
+    .zfi-alumni-search input::placeholder {
+        color: #9ca6ad;
+    }
+
+
+    .zfi-alumni-search input:focus {
+        border-color: var(--zfi-secondary);
+
+        box-shadow:
+            0 0 0 3px rgba(130, 178, 149, 0.13);
+    }
+
+
+    /* =========================================================
+       ALUMNI GRID
+
+       Desktop = 3
+       Tablet  = 2
+       Mobile  = 1
+    ========================================================== */
+
+    .zfi-alumni-row {
+        align-items: stretch;
+    }
+
+
+    .zfi-alumni-column {
+        display: flex;
+    }
+
+
+    /* =========================================================
+       ALUMNI CARD
+    ========================================================== */
+
+    .zfi-alumni-card {
+        position: relative;
+
+        width: 100%;
+        height: 100%;
+
+        display: flex;
+        flex-direction: column;
+
+        overflow: hidden;
+
+        background: var(--zfi-white);
+
+        border: 1px solid var(--zfi-border);
+        border-radius: 17px;
+
+        box-shadow:
+            0 10px 30px rgba(12, 74, 121, 0.05);
+
+        transition:
+            transform 0.3s ease,
+            border-color 0.3s ease,
+            box-shadow 0.3s ease;
+    }
+
+
+    .zfi-alumni-card:hover {
+        transform: translateY(-6px);
+
+        border-color: rgba(130, 178, 149, 0.65);
+
+        box-shadow:
+            0 20px 42px rgba(12, 74, 121, 0.11);
+    }
+
+
+    .zfi-alumni-card[hidden] {
+        display: none !important;
+    }
+
+
+    /* =========================================================
+       ALUMNI CARD HEADER
+    ========================================================== */
+
+    .zfi-alumni-card-header {
+        position: relative;
+
+        display: flex;
+        align-items: center;
+        gap: 17px;
+
+        min-height: 135px;
+
+        padding: 24px 22px;
+
+        background: var(--zfi-primary);
+    }
+
+
+    .zfi-alumni-card-header::after {
+        content: "";
+
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+
+        height: 4px;
+
+        background: linear-gradient(
+            90deg,
+            var(--zfi-secondary),
+            var(--zfi-primary),
+            var(--zfi-accent)
+        );
+    }
+
+
+    /* =========================================================
+       ALUMNI IMAGE / INITIALS
+    ========================================================== */
+
+    .zfi-alumni-avatar {
+        width: 76px;
+        height: 76px;
+
+        flex: 0 0 76px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        overflow: hidden;
+
+        color: var(--zfi-white);
+        background: var(--zfi-secondary);
+
+        border: 3px solid rgba(255, 255, 255, 0.28);
+        border-radius: 50%;
+
+        font-size: 20px;
+        font-weight: 700;
+        letter-spacing: 1px;
+    }
+
+
+    .zfi-alumni-header-content {
+        min-width: 0;
+    }
+
+
+    .zfi-alumni-header-content h3 {
+        margin: 0 0 5px;
+
+        color: var(--zfi-white);
+
+        font-size: 18px;
+        font-weight: 700;
+        line-height: 1.4;
+    }
+
+
+    .zfi-alumni-program {
+        margin: 0;
+
+        color: rgba(255, 255, 255, 0.76);
+
+        font-size: 10px;
+        line-height: 1.5;
+    }
+
+
+    .zfi-alumni-location {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+
+        margin-top: 9px;
+        padding: 5px 9px;
+
+        color: var(--zfi-white);
+        background: rgba(255, 255, 255, 0.10);
+
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 30px;
+
+        font-size: 9px;
+        font-weight: 600;
+    }
+
+
+    .zfi-alumni-location i {
+        color: var(--zfi-secondary);
+    }
+
+
+    /* =========================================================
+       ALUMNI CARD BODY
+    ========================================================== */
+
+    .zfi-alumni-card-body {
+        display: flex;
+        flex-direction: column;
+
+        flex: 1;
+
+        padding: 23px 22px;
+    }
+
+
+    .zfi-alumni-professional-info {
+        margin-bottom: 15px;
+    }
+
+
+    .zfi-alumni-position {
+        margin: 0 0 3px;
+
+        color: var(--zfi-primary);
+
+        font-size: 11px;
+        font-weight: 700;
+        line-height: 1.6;
+    }
+
+
+    .zfi-alumni-company {
+        margin: 0;
+
+        color: var(--zfi-text);
+
+        font-size: 10px;
+        line-height: 1.6;
+    }
+
+
+    .zfi-alumni-summary {
+        display: -webkit-box;
+
+        overflow: hidden;
+
+        margin: 0;
+
+        color: var(--zfi-text);
+
+        font-size: 12px;
+        line-height: 1.75;
+
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 5;
+    }
+
+
+    /* =========================================================
+       FULL STORY
+    ========================================================== */
+
+    .zfi-alumni-details {
+        margin-top: auto;
+
+        border-top: 1px solid var(--zfi-border);
+    }
+
+
+    .zfi-alumni-details summary {
+        position: relative;
+
+        padding: 16px 45px 16px 22px;
+
+        color: var(--zfi-primary);
+
+        font-size: 11px;
+        font-weight: 700;
+
+        cursor: pointer;
+        list-style: none;
+    }
+
+
+    .zfi-alumni-details summary::-webkit-details-marker {
+        display: none;
+    }
+
+
+    .zfi-alumni-details summary::after {
+        content: "+";
+
+        position: absolute;
+        top: 50%;
+        right: 21px;
+
+        width: 27px;
+        height: 27px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        color: var(--zfi-primary);
+        background: var(--zfi-light);
+
+        border-radius: 50%;
+
+        font-size: 16px;
+
+        transform: translateY(-50%);
+    }
+
+
+    .zfi-alumni-details[open] summary::after {
+        content: "−";
+
+        color: var(--zfi-white);
+        background: var(--zfi-primary);
+    }
+
+
+    .zfi-alumni-story {
+        padding: 0 22px 22px;
+    }
+
+
+    .zfi-alumni-story-title {
+        margin-bottom: 10px !important;
+
+        color: var(--zfi-primary) !important;
+
+        font-size: 12px !important;
+        font-weight: 700 !important;
+    }
+
+
+    .zfi-alumni-story p {
+        margin-bottom: 12px;
+
+        color: var(--zfi-text);
+
+        font-size: 11px;
+        line-height: 1.8;
+    }
+
+
+    .zfi-alumni-story p:last-child {
+        margin-bottom: 0;
+    }
+
+
+    /* =========================================================
+       QUOTE
+    ========================================================== */
+
+    .zfi-alumni-quote {
+        margin-top: 17px !important;
+        padding: 15px 16px;
+
+        color: var(--zfi-dark) !important;
+        background: var(--zfi-soft-green);
+
+        border-left: 4px solid var(--zfi-secondary);
+        border-radius: 0 9px 9px 0;
+
+        font-style: italic;
+    }
+
+
+    /* =========================================================
+       EMPTY SEARCH RESULT
+    ========================================================== */
+
+    .zfi-alumni-empty {
+        display: none;
+
+        padding: 45px 25px;
+
+        text-align: center;
+
+        background: var(--zfi-white);
+
+        border: 1px dashed var(--zfi-border);
+        border-radius: 15px;
+    }
+
+
+    .zfi-alumni-empty.is-visible {
+        display: block;
+    }
+
+
+    .zfi-alumni-empty i {
+        display: block;
+
+        margin-bottom: 15px;
+
+        color: var(--zfi-secondary);
+
+        font-size: 35px;
+    }
+
+
+    .zfi-alumni-empty h3 {
+        margin: 0 0 8px;
+
+        color: var(--zfi-primary);
+
+        font-size: 19px;
+        font-weight: 700;
+    }
+
+
+    .zfi-alumni-empty p {
+        margin: 0;
+
+        color: var(--zfi-text);
+
+        font-size: 12px;
+    }
+
+
+    /* =========================================================
+       FINAL CTA
+    ========================================================== */
+
+    .zfi-final-section {
+        padding: 65px 0 90px;
+
+        background: var(--zfi-white);
+    }
+
+
+    .zfi-final-box {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 30px;
+
+        padding: 38px 40px;
+
+        background: var(--zfi-light);
+
+        border: 1px solid var(--zfi-border);
+        border-radius: 19px;
+    }
+
+
+    .zfi-final-content {
+        max-width: 720px;
+    }
+
+
+    .zfi-final-box h2 {
+        margin: 0 0 8px;
+
+        color: var(--zfi-primary);
+
+        font-size: clamp(25px, 3vw, 34px);
+        font-weight: 700;
+    }
+
+
+    .zfi-final-box p {
+        margin: 0;
+
+        color: var(--zfi-text);
+
+        font-size: 14px;
+        line-height: 1.75;
+    }
+
+
+    .zfi-final-box .zfi-button {
+        flex-shrink: 0;
+    }
+
+
+    /* =========================================================
+       SCREEN READER
+    ========================================================== */
+
+    .sr-only {
+        position: absolute !important;
+
+        width: 1px !important;
+        height: 1px !important;
+
+        padding: 0 !important;
+        margin: -1px !important;
+
+        overflow: hidden !important;
+
+        clip: rect(0, 0, 0, 0) !important;
+
+        white-space: nowrap !important;
+
+        border: 0 !important;
+    }
+
+
+    /* =========================================================
+       RESPONSIVE
+    ========================================================== */
+
+    @media (max-width: 991.98px) {
+
+        .zfi-section {
+            padding: 70px 0;
+        }
+
+
+        .zfi-alumni-toolbar {
+            align-items: flex-start;
+        }
+
+
+        .zfi-final-box {
+            align-items: flex-start;
+            flex-direction: column;
+        }
+
+    }
+
+
+    @media (max-width: 767.98px) {
+
+        .zfi-page-header {
+            width: 100%;
+            height: 350px;
+            min-height: 350px;
+        }
+
+
+        .zfi-page-header h1 {
+            font-size: 40px;
+        }
+
+
+        .zfi-page-header p {
+            font-size: 15px;
+        }
+
+
+        .zfi-section {
+            padding: 60px 0;
+        }
+
+
+        .zfi-section-heading {
+            margin-bottom: 35px;
+        }
+
+
+        .zfi-alumni-toolbar {
+            flex-direction: column;
+        }
+
+
+        .zfi-alumni-search {
+            max-width: 100%;
+        }
+
+
+        .zfi-final-section {
+            padding: 55px 0 70px;
+        }
+
+
+        .zfi-final-box {
+            padding: 30px 25px;
+        }
+
+
+        .zfi-final-box .zfi-button {
+            width: 100%;
+        }
+
+    }
+
+
+    @media (max-width: 575.98px) {
+
+        .zfi-page-header {
+            height: 350px;
+            min-height: 350px;
+        }
+
+
+        .zfi-page-header h1 {
+            font-size: 35px;
+        }
+
+
+        .zfi-breadcrumb {
+            font-size: 10px;
+        }
+
+
+        .zfi-section-title {
+            font-size: 29px;
+        }
+
+
+        .zfi-alumni-filter {
+            flex: 1 1 auto;
+
+            text-align: center;
+        }
+
+
+        .zfi-alumni-card {
+            border-radius: 14px;
+        }
+
+
+        .zfi-alumni-card-header {
+            min-height: 125px;
+
+            padding: 21px 18px;
+        }
+
+
+        .zfi-alumni-avatar {
+            width: 67px;
+            height: 67px;
+
+            flex-basis: 67px;
+
+            font-size: 17px;
+        }
+
+
+        .zfi-alumni-header-content h3 {
+            font-size: 16px;
+        }
+
+
+        .zfi-alumni-card-body {
+            padding: 21px 18px;
+        }
+
+
+        .zfi-alumni-details summary {
+            padding-left: 18px;
+        }
+
+
+        .zfi-alumni-story {
+            padding-right: 18px;
+            padding-left: 18px;
+        }
+
+    }
+
 </style>
 
+
 <body>
-    @include('layouts.home.header')
-    @include('layouts.home.preloader')
 
-    <main class="alumni-page" id="content">
-        <header class="alumni-hero">
-            <div class="alumni-container">
-                <div class="alumni-hero__content alumni-reveal"><span class="alumni-eyebrow">Global community · Lasting
-                        impact</span>
-                    <h1>Our Alumni</h1>
-                    <p>Meet ZFI fellows applying scholarship, leadership, and service to humanitarian and philanthropic
-                        work around the world.</p>
-                    <nav class="alumni-breadcrumbs" aria-label="Breadcrumb"><a
-                            href="{{ url('/') }}">Home</a><span>/</span><span>Alumni</span></nav>
-                </div>
+@include('layouts.home.header')
+@include('layouts.home.preloader')
+
+
+<main>
+
+    {{-- =========================================================
+         PAGE HEADER
+    ========================================================== --}}
+
+    <section
+        class="zfi-page-header"
+        aria-labelledby="alumni-page-title"
+    >
+
+        <div class="container">
+
+            <div class="zfi-page-header-content">
+
+
+                {{-- BREADCRUMB --}}
+
+                <nav
+                    class="zfi-breadcrumb"
+                    aria-label="Breadcrumb"
+                >
+
+                    <a href="{{ url('/') }}">
+                        Home
+                    </a>
+
+                    <span class="separator">
+                        /
+                    </span>
+
+                    <strong>
+                        Alumni
+                    </strong>
+
+                </nav>
+
+
+
+                {{-- TITLE --}}
+
+                <h1 id="alumni-page-title">
+                    Our Alumni
+                </h1>
+
+
+                <p>
+                    Meet ZFI fellows applying scholarship,
+                    professional leadership, and service to
+                    humanitarian and philanthropic work around
+                    the world.
+                </p>
+
             </div>
-        </header>
 
-        <section class="alumni-section">
-            <div class="alumni-container alumni-intro">
-                <div class="alumni-reveal"><span class="alumni-kicker">A community of change-makers</span>
-                    <h2 class="alumni-title">Leadership beyond the classroom</h2>
-                </div>
-                <div>
-                    <div class="alumni-intro__copy alumni-reveal">
-                        <p>ZFI alumni contribute to humanitarian aid, philanthropy, nonprofit leadership, research,
-                            education, healthcare, social justice, and community development across the world. Their
-                            stories demonstrate how education rooted in purpose can strengthen organizations and improve
-                            lives.</p>
+        </div>
+
+    </section>
+
+
+
+    {{-- =========================================================
+         ALUMNI INTRODUCTION
+    ========================================================== --}}
+
+    <section class="zfi-section zfi-bg-white">
+
+        <div class="container">
+
+            <div class="row align-items-start">
+
+
+                {{-- LEFT --}}
+
+                <div class="col-lg-5 mb-4 mb-lg-0">
+
+                    <div class="zfi-alumni-intro-content">
+
+                        <span class="zfi-section-label">
+                            A Community of Change-Makers
+                        </span>
+
+
+                        <h2 class="zfi-section-title">
+                            Leadership Beyond the Classroom
+                        </h2>
+
+
+                        <p>
+                            ZFI graduates apply their academic
+                            knowledge, professional experience,
+                            and commitment to service across
+                            diverse communities and institutions.
+                        </p>
+
                     </div>
-                    <div class="alumni-stats alumni-reveal">
-                        <div class="alumni-stat"><strong>15</strong><span>Featured Fellows</span></div>
-                        <div class="alumni-stat"><strong>7</strong><span>Countries Represented</span></div>
-                        <div class="alumni-stat"><strong>2020–24</strong><span>Featured Cohorts</span></div>
+
+                </div>
+
+
+
+                {{-- RIGHT --}}
+
+                <div class="col-lg-7">
+
+                    <div class="zfi-alumni-intro-highlight">
+
+                        <p>
+                            ZFI alumni contribute to humanitarian aid,
+                            philanthropy, nonprofit leadership, research,
+                            education, healthcare, social justice, and
+                            community development across the world.
+                            Their stories demonstrate how education
+                            rooted in purpose can strengthen organizations
+                            and improve lives.
+                        </p>
+
                     </div>
+
+
+
+                    {{-- =========================================
+                         STATISTICS
+                    ========================================== --}}
+
+                    <div class="zfi-alumni-stats">
+
+                        <div class="row">
+
+
+                            {{-- FEATURED FELLOWS --}}
+
+                            <div class="col-md-4 mb-3 zfi-stat-column">
+
+                                <div class="zfi-stat-card">
+
+                                    <span class="zfi-stat-value">
+                                        {{ $alumni->count() }}
+                                    </span>
+
+
+                                    <span class="zfi-stat-label">
+                                        Featured Fellows
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+
+                            {{-- LOCATIONS --}}
+
+                            <div class="col-md-4 mb-3 zfi-stat-column">
+
+                                <div class="zfi-stat-card">
+
+                                    <span class="zfi-stat-value">
+                                        {{
+                                            $alumni
+                                                ->pluck('location')
+                                                ->filter()
+                                                ->unique()
+                                                ->count()
+                                        }}
+                                    </span>
+
+
+                                    <span class="zfi-stat-label">
+                                        Locations Represented
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+
+                            {{-- COHORTS --}}
+
+                            <div class="col-md-4 mb-3 zfi-stat-column">
+
+                                <div class="zfi-stat-card">
+
+                                    <span class="zfi-stat-value">
+                                        {{ $graduationYears->count() }}
+                                    </span>
+
+
+                                    <span class="zfi-stat-label">
+                                        Featured Cohorts
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
                 </div>
+
             </div>
-        </section>
 
-        <section class="alumni-section alumni-section--soft" aria-labelledby="alumni-title">
-            <div class="alumni-container">
-                <div class="alumni-center alumni-reveal"><span class="alumni-kicker">Meet the community</span>
-                    <h2 class="alumni-title" id="alumni-title">ZFI Fellow Stories</h2>
-                    <p>Filter by fellowship cohort or search by name, country, or professional interest.</p>
-                </div>
-                <div class="alumni-tools alumni-reveal">
-                    <div class="alumni-filters" aria-label="Filter alumni by cohort"><button
-                            class="alumni-filter is-active" type="button" data-filter="all">All Alumni</button><button
-                            class="alumni-filter" type="button" data-filter="2020-2021">2020–2021</button><button
-                            class="alumni-filter" type="button" data-filter="2021-2022">2021–2022</button><button
-                            class="alumni-filter" type="button" data-filter="2022-2023">2022–2023</button><button
-                            class="alumni-filter" type="button" data-filter="2023-2024">2023–2024</button></div><label
-                        class="alumni-search"><span class="sr-only">Search alumni</span><input id="alumniSearch"
-                            type="search" placeholder="Search alumni..."></label>
-                </div>
+        </div>
 
-                <div class="alumni-grid" id="alumniGrid">
-                    <article class="alumni-card alumni-reveal" data-cohort="2020-2021"
-                        data-search="afshan paarlberg united states legal aid philanthropy refugees">
-                        <div class="alumni-card__head"><span class="alumni-avatar">AP</span>
-                            <div>
-                                <h3>Afshan Paarlberg, Esq.</h3>
-                                <p>ZFI Fellow · 2020–2021</p><span class="alumni-country">United States</span>
-                            </div>
-                        </div>
-                        <div class="alumni-card__body">
-                            <p class="alumni-card__summary">Assistant research scholar exploring global philanthropy,
-                                immigrant and refugee justice, and nonprofit legal aid.</p>
-                        </div>
-                        <details>
-                            <summary>Read full story</summary>
-                            <div class="alumni-card__story">
-                                <p>Afshan is an assistant research scholar at the Indiana University Lilly Family School
-                                    of Philanthropy. Her research and publications examine global philanthropy trends
-                                    and access to justice for immigrant and refugee communities.</p>
-                                <p>She holds a Doctor of Jurisprudence from the University of Houston Law Center and a
-                                    BBA and BA from the University of Texas at Austin. Her doctoral research examines
-                                    the strengths and limitations of nonprofit legal aid for U.S. asylum seekers. She
-                                    also serves in leadership roles with The Appellate Project, the Institute for Social
-                                    Policy and Understanding, and Exodus Refugee Immigration.</p>
-                            </div>
-                        </details>
-                    </article>
+    </section>
 
-                    <article class="alumni-card alumni-reveal" data-cohort="2020-2021"
-                        data-search="arshia ali khan united states management process support">
-                        <div class="alumni-card__head"><span class="alumni-avatar">AK</span>
-                            <div>
-                                <h3>Arshia Ali Khan</h3>
-                                <p>ZFI Fellow · 2020–2021</p><span class="alumni-country">United States</span>
-                            </div>
-                        </div>
-                        <div class="alumni-card__body">
-                            <p class="alumni-card__summary">A dynamic professional with strengths in management, process
-                                development, problem-solving, and interpersonal communication.</p>
-                        </div>
-                        <details>
-                            <summary>Read full story</summary>
-                            <div class="alumni-card__story">
-                                <p>Arshia brings broad hands-on and theoretical experience to demanding assignments. Her
-                                    work reflects skill in operational support, process improvement, defect resolution,
-                                    coordination, and synthesizing information.</p>
-                                <p>She is recognized for strong management ability, methodical decision-making,
-                                    adaptability, and the ability to complete complex work within critical timelines.
-                                </p>
-                            </div>
-                        </details>
-                    </article>
 
-                    <article class="alumni-card alumni-reveal" data-cohort="2020-2021"
-                        data-search="muhi khwaja united states fundraising nonprofit donor advised funds">
-                        <div class="alumni-card__head"><span class="alumni-avatar">MK</span>
-                            <div>
-                                <h3>Muhi Khwaja</h3>
-                                <p>ZFI Fellow · 2020–2021</p><span class="alumni-country">United States</span>
-                            </div>
-                        </div>
-                        <div class="alumni-card__body">
-                            <p class="alumni-card__summary">Fundraising leader, educator, and co-founder of the American
-                                Muslim Community Foundation.</p>
-                        </div>
-                        <details>
-                            <summary>Read full story</summary>
-                            <div class="alumni-card__story">
-                                <p>Muhi studied History and Psychology at the University of Michigan before completing
-                                    an MPA focused on nonprofit management. He has more than 14 years of nonprofit and
-                                    fundraising experience, became a Certified Fund Raising Executive, and teaches as
-                                    adjunct faculty at the Lilly Family School of Philanthropy.</p>
-                                <p>As co-founder of the American Muslim Community Foundation, he supports donor-advised
-                                    funds, giving circles, grants, and endowments serving the American Muslim community.
-                                    Since 2017, the organization has helped families distribute more than $10 million.
-                                </p>
-                            </div>
-                        </details>
-                    </article>
 
-                    <article class="alumni-card alumni-reveal" data-cohort="2020-2021"
-                        data-search="nausheena hussain united states social justice women nonprofit philanthropy">
-                        <div class="alumni-card__head"><span class="alumni-avatar">NH</span>
-                            <div>
-                                <h3>Nausheena Hussain</h3>
-                                <p>ZFI Fellow · 2020–2021</p><span class="alumni-country">United States</span>
-                            </div>
-                        </div>
-                        <div class="alumni-card__body">
-                            <p class="alumni-card__summary">Social justice advocate and nonprofit leader advancing
-                                Muslim women’s leadership and community philanthropy.</p>
-                        </div>
-                        <details>
-                            <summary>Read full story</summary>
-                            <div class="alumni-card__story">
-                                <p>Nausheena is principal of Nissa Consulting and co-founder and executive director
-                                    emerita of Reviving the Islamic Sisterhood for Empowerment. She previously served as
-                                    deputy director of CAIR Minnesota and serves on the board of the Center on Muslim
-                                    Philanthropy.</p>
-                                <p>She has co-founded several community initiatives and pursued doctoral study in
-                                    philanthropic leadership at Indiana University. Her work has been recognized by the
-                                    Minnesota Council of Nonprofits and Minnesota Women’s Press.</p>
-                            </div>
-                        </details>
-                    </article>
+    {{-- =========================================================
+         ALUMNI DIRECTORY
+    ========================================================== --}}
 
-                    <article class="alumni-card alumni-reveal" data-cohort="2021-2022"
-                        data-search="iman fathima india refugees education political giving">
-                        <div class="alumni-card__head"><span class="alumni-avatar">IF</span>
-                            <div>
-                                <h3>Iman Fathima</h3>
-                                <p>ZFI Fellow · 2021–2022</p><span class="alumni-country">India</span>
-                            </div>
-                        </div>
-                        <div class="alumni-card__body">
-                            <p class="alumni-card__summary">Researcher and educator studying the relationship between
-                                charitable giving and political dynamics.</p>
-                        </div>
-                        <details>
-                            <summary>Read full story</summary>
-                            <div class="alumni-card__story">
-                                <p>Iman earned degrees in International Communication and Applied Linguistics from the
-                                    International Islamic University Malaysia. Her community work includes educational
-                                    support for refugees, student organizations, and research into societal views of
-                                    Islam.</p>
-                                <p>After completing the ZFI Fellowship, she continued doctoral study at IUPUI and became
-                                    a Graduate Assistant with the Muslim Philanthropy Initiative.</p>
-                            </div>
-                        </details>
-                    </article>
+    <section
+        class="zfi-section zfi-bg-light"
+        aria-labelledby="alumni-directory-title"
+    >
 
-                    <article class="alumni-card alumni-reveal" data-cohort="2021-2022"
-                        data-search="nida saleem united states nonprofit mentorship public health imana">
-                        <div class="alumni-card__head"><span class="alumni-avatar">NS</span>
-                            <div>
-                                <h3>Nida Saleem</h3>
-                                <p>ZFI Fellow · 2021–2022</p><span class="alumni-country">United States</span>
-                            </div>
-                        </div>
-                        <div class="alumni-card__body">
-                            <p class="alumni-card__summary">Nonprofit professional with more than 20 years of
-                                experience in leadership, mentorship, events, and community health.</p>
-                        </div>
-                        <details>
-                            <summary>Read full story</summary>
-                            <div class="alumni-card__story">
-                                <p>Nida has led major faith-based initiatives, including a convention serving 25,000
-                                    attendees. Her background includes mentoring interns, supporting professional
-                                    development, presenting at conferences, and contributing to books and journals.</p>
-                                <p>She holds degrees in Cell and Molecular Biology, Epidemiology, and Nonprofit
-                                    Management and Governance, as well as a Graduate Certificate in Philanthropy from
-                                    Indiana University’s Lilly Family School of Philanthropy.</p>
-                            </div>
-                        </details>
-                    </article>
+        <div class="container">
 
-                    <article class="alumni-card alumni-reveal" data-cohort="2022-2023"
-                        data-search="jonayed hossain bangladesh health rohigya refugee dentistry epidemiology">
-                        <div class="alumni-card__head"><span class="alumni-avatar">JH</span>
-                            <div>
-                                <h3>Jonayed Hossain</h3>
-                                <p>ZFI Fellow · 2022–2023</p><span class="alumni-country">Bangladesh</span>
-                            </div>
-                        </div>
-                        <div class="alumni-card__body">
-                            <p class="alumni-card__summary">Healthcare and humanitarian professional serving vulnerable
-                                communities, including Rohingya refugees.</p>
-                        </div>
-                        <details>
-                            <summary>Read full story</summary>
-                            <div class="alumni-card__story">
-                                <p>Jonayed holds an MPH in Epidemiology and a Bachelor of Dental Surgery and has pursued
-                                    graduate study in Philanthropic Studies. As Medical Coordinator at OBAT Helpers, he
-                                    led health efforts during the COVID-19 pandemic in local communities and Rohingya
-                                    refugee camps.</p>
-                                <p>At the Refugee Crisis Foundation, he established the first dental clinic in the
-                                    Rohingya camp. His work combines healthcare, community organization, advocacy,
-                                    fundraising, and philanthropic leadership.</p>
-                            </div>
-                        </details>
-                    </article>
 
-                    <article class="alumni-card alumni-reveal" data-cohort="2022-2023"
-                        data-search="lateef bello nigeria grants communications project management nonprofit">
-                        <div class="alumni-card__head"><span class="alumni-avatar">LB</span>
-                            <div>
-                                <h3>Lateef Bello</h3>
-                                <p>ZFI Fellow · 2022–2023</p><span class="alumni-country">Nigeria</span>
-                            </div>
-                        </div>
-                        <div class="alumni-card__body">
-                            <p class="alumni-card__summary">Communications, grants, and project management professional
-                                strengthening nonprofit organizations and faith-based actors.</p>
-                        </div>
-                        <details>
-                            <summary>Read full story</summary>
-                            <div class="alumni-card__story">
-                                <p>Lateef is a Graduate Research Assistant at the Lilly Family School of Philanthropy.
-                                    His nonprofit leadership experience includes programs, policy, communication,
-                                    operations, mental health initiatives, and child rights advocacy.</p>
-                                <p>He has trained and consulted for numerous organizations, including projects supported
-                                    by UNICEF and CIFF UK, and has worked with Muslim faith-based organizations across
-                                    Nigeria. His focus includes philanthropy, diversity, equity, and inclusion.</p>
-                            </div>
-                        </details>
-                    </article>
+            {{-- SECTION HEADING --}}
 
-                    <article class="alumni-card alumni-reveal" data-cohort="2022-2023"
-                        data-search="lawan bello nigeria islamic finance waqf research lecturer">
-                        <div class="alumni-card__head"><span class="alumni-avatar">LB</span>
-                            <div>
-                                <h3>Lawan Bello</h3>
-                                <p>ZFI Fellow · 2022–2023</p><span class="alumni-country">Nigeria</span>
-                            </div>
-                        </div>
-                        <div class="alumni-card__body">
-                            <p class="alumni-card__summary">Scholar and practitioner specializing in Islamic studies,
-                                Islamic finance, zakat, waqf, and sustainable development.</p>
-                        </div>
-                        <details>
-                            <summary>Read full story</summary>
-                            <div class="alumni-card__story">
-                                <p>Lawan holds advanced qualifications in Islamic Banking and Finance along with
-                                    certifications in Islamic economics and research methodology. His experience
-                                    includes teaching, lecturing, and volunteer service with the Association of Zakat
-                                    and Waqf Operators in Nigeria.</p>
-                                <p>His publications explore Islamic finance, economics, education, poverty alleviation,
-                                    and sustainable development. He is known for strong analytical, organizational,
-                                    interpersonal, and communication skills.</p>
-                            </div>
-                        </details>
-                    </article>
+            <div class="zfi-section-heading">
 
-                    <article class="alumni-card alumni-reveal" data-cohort="2022-2023"
-                        data-search="rukkayya musa kinta nigeria welfare women empowerment food water orphan">
-                        <div class="alumni-card__head"><span class="alumni-avatar">RM</span>
-                            <div>
-                                <h3>Rukkayya Musa Kinta</h3>
-                                <p>ZFI Fellow · 2022–2023</p><span class="alumni-country">Nigeria</span>
-                            </div>
-                        </div>
-                        <div class="alumni-card__body">
-                            <p class="alumni-card__summary">Humanitarian practitioner advancing welfare, female
-                                empowerment, food aid, water, orphan care, and education.</p>
-                        </div>
-                        <details>
-                            <summary>Read full story</summary>
-                            <div class="alumni-card__story">
-                                <p>Rukkayya studied Microbiology at Usmanu Danfodiyo University and has supported
-                                    nonprofit organizations since secondary school. Her experience spans volunteering,
-                                    humanitarian outreach, project management, and fundraising.</p>
-                                <p>As acting director of the welfare department at Islamic Education Trust in Nigeria,
-                                    she works on food and water projects, orphan care, support for out-of-school
-                                    children, and widows’ empowerment.</p>
-                            </div>
-                        </details>
-                    </article>
+                <span class="zfi-section-label">
+                    Meet the Community
+                </span>
 
-                    <article class="alumni-card alumni-reveal" data-cohort="2022-2023"
-                        data-search="saif algaamni yemen engineer refugees food medicine charity">
-                        <div class="alumni-card__head"><span class="alumni-avatar">SA</span>
-                            <div>
-                                <h3>Saif Algaamni</h3>
-                                <p>ZFI Fellow · 2022–2023</p><span class="alumni-country">Yemen</span>
-                            </div>
-                        </div>
-                        <div class="alumni-card__body">
-                            <p class="alumni-card__summary">Civil engineer and humanitarian practitioner supporting
-                                vulnerable families, orphans, and war refugees in Yemen.</p>
-                        </div>
-                        <details>
-                            <summary>Read full story</summary>
-                            <div class="alumni-card__story">
-                                <p>Saif moved from construction project management into philanthropy in 2020. At
-                                    Al-Hikma Al-Yamania Association for Charity, he helped establish and deliver
-                                    projects for impoverished communities, orphaned children, and war refugees.</p>
-                                <p>He also formed a neighborhood team that collects local and international support to
-                                    provide food and medicine to people facing hardship.</p>
-                            </div>
-                        </details>
-                    </article>
 
-                    <article class="alumni-card alumni-reveal" data-cohort="2022-2023"
-                        data-search="zoha gardezi pakistan environmental research nonprofit philanthropy">
-                        <div class="alumni-card__head"><span class="alumni-avatar">ZG</span>
-                            <div>
-                                <h3>Zoha Gardezi</h3>
-                                <p>ZFI Fellow · 2022–2023</p><span class="alumni-country">Pakistan</span>
-                            </div>
-                        </div>
-                        <div class="alumni-card__body">
-                            <p class="alumni-card__summary">Philanthropic Studies graduate student connecting
-                                environmental research, nonprofit service, and community development.</p>
-                        </div>
-                        <details>
-                            <summary>Read full story</summary>
-                            <div class="alumni-card__story">
-                                <p>Zoha is from Lahore and has pursued an MA in Philanthropic Studies at Indiana
-                                    University Indianapolis while serving as a Graduate Assistant at OverDose Lifeline.
-                                    She holds a BS in Environmental Science from Forman Christian College University.
-                                </p>
-                                <p>Her experience with WWF and the Center for Economic Research in Pakistan helped her
-                                    translate research into practical insight. She aims to establish a nonprofit
-                                    addressing social challenges in Pakistan and internationally.</p>
-                            </div>
-                        </details>
-                    </article>
+                <h2
+                    class="zfi-section-title"
+                    id="alumni-directory-title"
+                >
+                    ZFI Fellow Stories
+                </h2>
 
-                    <article class="alumni-card alumni-reveal" data-cohort="2023-2024"
-                        data-search="muhammad yahya nigeria teacher arabic islamic studies author imam">
-                        <div class="alumni-card__head"><span class="alumni-avatar">MY</span>
-                            <div>
-                                <h3>Muhammad Yahya</h3>
-                                <p>ZFI Fellow · 2023–2024</p><span class="alumni-country">Nigeria</span>
-                            </div>
-                        </div>
-                        <div class="alumni-card__body">
-                            <p class="alumni-card__summary">Teacher, author, imam, and community leader working across
-                                English, Arabic, Islamic studies, and humanitarian service.</p>
-                        </div>
-                        <details>
-                            <summary>Read full story</summary>
-                            <div class="alumni-card__story">
-                                <p>Muhammad holds a bachelor’s degree in English and several Islamic studies
-                                    certifications. Fluent in English, Arabic, Hausa, and Nupe, he has taught since 2006
-                                    and serves as a Da’wah worker, Jumuah Imam, and community facilitator.</p>
-                                <p>He has written nine books and numerous articles, poems, and stories, and has produced
-                                    nearly 200 educational videos. His leadership includes service with the Muslim
-                                    Students’ Society of Nigeria and other community associations.</p>
-                            </div>
-                        </details>
-                    </article>
 
-                    <article class="alumni-card alumni-reveal" data-cohort="2023-2024"
-                        data-search="mohamed hegazy turkey istanbul consultant ngo management social entrepreneurship">
-                        <div class="alumni-card__head"><span class="alumni-avatar">MH</span>
-                            <div>
-                                <h3>Mohamed Hegazy</h3>
-                                <p>ZFI Fellow · 2023–2024</p><span class="alumni-country">Istanbul, Turkey</span>
-                            </div>
-                        </div>
-                        <div class="alumni-card__body">
-                            <p class="alumni-card__summary">Engineer, management consultant, and civil society leader
-                                with extensive NGO and organizational development experience.</p>
-                        </div>
-                        <details>
-                            <summary>Read full story</summary>
-                            <div class="alumni-card__story">
-                                <p>Mohamed trained as a mechanical engineer and works in communication and management
-                                    consulting. He holds master’s degrees in Mechanical Engineering and Entrepreneurship
-                                    and Development Management, with further study in social entrepreneurship,
-                                    leadership, governance, and philanthropic studies.</p>
-                                <p>He has more than ten years of consulting experience across NGO management, education,
-                                    business development, organizational change, strategic communication, and crisis
-                                    management. He has also co-founded civil society organizations and informal
-                                    education initiatives.</p>
-                            </div>
-                        </details>
-                    </article>
+                <p class="zfi-section-description">
+                    Explore alumni stories and filter the community
+                    by fellowship cohort or search by name, location,
+                    program, organization, or professional interest.
+                </p>
 
-                    <article class="alumni-card alumni-reveal" data-cohort="2023-2024"
-                        data-search="ismail ahmad nigeria islamic finance waqf research poetry journalism">
-                        <div class="alumni-card__head"><span class="alumni-avatar">IA</span>
-                            <div>
-                                <h3>Ismail Ahmad</h3>
-                                <p>ZFI Fellow · 2023–2024</p><span class="alumni-country">Nigeria</span>
-                            </div>
-                        </div>
-                        <div class="alumni-card__body">
-                            <p class="alumni-card__summary">Islamic finance researcher, writer, and volunteer advancing
-                                scholarship in Islamic social finance.</p>
-                        </div>
-                        <details>
-                            <summary>Read full story</summary>
-                            <div class="alumni-card__story">
-                                <p>Ismail earned first-class honors in Islamic Studies and holds a Master’s in Islamic
-                                    Finance. He volunteers with the Association of Zakat and Waqf Operators in Nigeria
-                                    and has participated in international courses and conferences.</p>
-                                <p>He publishes research, contributes to the AZAWON newsletter, writes poetry and
-                                    journalism, and leads research and publication activities for the Muslim Students’
-                                    Society of Nigeria.</p>
-                            </div>
-                        </details>
-                    </article>
-                </div>
-                <div class="alumni-empty" id="alumniEmpty">No alumni match your selected filters.</div>
             </div>
-        </section>
 
-        <section class="alumni-section">
-            <div class="alumni-container">
-                <div class="alumni-voice alumni-reveal">
-                    <div><span class="alumni-eyebrow">Voice of ZFI</span>
-                        <h2>Alumni stories and success</h2>
-                        <p>Our graduates form a global community of researchers, nonprofit professionals, educators,
-                            advocates, and humanitarian leaders committed to serving society.</p>
-                    </div><a class="alumni-button" href="{{ url('/contact-us') }}">Connect With ZFI</a>
+
+
+            {{-- =================================================
+                 FILTERS + SEARCH
+            ================================================== --}}
+
+            <div class="zfi-alumni-toolbar">
+
+
+                {{-- COHORT FILTERS --}}
+
+                <div
+                    class="zfi-alumni-filters"
+                    aria-label="Filter alumni by cohort"
+                >
+
+                    <button
+                        class="zfi-alumni-filter is-active"
+                        type="button"
+                        data-filter="all"
+                    >
+                        All Alumni
+                    </button>
+
+
+                    @foreach ($graduationYears as $year)
+
+                        <button
+                            class="zfi-alumni-filter"
+                            type="button"
+                            data-filter="{{ $year }}"
+                        >
+                            {{ $year }}
+                        </button>
+
+                    @endforeach
+
                 </div>
+
+
+
+                {{-- SEARCH --}}
+
+                <label class="zfi-alumni-search">
+
+                    <span class="sr-only">
+                        Search alumni
+                    </span>
+
+
+                    <i
+                        class="fa fa-search"
+                        aria-hidden="true"
+                    ></i>
+
+
+                    <input
+                        id="alumniSearch"
+                        type="search"
+                        placeholder="Search alumni..."
+                        autocomplete="off"
+                    >
+
+                </label>
+
             </div>
-        </section>
-    </main>
 
-    @include('layouts.home.bot')
-    @include('layouts.home.footer')
-    @include('layouts.home.script')
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            const filters = document.querySelectorAll('.alumni-filter'),
-                search = document.getElementById('alumniSearch'),
-                cards = [...document.querySelectorAll('.alumni-card')],
-                empty = document.getElementById('alumniEmpty');
-            let active = 'all';
 
-            function update() {
-                const query = search.value.trim().toLowerCase();
-                let visible = 0;
-                cards.forEach(card => {
-                    const cohortMatch = active === 'all' || card.dataset.cohort === active;
-                    const searchMatch = !query || card.dataset.search.includes(query) || card.textContent
-                        .toLowerCase().includes(query);
-                    card.hidden = !(cohortMatch && searchMatch);
-                    if (!card.hidden) visible++
-                });
-                empty.classList.toggle('is-visible', visible === 0)
-            }
-            filters.forEach(button => button.addEventListener('click', function() {
-                filters.forEach(item => item.classList.remove('is-active'));
-                this.classList.add('is-active');
-                active = this.dataset.filter;
-                update()
-            }));
-            search.addEventListener('input', update);
-            const items = document.querySelectorAll('.alumni-reveal');
-            if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)')
-                .matches) {
-                items.forEach(i => i.classList.add('is-visible'));
-                return
-            }
-            const observer = new IntersectionObserver((entries, current) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('is-visible');
-                        current.unobserve(entry.target)
+
+            {{-- =================================================
+                 ALUMNI GRID
+            ================================================== --}}
+
+            <div
+                class="row zfi-alumni-row"
+                id="alumniGrid"
+            >
+
+                @forelse ($alumni as $item)
+
+
+                    @php
+
+                        /*
+                        |--------------------------------------------------------------------------
+                        | Generate initials
+                        |--------------------------------------------------------------------------
+                        */
+
+                        $initials = collect(
+                            preg_split(
+                                '/\s+/',
+                                trim($item->name)
+                            )
+                        )
+                        ->filter()
+                        ->take(2)
+                        ->map(
+                            fn ($part) =>
+                                mb_strtoupper(
+                                    mb_substr($part, 0, 1)
+                                )
+                        )
+                        ->implode('');
+
+
+                        /*
+                        |--------------------------------------------------------------------------
+                        | Searchable content
+                        |--------------------------------------------------------------------------
+                        */
+
+                        $searchText = collect([
+                            $item->name,
+                            $item->location,
+                            $item->program,
+                            $item->department,
+                            $item->job_title,
+                            $item->company,
+                            $item->graduation_year,
+                            $item->story_title,
+                            $item->short_description,
+                        ])
+                        ->filter()
+                        ->implode(' ');
+
+                    @endphp
+
+
+
+                    <div
+                        class="
+                            col-xl-4
+                            col-lg-4
+                            col-md-6
+                            col-12
+                            mb-4
+                            zfi-alumni-column
+                            alumni-card-wrapper
+                        "
+                        data-cohort="{{ $item->graduation_year }}"
+                        data-search="{{
+                            \Illuminate\Support\Str::lower(
+                                $searchText
+                            )
+                        }}"
+                    >
+
+                        <article class="zfi-alumni-card">
+
+
+                            {{-- =====================================
+                                 CARD HEADER
+                            ====================================== --}}
+
+                            <div class="zfi-alumni-card-header">
+
+
+                                {{-- AVATAR / IMAGE --}}
+
+                                <span
+                                    class="zfi-alumni-avatar"
+
+                                    @if ($item->image)
+
+                                        style="
+                                            background-image:
+                                                url('{{ asset(
+                                                    'templates/images/alumni/' .
+                                                    $item->image
+                                                ) }}');
+
+                                            background-position: center;
+                                            background-size: cover;
+                                            background-repeat: no-repeat;
+                                        "
+
+                                    @endif
+
+                                    aria-label="{{ $item->name }}"
+                                >
+
+                                    @unless ($item->image)
+
+                                        {{ $initials }}
+
+                                    @endunless
+
+                                </span>
+
+
+
+                                {{-- BASIC PROFILE --}}
+
+                                <div class="zfi-alumni-header-content">
+
+                                    <h3>
+                                        {{ $item->name }}
+                                    </h3>
+
+
+                                    <p class="zfi-alumni-program">
+
+                                        {{
+                                            $item->program
+                                                ?: 'ZFI Fellow'
+                                        }}
+
+
+                                        @if ($item->graduation_year)
+
+                                            · {{ $item->graduation_year }}
+
+                                        @endif
+
+                                    </p>
+
+
+                                    @if ($item->location)
+
+                                        <span class="zfi-alumni-location">
+
+                                            <i
+                                                class="fa fa-map-marker"
+                                                aria-hidden="true"
+                                            ></i>
+
+                                            {{ $item->location }}
+
+                                        </span>
+
+                                    @endif
+
+                                </div>
+
+                            </div>
+
+
+
+                            {{-- =====================================
+                                 CARD CONTENT
+                            ====================================== --}}
+
+                            <div class="zfi-alumni-card-body">
+
+
+                                {{-- PROFESSIONAL INFORMATION --}}
+
+                                @if (
+                                    $item->job_title ||
+                                    $item->company ||
+                                    $item->department
+                                )
+
+                                    <div class="zfi-alumni-professional-info">
+
+
+                                        @if ($item->job_title)
+
+                                            <p class="zfi-alumni-position">
+                                                {{ $item->job_title }}
+                                            </p>
+
+                                        @elseif ($item->department)
+
+                                            <p class="zfi-alumni-position">
+                                                {{ $item->department }}
+                                            </p>
+
+                                        @endif
+
+
+
+                                        @if ($item->company)
+
+                                            <p class="zfi-alumni-company">
+
+                                                <i
+                                                    class="fa fa-building-o mr-1"
+                                                    aria-hidden="true"
+                                                ></i>
+
+                                                {{ $item->company }}
+
+                                            </p>
+
+                                        @elseif (
+                                            $item->department &&
+                                            $item->job_title
+                                        )
+
+                                            <p class="zfi-alumni-company">
+                                                {{ $item->department }}
+                                            </p>
+
+                                        @endif
+
+                                    </div>
+
+                                @endif
+
+
+
+                                {{-- SHORT DESCRIPTION --}}
+
+                                @if ($item->short_description)
+
+                                    <p class="zfi-alumni-summary">
+
+                                        {{
+                                            $item->short_description
+                                        }}
+
+                                    </p>
+
+                                @elseif ($item->story)
+
+                                    <p class="zfi-alumni-summary">
+
+                                        {{
+                                            \Illuminate\Support\Str::limit(
+                                                strip_tags(
+                                                    $item->story
+                                                ),
+                                                210
+                                            )
+                                        }}
+
+                                    </p>
+
+                                @else
+
+                                    <p class="zfi-alumni-summary">
+
+                                        {{ $item->name }} is part of
+                                        the growing ZFI alumni community,
+                                        applying knowledge and leadership
+                                        through professional and
+                                        humanitarian service.
+
+                                    </p>
+
+                                @endif
+
+                            </div>
+
+
+
+                            {{-- =====================================
+                                 FULL STORY
+                            ====================================== --}}
+
+                            @if (
+                                $item->story ||
+                                $item->story_title ||
+                                $item->quote
+                            )
+
+                                <details class="zfi-alumni-details">
+
+                                    <summary>
+                                        Read Full Story
+                                    </summary>
+
+
+                                    <div class="zfi-alumni-story">
+
+
+                                        @if ($item->story_title)
+
+                                            <p class="zfi-alumni-story-title">
+
+                                                {{
+                                                    $item->story_title
+                                                }}
+
+                                            </p>
+
+                                        @endif
+
+
+
+                                        @if ($item->story)
+
+                                            <p>
+
+                                                {!!
+                                                    nl2br(
+                                                        e(
+                                                            $item->story
+                                                        )
+                                                    )
+                                                !!}
+
+                                            </p>
+
+                                        @endif
+
+
+
+                                        @if ($item->quote)
+
+                                            <p class="zfi-alumni-quote">
+
+                                                “{{ $item->quote }}”
+
+                                            </p>
+
+                                        @endif
+
+                                    </div>
+
+                                </details>
+
+                            @endif
+
+                        </article>
+
+                    </div>
+
+
+                @empty
+
+
+                    {{-- =========================================
+                         DATABASE EMPTY
+                    ========================================== --}}
+
+                    <div class="col-12">
+
+                        <div class="zfi-alumni-empty is-visible">
+
+                            <i
+                                class="fa fa-users"
+                                aria-hidden="true"
+                            ></i>
+
+
+                            <h3>
+                                Alumni Stories Coming Soon
+                            </h3>
+
+
+                            <p>
+                                Featured ZFI alumni profiles will
+                                be available here soon.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                @endforelse
+
+            </div>
+
+
+
+            {{-- =================================================
+                 SEARCH EMPTY RESULT
+            ================================================== --}}
+
+            @if ($alumni->count() > 0)
+
+                <div
+                    class="zfi-alumni-empty"
+                    id="alumniEmpty"
+                >
+
+                    <i
+                        class="fa fa-search"
+                        aria-hidden="true"
+                    ></i>
+
+
+                    <h3>
+                        No Alumni Found
+                    </h3>
+
+
+                    <p>
+                        No alumni match your selected cohort
+                        or search criteria.
+                    </p>
+
+                </div>
+
+            @endif
+
+        </div>
+
+    </section>
+
+
+
+    {{-- =========================================================
+         FINAL CTA
+    ========================================================== --}}
+
+    <section class="zfi-final-section">
+
+        <div class="container">
+
+            <div class="zfi-final-box">
+
+                <div class="zfi-final-content">
+
+                    <span class="zfi-section-label">
+                        Voice of ZFI
+                    </span>
+
+
+                    <h2>
+                        Alumni Stories & Success
+                    </h2>
+
+
+                    <p>
+                        Our graduates form a global community of
+                        researchers, nonprofit professionals, educators,
+                        advocates, and humanitarian leaders committed
+                        to serving communities and strengthening
+                        institutions.
+                    </p>
+
+                </div>
+
+
+                <a
+                    href="{{ url('/contact-us') }}"
+                    class="zfi-button"
+                >
+
+                    Connect With ZFI
+
+                    <i
+                        class="fa fa-arrow-right"
+                        aria-hidden="true"
+                    ></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+@include('layouts.home.bot')
+@include('layouts.home.footer')
+@include('layouts.home.script')
+
+
+{{-- =============================================================
+     ALUMNI FILTER + SEARCH
+
+     Required functionality only.
+     Scroll reveal animation has been removed.
+============================================================= --}}
+
+<script>
+
+    document.addEventListener(
+        'DOMContentLoaded',
+        function () {
+
+            const filters =
+                document.querySelectorAll(
+                    '.zfi-alumni-filter'
+                );
+
+
+            const search =
+                document.getElementById(
+                    'alumniSearch'
+                );
+
+
+            const cards =
+                Array.from(
+                    document.querySelectorAll(
+                        '.alumni-card-wrapper'
+                    )
+                );
+
+
+            const empty =
+                document.getElementById(
+                    'alumniEmpty'
+                );
+
+
+            let activeFilter = 'all';
+
+
+
+            /* =====================================================
+               UPDATE ALUMNI RESULTS
+            ====================================================== */
+
+            function updateAlumni() {
+
+                if (!search) {
+                    return;
+                }
+
+
+                const query =
+                    search
+                        .value
+                        .trim()
+                        .toLowerCase();
+
+
+                let visibleCount = 0;
+
+
+
+                cards.forEach(
+                    function (card) {
+
+                        const cardCohort =
+                            String(
+                                card.dataset.cohort || ''
+                            );
+
+
+                        const searchableContent =
+                            String(
+                                card.dataset.search || ''
+                            ).toLowerCase();
+
+
+
+                        /* Cohort filter */
+
+                        const cohortMatch =
+                            activeFilter === 'all' ||
+                            cardCohort === activeFilter;
+
+
+
+                        /* Search */
+
+                        const contentMatch =
+                            !query ||
+                            searchableContent.includes(
+                                query
+                            ) ||
+                            card
+                                .textContent
+                                .toLowerCase()
+                                .includes(query);
+
+
+
+                        /* Final visibility */
+
+                        const shouldShow =
+                            cohortMatch &&
+                            contentMatch;
+
+
+                        card.hidden =
+                            !shouldShow;
+
+
+                        if (shouldShow) {
+                            visibleCount++;
+                        }
+
                     }
-                })
-            }, {
-                threshold: .08,
-                rootMargin: '0px 0px -35px 0px'
-            });
-            items.forEach((item, index) => {
-                item.style.transitionDelay = Math.min(index % 3, 2) * 70 + 'ms';
-                observer.observe(item)
-            })
-        });
-    </script>
+                );
+
+
+
+                /* Empty result */
+
+                if (empty) {
+
+                    empty.classList.toggle(
+                        'is-visible',
+                        visibleCount === 0
+                    );
+
+                }
+
+            }
+
+
+
+            /* =====================================================
+               COHORT FILTER BUTTONS
+            ====================================================== */
+
+            filters.forEach(
+                function (button) {
+
+                    button.addEventListener(
+                        'click',
+                        function () {
+
+
+                            filters.forEach(
+                                function (item) {
+
+                                    item.classList.remove(
+                                        'is-active'
+                                    );
+
+                                }
+                            );
+
+
+                            this.classList.add(
+                                'is-active'
+                            );
+
+
+                            activeFilter =
+                                String(
+                                    this.dataset.filter
+                                );
+
+
+                            updateAlumni();
+
+                        }
+                    );
+
+                }
+            );
+
+
+
+            /* =====================================================
+               LIVE SEARCH
+            ====================================================== */
+
+            if (search) {
+
+                search.addEventListener(
+                    'input',
+                    updateAlumni
+                );
+
+            }
+
+        }
+    );
+
+</script>
+
 </body>
+</html>

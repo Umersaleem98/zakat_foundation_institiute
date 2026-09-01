@@ -1,1476 +1,1537 @@
 @include('layouts.home.head')
+
 <title>Who We Are | Zakat Foundation Institute</title>
 
-<body>
+<style>
+    /* =========================================================
+       ZFI ABOUT / WHO WE ARE PAGE
+       Theme Colors:
+       Primary   : #0C4A79
+       Secondary : #82B295
+       Accent    : #9C0E25
+    ========================================================== */
 
-    @include('layouts.home.header')
-    @include('layouts.home.preloader')
+    :root {
+        --zfi-primary: #0C4A79;
+        --zfi-secondary: #82B295;
+        --zfi-accent: #9C0E25;
+        --zfi-white: #ffffff;
+        --zfi-light: #f7f9fb;
+        --zfi-dark: #17222b;
+        --zfi-muted: #66717c;
+        --zfi-border: #e8edf1;
+    }
 
-    <main>
-        <!-- =====================================================
-             PAGE HEADER
-        ====================================================== -->
-        <section class="zfi-about-hero" aria-labelledby="zfi-about-page-title">
-            <div class="zfi-about-hero__pattern" aria-hidden="true"></div>
-            <div class="zfi-about-hero__orb zfi-about-hero__orb--one" aria-hidden="true"></div>
-            <div class="zfi-about-hero__orb zfi-about-hero__orb--two" aria-hidden="true"></div>
+    /* =========================================================
+       PAGE HEADER
+    ========================================================== */
 
-            <div class="container">
-                <nav class="zfi-about-breadcrumb" aria-label="Breadcrumb">
-                    <a href="{{ url('/') }}">Home</a>
-                    <i class="fa fa-chevron-right" aria-hidden="true"></i>
-                    <span aria-current="page">Who We Are</span>
-                </nav>
+    .zfi-page-header {
+        position: relative;
 
-                <div class="zfi-about-hero__content">
-                    <span class="zfi-about-eyebrow zfi-about-eyebrow--light">
-                        About ZFI
-                    </span>
+        width: 100%;
+        height: 350px;
+        min-height: 350px;
 
-                    <h1 id="zfi-about-page-title">
-                        Education With Purpose.<br>
-                        <span>Leadership With Impact.</span>
-                    </h1>
+        display: flex;
+        align-items: center;
 
-                    <p>
-                        Preparing principled professionals to strengthen Muslim
-                        charitable work and advance the global humanitarian sector.
-                    </p>
+        overflow: hidden;
 
-                    <a href="#about-zfi" class="zfi-about-hero__button">
-                        Discover Our Story
-                        <i class="fa fa-arrow-down" aria-hidden="true"></i>
-                    </a>
-                </div>
-            </div>
-        </section>
+        background-image:
+            linear-gradient(
+                90deg,
+                rgba(12, 74, 121, 0.90) 0%,
+                rgba(12, 74, 121, 0.72) 45%,
+                rgba(12, 74, 121, 0.35) 100%
+            ),
+            url("{{ asset('templates/images/banners/about-us-1-scaled (1).jpeg') }}");
 
-        <!-- =====================================================
-             ABOUT INTRODUCTION
-        ====================================================== -->
-        <section class="zfi-about-intro" id="about-zfi">
-            <div class="container">
-                <div class="row align-items-center g-5">
-                    <div class="col-lg-5">
-                        <figure class="zfi-about-image">
-                            <div class="zfi-about-image__frame">
-                                <img
-                                    src="https://www.zfinstitutes.com/wp-content/uploads/2026/08/Through-education-leadership-development-and-collaboration-Zakat-Foundation-Institute-is-help-819x1024.jpg"
-                                    alt="Zakat Foundation Institute advancing education, leadership development, and collaboration"
-                                >
-                            </div>
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
 
-                            <figcaption class="zfi-about-image__caption">
-                                <i class="fa fa-graduation-cap" aria-hidden="true"></i>
-                                <div>
-                                    <strong>Founded in 2020</strong>
-                                    <span>By Zakat Foundation of America</span>
-                                </div>
-                            </figcaption>
+    .zfi-page-header::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 5px;
+        background: linear-gradient(
+            90deg,
+            var(--zfi-secondary),
+            var(--zfi-primary),
+            var(--zfi-accent)
+        );
+    }
 
-                            <span class="zfi-about-image__accent" aria-hidden="true"></span>
-                        </figure>
-                    </div>
+    .zfi-page-header .container {
+        position: relative;
+        z-index: 2;
+    }
 
-                    <div class="col-lg-7">
-                        <div class="zfi-about-copy">
-                            <span class="zfi-about-eyebrow">Who We Are</span>
-                            <h2>Transforming the Social-Good Sector Through Education</h2>
+    .zfi-page-header-content {
+        max-width: 760px;
+    }
 
-                            <p class="zfi-about-copy__lead">
-                                We are dedicated to transforming the landscape of social-good
-                                sectors through specialized education and empowerment.
-                            </p>
+    .zfi-page-header h1 {
+        color: var(--zfi-white);
+        font-size: clamp(38px, 5vw, 58px);
+        font-weight: 700;
+        line-height: 1.1;
+        margin-bottom: 16px;
+    }
 
-                            <p>
-                                As an independent professional graduate program, Zakat Foundation
-                                Institute was founded by Zakat Foundation of America in 2020. ZFI
-                                provides a unique, hands-on training experience for people serving
-                                the Muslim charitable sector.
-                            </p>
+    .zfi-page-header p {
+        max-width: 690px;
+        margin: 0;
 
-                            <p>
-                                ZFI is accredited by the Indiana Board for Proprietary Education,
-                                supporting excellence and quality across our specialized programs.
-                            </p>
+        color: rgba(255, 255, 255, 0.90);
+        font-size: 17px;
+        line-height: 1.7;
+    }
 
-                            <div class="zfi-about-highlights">
-                                <div class="zfi-about-highlight">
-                                    <i class="fa fa-certificate" aria-hidden="true"></i>
-                                    <div>
-                                        <strong>Accredited Education</strong>
-                                        <span>Recognized by the Indiana Board for Proprietary Education</span>
-                                    </div>
-                                </div>
+    .zfi-breadcrumb {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
 
-                                <div class="zfi-about-highlight">
-                                    <i class="fa fa-hands-helping" aria-hidden="true"></i>
-                                    <div>
-                                        <strong>Sector-Focused Learning</strong>
-                                        <span>Created for charitable and humanitarian professionals</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+        margin-bottom: 18px;
+        padding: 8px 16px;
 
-        <!-- =====================================================
-             FELLOWSHIP
-        ====================================================== -->
-        <section class="zfi-fellowship-feature">
-            <div class="container">
-                <div class="zfi-fellowship-card">
-                    <div class="zfi-fellowship-card__icon" aria-hidden="true">
-                        <i class="fa fa-award"></i>
-                    </div>
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        border-radius: 30px;
 
-                    <div class="zfi-fellowship-card__content">
-                        <span class="zfi-about-eyebrow zfi-about-eyebrow--light">
-                            Fully Funded Opportunity
-                        </span>
-                        <h2>Graduate Fellowships for Dedicated Professionals</h2>
-                        <p>
-                            Each year, ZFI awards a select number of graduate fellowships,
-                            fully funded by Zakat Foundation of America, to professionals
-                            who have demonstrated a strong commitment to established Muslim
-                            charities.
-                        </p>
-                    </div>
+        color: var(--zfi-white);
+        background: rgba(255, 255, 255, 0.10);
 
-                    <div class="zfi-fellowship-card__pathway">
-                        <span class="zfi-fellowship-card__step">01</span>
-                        <div>
-                            <strong>Complete the ZFI Fellowship</strong>
-                            <p>Build specialized knowledge and practical sector experience.</p>
-                        </div>
+        font-size: 13px;
+        font-weight: 500;
 
-                        <i class="fa fa-arrow-right zfi-fellowship-card__arrow" aria-hidden="true"></i>
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+    }
 
-                        <span class="zfi-fellowship-card__step">02</span>
-                        <div>
-                            <strong>Progress to the Flagship MS</strong>
-                            <p>
-                                Successful fellows may enroll in the fully funded MS in
-                                Philanthropic Studies at Indiana University Lilly Family
-                                School of Philanthropy.
-                            </p>
-                        </div>
-                    </div>
+    .zfi-breadcrumb .separator {
+        color: var(--zfi-secondary);
+    }
 
-                    <a href="{{ url('/fellowship') }}" class="zfi-fellowship-card__button">
-                        Explore the Fellowship
-                        <i class="fa fa-arrow-right" aria-hidden="true"></i>
-                    </a>
-                </div>
-            </div>
-        </section>
+    /* =========================================================
+       GLOBAL SECTION STYLING
+    ========================================================== */
 
-        <!-- =====================================================
-             LEARNING EXPERIENCE
-        ====================================================== -->
-        <section class="zfi-learning-experience">
-            <div class="container">
-                <div class="zfi-section-heading">
-                    <span class="zfi-about-eyebrow">The ZFI Experience</span>
-                    <h2>Flexible Learning, Real-World Preparation</h2>
-                    <p>
-                        A focused graduate experience designed around the needs of
-                        working charitable and humanitarian professionals.
-                    </p>
-                </div>
+    .zfi-section {
+        padding: 90px 0;
+    }
 
-                <div class="row g-4">
-                    <div class="col-lg-4 col-md-6">
-                        <article class="zfi-experience-card">
-                            <span class="zfi-experience-card__number">01</span>
-                            <div class="zfi-experience-card__icon">
-                                <i class="fa fa-globe" aria-hidden="true"></i>
-                            </div>
-                            <h3>Global Community</h3>
-                            <p>
-                                ZFI welcomed its first cohort in Fall 2020, bringing
-                                together fellows from the United States and abroad.
-                            </p>
-                        </article>
-                    </div>
+    .zfi-section-light {
+        background: var(--zfi-light);
+    }
 
-                    <div class="col-lg-4 col-md-6">
-                        <article class="zfi-experience-card">
-                            <span class="zfi-experience-card__number">02</span>
-                            <div class="zfi-experience-card__icon">
-                                <i class="fa fa-laptop" aria-hidden="true"></i>
-                            </div>
-                            <h3>Primarily Online</h3>
-                            <p>
-                                Coursework is primarily delivered online, allowing
-                                professionals to learn while continuing their service.
-                            </p>
-                        </article>
-                    </div>
+    .zfi-section-white {
+        background: var(--zfi-white);
+    }
 
-                    <div class="col-lg-4 col-md-12">
-                        <article class="zfi-experience-card">
-                            <span class="zfi-experience-card__number">03</span>
-                            <div class="zfi-experience-card__icon">
-                                <i class="fa fa-briefcase" aria-hidden="true"></i>
-                            </div>
-                            <h3>Applied Experience</h3>
-                            <p>
-                                Limited in-person seminars and internships connect
-                                academic learning with meaningful professional practice.
-                            </p>
-                        </article>
-                    </div>
-                </div>
+    .zfi-section-label {
+        display: inline-block;
 
-                <div class="zfi-learning-cta">
-                    <p>
-                        Join us at ZFI, where education meets purpose—and together,
-                        we shape a brighter future for the world.
-                    </p>
-                    <a href="{{ url('/programs') }}">
-                        Explore Our Programs
-                        <i class="fa fa-arrow-right" aria-hidden="true"></i>
-                    </a>
-                </div>
-            </div>
-        </section>
+        margin-bottom: 14px;
 
-        <!-- =====================================================
-             MISSION AND ACADEMIC PARTNERSHIP
-        ====================================================== -->
-        <section class="zfi-mission-partnership">
-            <div class="container">
-                <div class="row align-items-center g-5">
-                    <div class="col-lg-6">
-                        <div class="zfi-mission-copy">
-                            <span class="zfi-about-eyebrow">Our Aim</span>
-                            <h2>Advancing Humanitarian and Development Leadership</h2>
-                            <p>
-                                Our aim is to offer advanced degrees in humanitarian and
-                                development studies, empowering local charitable-work leaders
-                                with specialized knowledge and professional skills.
-                            </p>
+        color: var(--zfi-accent);
 
-                            <blockquote>
-                                <i class="fa fa-quote-left" aria-hidden="true"></i>
-                                <p>
-                                    We prepare professionals to respond to urgent systemic
-                                    challenges with knowledge, purpose, and principled leadership.
-                                </p>
-                            </blockquote>
-                        </div>
-                    </div>
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+    }
 
-                    <div class="col-lg-6">
-                        <article class="zfi-academic-partner">
-                            <span class="zfi-academic-partner__label">Academic Partnership</span>
-                            <div class="zfi-academic-partner__icon">
-                                <i class="fa fa-university" aria-hidden="true"></i>
-                            </div>
-                            <h3>Indiana University Lilly Family School of Philanthropy</h3>
-                            <p>
-                                ZFI partners with the Indiana University Lilly Family School
-                                of Philanthropy to provide specialized coursework to students
-                                and professionals with a demonstrated commitment to serving the
-                                Muslim charitable sector.
-                            </p>
-                            <p>
-                                The Lilly Family School of Philanthropy is the world's first
-                                school dedicated solely to the study and teaching of philanthropy.
-                            </p>
-                            <a href="{{ url('/partners') }}">
-                                View Our Partnerships
-                                <i class="fa fa-arrow-right" aria-hidden="true"></i>
-                            </a>
-                        </article>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
+    .zfi-section-label::before {
+        content: "";
+        display: inline-block;
 
-    @include('layouts.home.bot')
-    @include('layouts.home.footer')
-    @include('layouts.home.script')
+        width: 28px;
+        height: 2px;
 
-    <style>
-        :root {
-            --zfi-about-blue: #055296;
-            --zfi-about-blue-dark: #10344f;
-            --zfi-about-green: #82b295;
-            --zfi-about-text: #536879;
-            --zfi-about-light: #f5f8fa;
-            --zfi-about-border: #e3ebf0;
-            --zfi-about-white: #ffffff;
+        margin-right: 10px;
+        vertical-align: middle;
+
+        background: var(--zfi-secondary);
+    }
+
+    .zfi-section-title {
+        margin-bottom: 22px;
+
+        color: var(--zfi-primary);
+
+        font-size: clamp(30px, 4vw, 46px);
+        font-weight: 700;
+        line-height: 1.15;
+    }
+
+    .zfi-section-text {
+        color: var(--zfi-muted);
+        font-size: 16px;
+        line-height: 1.9;
+    }
+
+    /* =========================================================
+       ABOUT SECTION
+    ========================================================== */
+
+    .zfi-about-image-wrapper {
+        position: relative;
+        padding: 0 0 30px 30px;
+    }
+
+    .zfi-about-image-shape {
+        position: absolute;
+
+        left: 0;
+        bottom: 0;
+
+        width: 72%;
+        height: 72%;
+
+        border-radius: 24px;
+
+        background: var(--zfi-secondary);
+    }
+
+    .zfi-about-image {
+        position: relative;
+        z-index: 2;
+
+        width: 100%;
+        height: 570px;
+
+        display: block;
+        object-fit: cover;
+
+        border-radius: 22px;
+
+        box-shadow: 0 20px 45px rgba(12, 74, 121, 0.14);
+    }
+
+    .zfi-founded-box {
+        position: absolute;
+        z-index: 4;
+
+        right: -10px;
+        bottom: 62px;
+
+        width: 190px;
+        padding: 24px;
+
+        color: var(--zfi-white);
+        background: var(--zfi-primary);
+
+        border-radius: 16px;
+        border-left: 5px solid var(--zfi-secondary);
+
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.16);
+    }
+
+    .zfi-founded-box span {
+        display: block;
+
+        margin-bottom: 7px;
+
+        color: var(--zfi-secondary);
+
+        font-size: 30px;
+        font-weight: 700;
+        line-height: 1;
+    }
+
+    .zfi-founded-box p {
+        margin: 0;
+
+        color: rgba(255, 255, 255, 0.90);
+
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    /* =========================================================
+       ACCREDITATION BOX
+    ========================================================== */
+
+    .zfi-accreditation-box {
+        position: relative;
+
+        margin-top: 27px;
+        padding: 24px 25px;
+
+        overflow: hidden;
+
+        background: #f7faf8;
+
+        border: 1px solid rgba(130, 178, 149, 0.35);
+        border-left: 5px solid var(--zfi-secondary);
+        border-radius: 14px;
+    }
+
+    .zfi-accreditation-icon {
+        flex: 0 0 46px;
+
+        width: 46px;
+        height: 46px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        margin-right: 18px;
+
+        color: var(--zfi-white);
+        background: var(--zfi-secondary);
+
+        border-radius: 50%;
+
+        font-size: 18px;
+        font-weight: 700;
+    }
+
+    .zfi-accreditation-box h5 {
+        color: var(--zfi-primary);
+        font-weight: 700;
+        margin-bottom: 7px;
+    }
+
+    .zfi-accreditation-box p {
+        margin: 0;
+
+        color: var(--zfi-muted);
+
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    /* =========================================================
+       PURPOSE CARDS
+    ========================================================== */
+
+    .zfi-purpose-card {
+        position: relative;
+
+        height: 100%;
+        padding: 34px 30px;
+
+        overflow: hidden;
+
+        background: var(--zfi-white);
+
+        border: 1px solid var(--zfi-border);
+        border-radius: 18px;
+
+        transition:
+            transform 0.3s ease,
+            box-shadow 0.3s ease,
+            border-color 0.3s ease;
+    }
+
+    .zfi-purpose-card::before {
+        content: "";
+
+        position: absolute;
+        left: 0;
+        top: 0;
+
+        width: 100%;
+        height: 4px;
+
+        background: var(--zfi-primary);
+    }
+
+    .zfi-purpose-card:hover {
+        transform: translateY(-7px);
+
+        border-color: rgba(130, 178, 149, 0.6);
+
+        box-shadow: 0 20px 40px rgba(12, 74, 121, 0.10);
+    }
+
+    .zfi-purpose-icon {
+        width: 58px;
+        height: 58px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        margin-bottom: 22px;
+
+        color: var(--zfi-primary);
+        background: rgba(130, 178, 149, 0.14);
+
+        border-radius: 14px;
+
+        font-size: 23px;
+    }
+
+    .zfi-purpose-card h4 {
+        margin-bottom: 15px;
+
+        color: var(--zfi-primary);
+
+        font-size: 20px;
+        font-weight: 700;
+    }
+
+    .zfi-purpose-card p {
+        margin: 0;
+
+        color: var(--zfi-muted);
+
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    /* =========================================================
+       FELLOWSHIP SECTION
+    ========================================================== */
+
+    .zfi-feature-list {
+        list-style: none;
+        padding: 0;
+        margin: 27px 0 0;
+    }
+
+    .zfi-feature-list li {
+        position: relative;
+
+        margin-bottom: 17px;
+        padding-left: 38px;
+
+        color: var(--zfi-muted);
+
+        line-height: 1.7;
+    }
+
+    .zfi-feature-list li::before {
+        content: "✓";
+
+        position: absolute;
+        left: 0;
+        top: 0;
+
+        width: 25px;
+        height: 25px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        color: var(--zfi-white);
+        background: var(--zfi-secondary);
+
+        border-radius: 50%;
+
+        font-size: 12px;
+        font-weight: 700;
+    }
+
+    /* =========================================================
+       ACADEMIC PARTNERSHIP CARD
+    ========================================================== */
+
+    .zfi-partnership-card {
+        height: 100%;
+
+        padding: 40px 35px;
+
+        background: var(--zfi-white);
+
+        border: 1px solid var(--zfi-border);
+        border-radius: 20px;
+
+        box-shadow: 0 18px 40px rgba(12, 74, 121, 0.08);
+    }
+
+    .zfi-partnership-badge {
+        display: inline-block;
+
+        margin-bottom: 20px;
+        padding: 8px 15px;
+
+        color: var(--zfi-accent);
+        background: rgba(156, 14, 37, 0.08);
+
+        border-radius: 30px;
+
+        font-size: 12px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .zfi-partnership-card h3 {
+        margin-bottom: 20px;
+
+        color: var(--zfi-primary);
+
+        font-size: 27px;
+        font-weight: 700;
+        line-height: 1.3;
+    }
+
+    .zfi-pathway-item {
+        display: flex;
+        gap: 18px;
+
+        margin-top: 22px;
+        padding-top: 22px;
+
+        border-top: 1px solid var(--zfi-border);
+    }
+
+    .zfi-pathway-icon {
+        flex: 0 0 45px;
+
+        width: 45px;
+        height: 45px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        color: var(--zfi-white);
+        background: var(--zfi-primary);
+
+        border-radius: 12px;
+
+        font-weight: 700;
+    }
+
+    .zfi-pathway-item h5 {
+        margin-bottom: 6px;
+
+        color: var(--zfi-primary);
+
+        font-size: 17px;
+        font-weight: 700;
+    }
+
+    .zfi-pathway-item p {
+        margin: 0;
+
+        color: var(--zfi-muted);
+
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    /* =========================================================
+       LEARNING EXPERIENCE
+    ========================================================== */
+
+    .zfi-learning-wrapper {
+        position: relative;
+
+        padding: 55px;
+
+        overflow: hidden;
+
+        background: var(--zfi-primary);
+
+        border-radius: 24px;
+    }
+
+    .zfi-learning-wrapper::after {
+        content: "";
+
+        position: absolute;
+        right: -100px;
+        top: -100px;
+
+        width: 300px;
+        height: 300px;
+
+        border-radius: 50%;
+
+        background: rgba(130, 178, 149, 0.12);
+    }
+
+    .zfi-learning-content {
+        position: relative;
+        z-index: 2;
+    }
+
+    .zfi-learning-title {
+        color: var(--zfi-white);
+
+        font-size: clamp(30px, 4vw, 44px);
+        font-weight: 700;
+        line-height: 1.18;
+    }
+
+    .zfi-learning-description {
+        color: rgba(255, 255, 255, 0.82);
+
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    .zfi-learning-card {
+        height: 100%;
+        padding: 24px;
+
+        background: rgba(255, 255, 255, 0.08);
+
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        border-radius: 16px;
+
+        transition: 0.3s ease;
+    }
+
+    .zfi-learning-card:hover {
+        background: rgba(255, 255, 255, 0.13);
+        transform: translateY(-4px);
+    }
+
+    .zfi-learning-card h5 {
+        color: var(--zfi-secondary);
+        font-weight: 700;
+        margin-bottom: 9px;
+    }
+
+    .zfi-learning-card p {
+        margin: 0;
+
+        color: rgba(255, 255, 255, 0.78);
+
+        font-size: 14px;
+        line-height: 1.65;
+    }
+
+    /* =========================================================
+       FACT CARDS
+    ========================================================== */
+
+    .zfi-fact-card {
+        height: 100%;
+
+        padding: 30px 20px;
+
+        text-align: center;
+
+        background: var(--zfi-white);
+
+        border: 1px solid var(--zfi-border);
+        border-radius: 16px;
+
+        transition: 0.3s ease;
+    }
+
+    .zfi-fact-card:hover {
+        transform: translateY(-5px);
+
+        border-color: var(--zfi-secondary);
+
+        box-shadow: 0 15px 35px rgba(12, 74, 121, 0.08);
+    }
+
+    .zfi-fact-value {
+        display: block;
+
+        margin-bottom: 10px;
+
+        color: var(--zfi-accent);
+
+        font-size: 31px;
+        font-weight: 700;
+    }
+
+    .zfi-fact-card strong {
+        display: block;
+
+        margin-bottom: 8px;
+
+        color: var(--zfi-primary);
+    }
+
+    .zfi-fact-card small {
+        color: var(--zfi-muted);
+        line-height: 1.6;
+    }
+
+    /* =========================================================
+       FINAL STATEMENT
+    ========================================================== */
+
+    .zfi-final-box {
+        position: relative;
+
+        padding: 60px 45px;
+
+        overflow: hidden;
+
+        text-align: center;
+
+        background: var(--zfi-white);
+
+        border: 1px solid var(--zfi-border);
+        border-radius: 22px;
+
+        box-shadow: 0 18px 45px rgba(12, 74, 121, 0.07);
+    }
+
+    .zfi-final-box::before {
+        content: "";
+
+        position: absolute;
+        left: 50%;
+        top: 0;
+
+        width: 90px;
+        height: 4px;
+
+        transform: translateX(-50%);
+
+        background: var(--zfi-accent);
+    }
+
+    /* =========================================================
+       RESPONSIVE
+    ========================================================== */
+
+    @media (max-width: 991px) {
+
+        .zfi-section {
+            padding: 70px 0;
         }
 
-        html {
-            scroll-behavior: smooth;
-        }
-
-        /* Page header */
-
-        .zfi-about-hero {
-            position: relative;
-            min-height: 510px;
-            display: flex;
-            align-items: center;
-            overflow: hidden;
-            padding: 115px 0 85px;
-            background: linear-gradient(125deg, #082d4b 0%, #055296 58%, #176a84 100%);
-        }
-
-        .zfi-about-hero__pattern {
-            position: absolute;
-            inset: 0;
-            background-image:
-                linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
-            background-size: 48px 48px;
-            pointer-events: none;
-        }
-
-        .zfi-about-hero__orb {
-            position: absolute;
-            border-radius: 50%;
-            pointer-events: none;
-        }
-
-        .zfi-about-hero__orb--one {
-            top: -180px;
-            right: -90px;
-            width: 440px;
-            height: 440px;
-            border: 85px solid rgba(255,255,255,.045);
-        }
-
-        .zfi-about-hero__orb--two {
-            bottom: -210px;
-            left: 38%;
-            width: 380px;
-            height: 380px;
-            background: rgba(130,178,149,.11);
-            filter: blur(2px);
-        }
-
-        .zfi-about-hero .container {
-            position: relative;
-            z-index: 1;
-        }
-
-        .zfi-about-breadcrumb {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            margin-bottom: 42px;
-            color: rgba(255,255,255,.6);
-            font: 500 11px/1.4 "Poppins", sans-serif;
-            letter-spacing: .3px;
-        }
-
-        .zfi-about-breadcrumb a {
-            color: rgba(255,255,255,.78);
-            text-decoration: none;
-        }
-
-        .zfi-about-breadcrumb a:hover {
-            color: #fff;
-        }
-
-        .zfi-about-breadcrumb i {
-            font-size: 7px;
-        }
-
-        .zfi-about-hero__content {
-            max-width: 790px;
-        }
-
-        .zfi-about-eyebrow {
-            display: inline-block;
-            margin-bottom: 11px;
-            color: var(--zfi-about-green);
-            font: 700 10px/1.4 "Poppins", sans-serif;
-            letter-spacing: 1.9px;
-            text-transform: uppercase;
-        }
-
-        .zfi-about-eyebrow--light {
-            color: #b6dcc5;
-        }
-
-        .zfi-about-hero h1 {
-            margin: 0 0 20px;
-            color: #fff;
-            font: 700 clamp(39px, 5.5vw, 64px)/1.12 "Poppins", sans-serif;
-            letter-spacing: -1.8px;
-        }
-
-        .zfi-about-hero h1 span {
-            color: #aed2bd;
-        }
-
-        .zfi-about-hero__content > p {
-            max-width: 650px;
-            margin: 0 0 28px;
-            color: rgba(255,255,255,.75);
-            font: 400 16px/1.75 "Poppins", sans-serif;
-        }
-
-        .zfi-about-hero__button,
-        .zfi-fellowship-card__button,
-        .zfi-learning-cta a,
-        .zfi-academic-partner a {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            text-decoration: none !important;
-            transition: transform .25s ease, background-color .25s ease, color .25s ease;
-        }
-
-        .zfi-about-hero__button {
-            padding: 13px 20px;
-            border: 1px solid rgba(255,255,255,.15);
-            border-radius: 8px;
-            background: var(--zfi-about-green);
-            color: var(--zfi-about-blue-dark) !important;
-            font: 700 11px/1.4 "Poppins", sans-serif;
-        }
-
-        .zfi-about-hero__button:hover {
-            background: #fff;
-            transform: translateY(-2px);
-        }
-
-        /* Introduction */
-
-        .zfi-about-intro {
-            padding: 95px 0;
-            background: #fff;
+        .zfi-about-image-wrapper {
+            margin-bottom: 55px;
         }
 
         .zfi-about-image {
-            position: relative;
-            max-width: 455px;
-            margin: 0 auto;
-            padding: 0 20px 25px 0;
+            height: 500px;
         }
 
-        .zfi-about-image__frame {
-            position: relative;
-            overflow: hidden;
-            border-radius: 22px;
-            box-shadow: 0 25px 60px rgba(16,52,79,.17);
+        .zfi-founded-box {
+            right: 5px;
         }
 
-        .zfi-about-image__frame::after {
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(to top, rgba(8,45,75,.28), transparent 45%);
-            content: "";
-            pointer-events: none;
+        .zfi-learning-wrapper {
+            padding: 40px 30px;
         }
+    }
 
-        .zfi-about-image img {
-            display: block;
-            width: 100%;
-            height: 570px;
-            object-fit: cover;
-            object-position: center;
-        }
-
-        .zfi-about-image__caption {
-            position: absolute;
-            right: 0;
-            bottom: 0;
-            z-index: 2;
-            display: flex;
-            align-items: center;
-            gap: 13px;
-            min-width: 255px;
-            padding: 17px 19px;
-            border: 1px solid rgba(255,255,255,.75);
-            border-radius: 13px;
-            background: rgba(255,255,255,.93);
-            box-shadow: 0 14px 35px rgba(16,52,79,.16);
-            backdrop-filter: blur(12px);
-        }
-
-        .zfi-about-image__caption > i {
-            display: grid;
-            flex: 0 0 42px;
-            width: 42px;
-            height: 42px;
-            place-items: center;
-            border-radius: 10px;
-            background: rgba(5,82,150,.08);
-            color: var(--zfi-about-blue);
-        }
-
-        .zfi-about-image__caption strong,
-        .zfi-about-image__caption span {
-            display: block;
-        }
-
-        .zfi-about-image__caption strong {
-            color: var(--zfi-about-blue-dark);
-            font: 700 13px/1.4 "Poppins", sans-serif;
-        }
-
-        .zfi-about-image__caption span {
-            margin-top: 2px;
-            color: var(--zfi-about-text);
-            font: 400 10px/1.4 "Poppins", sans-serif;
-        }
-
-        .zfi-about-image__accent {
-            position: absolute;
-            right: 0;
-            bottom: 4px;
-            width: 125px;
-            height: 125px;
-            border-radius: 18px;
-            background: rgba(130,178,149,.17);
-            transform: translate(13px, 13px);
-            z-index: -1;
-        }
-
-        .zfi-about-copy {
-            max-width: 690px;
-        }
-
-        .zfi-about-copy h2,
-        .zfi-fellowship-card h2,
-        .zfi-section-heading h2,
-        .zfi-mission-copy h2 {
-            margin: 0 0 18px;
-            color: var(--zfi-about-blue-dark);
-            font: 700 clamp(28px, 3.5vw, 40px)/1.25 "Poppins", sans-serif;
-            letter-spacing: -.7px;
-        }
-
-        .zfi-about-copy > p {
-            margin: 0 0 14px;
-            color: var(--zfi-about-text);
-            font: 400 14px/1.8 "Poppins", sans-serif;
-        }
-
-        .zfi-about-copy__lead {
-            padding-left: 17px;
-            border-left: 3px solid var(--zfi-about-green);
-            color: var(--zfi-about-blue-dark) !important;
-            font-size: 15.5px !important;
-            font-weight: 500 !important;
-        }
-
-        .zfi-about-highlights {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 12px;
-            margin-top: 24px;
-        }
-
-        .zfi-about-highlight {
-            display: flex;
-            align-items: flex-start;
-            gap: 11px;
-            padding: 15px;
-            border: 1px solid var(--zfi-about-border);
-            border-radius: 12px;
-            background: var(--zfi-about-light);
-        }
-
-        .zfi-about-highlight > i {
-            margin-top: 2px;
-            color: var(--zfi-about-green);
-            font-size: 16px;
-        }
-
-        .zfi-about-highlight strong,
-        .zfi-about-highlight span {
-            display: block;
-        }
-
-        .zfi-about-highlight strong {
-            margin-bottom: 3px;
-            color: var(--zfi-about-blue-dark);
-            font: 700 11px/1.4 "Poppins", sans-serif;
-        }
-
-        .zfi-about-highlight span {
-            color: var(--zfi-about-text);
-            font: 400 9.5px/1.55 "Poppins", sans-serif;
-        }
-
-        /* Fellowship */
-
-        .zfi-fellowship-feature {
-            padding: 0 0 90px;
-            background: #fff;
-        }
-
-        .zfi-fellowship-card {
-            position: relative;
-            display: grid;
-            grid-template-columns: 66px minmax(230px,.85fr) minmax(380px,1.25fr) auto;
-            align-items: center;
-            gap: 25px;
-            padding: 38px;
-            overflow: hidden;
-            border-radius: 22px;
-            background: linear-gradient(125deg, #10344f, #055296);
-            box-shadow: 0 24px 60px rgba(5,82,150,.2);
-        }
-
-        .zfi-fellowship-card::after {
-            position: absolute;
-            top: -120px;
-            right: -95px;
-            width: 290px;
-            height: 290px;
-            border: 55px solid rgba(255,255,255,.045);
-            border-radius: 50%;
-            content: "";
-        }
-
-        .zfi-fellowship-card__icon {
-            position: relative;
-            z-index: 1;
-            display: grid;
-            width: 66px;
-            height: 66px;
-            place-items: center;
-            border: 1px solid rgba(255,255,255,.12);
-            border-radius: 16px;
-            background: rgba(255,255,255,.09);
-            color: #b7dcc5;
-            font-size: 24px;
-        }
-
-        .zfi-fellowship-card__content,
-        .zfi-fellowship-card__pathway,
-        .zfi-fellowship-card__button {
-            position: relative;
-            z-index: 1;
-        }
-
-        .zfi-fellowship-card h2 {
-            margin-bottom: 10px;
-            color: #fff;
-            font-size: 24px;
-        }
-
-        .zfi-fellowship-card__content p {
-            margin: 0;
-            color: rgba(255,255,255,.7);
-            font: 400 11.5px/1.7 "Poppins", sans-serif;
-        }
-
-        .zfi-fellowship-card__pathway {
-            display: grid;
-            grid-template-columns: 28px minmax(0,1fr) 16px 28px minmax(0,1fr);
-            align-items: center;
-            gap: 9px;
-            padding: 16px;
-            border: 1px solid rgba(255,255,255,.1);
-            border-radius: 13px;
-            background: rgba(255,255,255,.07);
-        }
-
-        .zfi-fellowship-card__step {
-            display: grid;
-            width: 28px;
-            height: 28px;
-            place-items: center;
-            border-radius: 50%;
-            background: var(--zfi-about-green);
-            color: var(--zfi-about-blue-dark);
-            font: 700 9px/1 "Poppins", sans-serif;
-        }
-
-        .zfi-fellowship-card__pathway strong {
-            display: block;
-            color: #fff;
-            font: 600 10px/1.4 "Poppins", sans-serif;
-        }
-
-        .zfi-fellowship-card__pathway p {
-            margin: 3px 0 0;
-            color: rgba(255,255,255,.6);
-            font: 400 8.5px/1.45 "Poppins", sans-serif;
-        }
-
-        .zfi-fellowship-card__arrow {
-            color: rgba(255,255,255,.35);
-            font-size: 9px;
-        }
-
-        .zfi-fellowship-card__button {
-            padding: 11px 15px;
-            border-radius: 8px;
-            background: var(--zfi-about-green);
-            color: var(--zfi-about-blue-dark) !important;
-            font: 700 9px/1.4 "Poppins", sans-serif;
-            white-space: nowrap;
-        }
-
-        .zfi-fellowship-card__button:hover {
-            background: #fff;
-            transform: translateY(-2px);
-        }
-
-        /* Learning experience */
-
-        .zfi-learning-experience {
-            padding: 85px 0;
-            background:
-                radial-gradient(circle at 8% 18%, rgba(130,178,149,.11), transparent 28%),
-                var(--zfi-about-light);
-        }
-
-        .zfi-section-heading {
-            max-width: 720px;
-            margin: 0 auto 42px;
-            text-align: center;
-        }
-
-        .zfi-section-heading h2 {
-            margin-bottom: 10px;
-        }
-
-        .zfi-section-heading > p {
-            margin: 0;
-            color: var(--zfi-about-text);
-            font: 400 13.5px/1.7 "Poppins", sans-serif;
-        }
-
-        .zfi-experience-card {
-            position: relative;
-            height: 100%;
-            min-height: 245px;
-            padding: 26px;
-            overflow: hidden;
-            border: 1px solid var(--zfi-about-border);
-            border-radius: 16px;
-            background: #fff;
-            box-shadow: 0 12px 35px rgba(16,52,79,.07);
-            transition: transform .3s ease, box-shadow .3s ease;
-        }
-
-        .zfi-experience-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 20px 45px rgba(16,52,79,.12);
-        }
-
-        .zfi-experience-card__number {
-            position: absolute;
-            top: 13px;
-            right: 19px;
-            color: rgba(5,82,150,.055);
-            font: 800 55px/1 "Poppins", sans-serif;
-        }
-
-        .zfi-experience-card__icon {
-            display: grid;
-            width: 47px;
-            height: 47px;
-            margin-bottom: 20px;
-            place-items: center;
-            border-radius: 12px;
-            background: rgba(5,82,150,.08);
-            color: var(--zfi-about-blue);
-            font-size: 17px;
-        }
-
-        .zfi-experience-card h3 {
-            margin: 0 0 10px;
-            color: var(--zfi-about-blue-dark);
-            font: 700 18px/1.4 "Poppins", sans-serif;
-        }
-
-        .zfi-experience-card p {
-            margin: 0;
-            color: var(--zfi-about-text);
-            font: 400 12px/1.7 "Poppins", sans-serif;
-        }
-
-        .zfi-learning-cta {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 25px;
-            margin-top: 27px;
-            padding: 18px 21px;
-            border: 1px solid rgba(5,82,150,.09);
-            border-radius: 13px;
-            background: rgba(255,255,255,.75);
-        }
-
-        .zfi-learning-cta p {
-            margin: 0;
-            color: var(--zfi-about-blue-dark);
-            font: 500 12px/1.6 "Poppins", sans-serif;
-        }
-
-        .zfi-learning-cta a,
-        .zfi-academic-partner a {
-            color: var(--zfi-about-blue) !important;
-            font: 700 10px/1.4 "Poppins", sans-serif;
-            white-space: nowrap;
-        }
-
-        .zfi-learning-cta a:hover,
-        .zfi-academic-partner a:hover {
-            color: var(--zfi-about-green) !important;
-        }
-
-        /* Mission and partnership */
-
-        .zfi-mission-partnership {
-            padding: 90px 0;
-            background: #fff;
-        }
-
-        .zfi-mission-copy {
-            max-width: 580px;
-        }
-
-        .zfi-mission-copy > p {
-            margin: 0 0 22px;
-            color: var(--zfi-about-text);
-            font: 400 14px/1.8 "Poppins", sans-serif;
-        }
-
-        .zfi-mission-copy blockquote {
-            position: relative;
-            margin: 0;
-            padding: 20px 22px 20px 54px;
-            border: 1px solid var(--zfi-about-border);
-            border-left: 3px solid var(--zfi-about-green);
-            border-radius: 0 12px 12px 0;
-            background: var(--zfi-about-light);
-        }
-
-        .zfi-mission-copy blockquote i {
-            position: absolute;
-            top: 22px;
-            left: 21px;
-            color: var(--zfi-about-green);
-        }
-
-        .zfi-mission-copy blockquote p {
-            margin: 0;
-            color: var(--zfi-about-blue-dark);
-            font: 600 12px/1.7 "Poppins", sans-serif;
-        }
-
-        .zfi-academic-partner {
-            position: relative;
-            padding: 34px;
-            overflow: hidden;
-            border: 1px solid var(--zfi-about-border);
-            border-radius: 19px;
-            background: var(--zfi-about-light);
-            box-shadow: 0 18px 50px rgba(16,52,79,.09);
-        }
-
-        .zfi-academic-partner::before {
-            position: absolute;
-            inset: 0 0 auto;
-            height: 4px;
-            background: linear-gradient(90deg, var(--zfi-about-blue), var(--zfi-about-green));
-            content: "";
-        }
-
-        .zfi-academic-partner__label {
-            color: var(--zfi-about-green);
-            font: 700 9px/1.4 "Poppins", sans-serif;
-            letter-spacing: 1.5px;
-            text-transform: uppercase;
-        }
-
-        .zfi-academic-partner__icon {
-            display: grid;
-            width: 48px;
-            height: 48px;
-            margin: 13px 0 17px;
-            place-items: center;
-            border-radius: 12px;
-            background: var(--zfi-about-blue);
-            color: #fff;
-            font-size: 17px;
-            box-shadow: 0 9px 22px rgba(5,82,150,.18);
-        }
-
-        .zfi-academic-partner h3 {
-            margin: 0 0 12px;
-            color: var(--zfi-about-blue-dark);
-            font: 700 21px/1.4 "Poppins", sans-serif;
-        }
-
-        .zfi-academic-partner p {
-            margin: 0 0 12px;
-            color: var(--zfi-about-text);
-            font: 400 12px/1.7 "Poppins", sans-serif;
-        }
-
-        .zfi-academic-partner a {
-            margin-top: 8px;
-        }
-
-        /* Responsive */
-
-        @media (max-width: 1199px) {
-            .zfi-fellowship-card {
-                grid-template-columns: 58px minmax(220px,.8fr) minmax(330px,1.2fr);
-            }
-
-            .zfi-fellowship-card__button {
-                grid-column: 2 / -1;
-                justify-self: start;
-            }
-        }
-
-        @media (max-width: 991px) {
-            .zfi-about-hero {
-                min-height: 450px;
-                padding: 100px 0 70px;
-            }
-
-            .zfi-about-intro,
-            .zfi-learning-experience,
-            .zfi-mission-partnership {
-                padding: 75px 0;
-            }
-
-            .zfi-about-image {
-                max-width: 560px;
-            }
-
-            .zfi-about-image img {
-                height: 610px;
-            }
-
-            .zfi-about-copy {
-                max-width: none;
-            }
-
-            .zfi-fellowship-feature {
-                padding-bottom: 75px;
-            }
-
-            .zfi-fellowship-card {
-                grid-template-columns: 58px minmax(0,1fr);
-                gap: 19px;
-                padding: 30px;
-            }
-
-            .zfi-fellowship-card__pathway,
-            .zfi-fellowship-card__button {
-                grid-column: 2;
-            }
-
-            .zfi-experience-card {
-                min-height: 225px;
-            }
-        }
-
-        @media (max-width: 767px) {
-            .zfi-about-hero {
-                min-height: 410px;
-                padding: 90px 0 60px;
-            }
-
-            .zfi-about-breadcrumb {
-                margin-bottom: 30px;
-            }
-
-            .zfi-about-hero__content > p {
-                font-size: 14px;
-            }
-
-            .zfi-about-intro,
-            .zfi-learning-experience,
-            .zfi-mission-partnership {
-                padding: 62px 0;
-            }
-
-            .zfi-about-image {
-                padding-right: 12px;
-            }
-
-            .zfi-about-image img {
-                height: 500px;
-            }
-
-            .zfi-about-highlights {
-                grid-template-columns: 1fr;
-            }
-
-            .zfi-fellowship-feature {
-                padding-bottom: 62px;
-            }
-
-            .zfi-fellowship-card {
-                display: block;
-                padding: 27px 23px;
-            }
-
-            .zfi-fellowship-card__icon {
-                width: 52px;
-                height: 52px;
-                margin-bottom: 18px;
-                font-size: 19px;
-            }
-
-            .zfi-fellowship-card__pathway {
-                grid-template-columns: 28px minmax(0,1fr);
-                margin-top: 20px;
-            }
-
-            .zfi-fellowship-card__arrow {
-                display: none;
-            }
-
-            .zfi-fellowship-card__button {
-                width: 100%;
-                margin-top: 18px;
-            }
-
-            .zfi-section-heading {
-                margin-bottom: 30px;
-            }
-
-            .zfi-experience-card {
-                min-height: 0;
-            }
-
-            .zfi-learning-cta {
-                align-items: flex-start;
-                flex-direction: column;
-            }
-
-            .zfi-academic-partner {
-                padding: 27px 23px;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .zfi-about-hero h1 {
-                font-size: 36px;
-            }
-
-            .zfi-about-image img {
-                height: 420px;
-            }
-
-            .zfi-about-image__caption {
-                right: 4px;
-                min-width: 235px;
-            }
-
-            .zfi-fellowship-card__pathway {
-                padding: 13px;
-            }
-
-            .zfi-learning-cta a {
-                width: 100%;
-                justify-content: space-between;
-            }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            html {
-                scroll-behavior: auto;
-            }
-
-            .zfi-about-hero__button,
-            .zfi-fellowship-card__button,
-            .zfi-experience-card {
-                transition: none;
-            }
-        }
-
-        /* =====================================================
-           FINAL VISUAL REFINEMENT + RESPONSIVE IMAGE HERO
-        ====================================================== */
+    @media (max-width: 767px) {
 
-        .zfi-about-hero {
-            width: 100%;
-            min-height: 350px;
+        .zfi-page-header {
             height: 350px;
-            padding: 50px 0 35px;
-            background-image:
-                linear-gradient(90deg, rgba(7,38,63,.92) 0%, rgba(5,82,150,.76) 52%, rgba(10,48,72,.46) 100%),
-                url("https://www.zfinstitutes.com/wp-content/uploads/2026/08/Through-education-leadership-development-and-collaboration-Zakat-Foundation-Institute-is-help-819x1024.jpg");
-            background-position: center 38%;
-            background-repeat: no-repeat;
-            background-size: cover;
+            min-height: 350px;
         }
 
-        .zfi-about-hero__pattern {
-            opacity: .42;
+        .zfi-page-header h1 {
+            font-size: 40px;
         }
 
-        .zfi-about-hero__orb--one {
-            top: -240px;
-            opacity: .55;
+        .zfi-page-header p {
+            font-size: 15px;
         }
 
-        .zfi-about-hero__orb--two {
+        .zfi-about-image-wrapper {
+            padding: 0;
+        }
+
+        .zfi-about-image-shape {
             display: none;
         }
 
-        .zfi-about-breadcrumb {
-            margin-bottom: 20px;
+        .zfi-about-image {
+            height: 440px;
         }
 
-        .zfi-about-hero h1 {
-            margin-bottom: 11px;
-            font-size: clamp(34px, 4.2vw, 49px);
-            line-height: 1.08;
-        }
-
-        .zfi-about-hero__content > p {
-            max-width: 610px;
-            margin-bottom: 16px;
-            font-size: 13px;
-            line-height: 1.6;
-        }
-
-        .zfi-about-hero__button {
-            padding: 10px 16px;
-            font-size: 9.5px;
-        }
-
-        .zfi-about-hero__content {
-            animation: zfiHeroReveal .85s cubic-bezier(.2,.75,.25,1) both;
-        }
-
-        .zfi-about-intro {
+        .zfi-founded-box {
             position: relative;
-            overflow: hidden;
-            background:
-                radial-gradient(circle at 92% 15%, rgba(130,178,149,.1), transparent 24%),
-                #fff;
+
+            right: auto;
+            bottom: auto;
+
+            width: calc(100% - 40px);
+
+            margin: -45px auto 0;
+        }
+    }
+
+    @media (max-width: 575px) {
+
+        .zfi-page-header {
+            height: 350px;
+            min-height: 350px;
         }
 
-        .zfi-about-intro::before {
-            position: absolute;
-            top: 55px;
-            right: -65px;
-            width: 180px;
-            height: 180px;
-            border: 34px solid rgba(5,82,150,.035);
-            border-radius: 50%;
-            content: "";
-            pointer-events: none;
+        .zfi-page-header h1 {
+            font-size: 36px;
         }
 
-        .zfi-about-image__frame {
-            transition: transform .5s ease, box-shadow .5s ease;
+        .zfi-section {
+            padding: 60px 0;
         }
 
-        .zfi-about-image__frame img {
-            transition: transform .75s ease;
+        .zfi-section-title {
+            font-size: 30px;
         }
 
-        .zfi-about-image:hover .zfi-about-image__frame {
-            transform: translateY(-6px);
-            box-shadow: 0 34px 70px rgba(16,52,79,.22);
+        .zfi-about-image {
+            height: 390px;
         }
 
-        .zfi-about-image:hover img {
-            transform: scale(1.035);
+        .zfi-learning-wrapper {
+            padding: 35px 22px;
+            border-radius: 18px;
         }
 
-        .zfi-about-highlight {
-            position: relative;
-            overflow: hidden;
-            transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease;
+        .zfi-partnership-card {
+            padding: 30px 22px;
         }
 
-        .zfi-about-highlight::after {
-            position: absolute;
-            right: -30px;
-            bottom: -35px;
-            width: 75px;
-            height: 75px;
-            border-radius: 50%;
-            background: rgba(130,178,149,.08);
-            content: "";
+        .zfi-final-box {
+            padding: 45px 22px;
         }
+    }
+</style>
 
-        .zfi-about-highlight:hover {
-            border-color: rgba(130,178,149,.5);
-            transform: translateY(-4px);
-            box-shadow: 0 14px 30px rgba(16,52,79,.09);
-        }
+<body>
 
-        .zfi-fellowship-card {
-            isolation: isolate;
-            transition: transform .35s ease, box-shadow .35s ease;
-        }
+@include('layouts.home.header')
+@include('layouts.home.preloader')
 
-        .zfi-fellowship-card::before {
-            position: absolute;
-            top: 0;
-            left: -120%;
-            z-index: -1;
-            width: 55%;
-            height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(255,255,255,.055), transparent);
-            content: "";
-            transform: skewX(-18deg);
-            transition: left .9s ease;
-        }
 
-        .zfi-fellowship-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 32px 72px rgba(5,82,150,.26);
-        }
+{{-- =========================================================
+     PAGE HEADER
+========================================================= --}}
 
-        .zfi-fellowship-card:hover::before {
-            left: 140%;
-        }
+<section class="zfi-page-header">
 
-        .zfi-learning-experience {
-            position: relative;
-            overflow: hidden;
-            background:
-                linear-gradient(rgba(5,82,150,.018) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(5,82,150,.018) 1px, transparent 1px),
-                radial-gradient(circle at 8% 18%, rgba(130,178,149,.12), transparent 28%),
-                var(--zfi-about-light);
-            background-size: 44px 44px, 44px 44px, auto, auto;
-        }
+    <div class="container">
 
-        .zfi-experience-card::after {
-            position: absolute;
-            right: -45px;
-            bottom: -55px;
-            width: 125px;
-            height: 125px;
-            border: 22px solid rgba(5,82,150,.025);
-            border-radius: 50%;
-            content: "";
-        }
+        <div class="zfi-page-header-content">
 
-        .zfi-experience-card__icon {
-            position: relative;
-            z-index: 1;
-            transition: transform .35s ease, background-color .35s ease, color .35s ease;
-        }
+            <div class="zfi-breadcrumb">
 
-        .zfi-experience-card:hover .zfi-experience-card__icon {
-            background: var(--zfi-about-blue);
-            color: #fff;
-            transform: rotate(-7deg) scale(1.08);
-        }
+                <span>Home</span>
 
-        .zfi-learning-cta {
-            box-shadow: 0 10px 30px rgba(16,52,79,.06);
-            transition: border-color .3s ease, box-shadow .3s ease;
-        }
+                <span class="separator">/</span>
 
-        .zfi-learning-cta:hover {
-            border-color: rgba(130,178,149,.45);
-            box-shadow: 0 15px 38px rgba(16,52,79,.1);
-        }
+                <strong>Who We Are</strong>
 
-        .zfi-mission-partnership {
-            position: relative;
-            overflow: hidden;
-            background:
-                radial-gradient(circle at 88% 76%, rgba(5,82,150,.07), transparent 24%),
-                #fff;
-        }
+            </div>
 
-        .zfi-academic-partner {
-            transition: transform .35s ease, box-shadow .35s ease;
-        }
+            <h1>
+                Who We Are
+            </h1>
 
-        .zfi-academic-partner:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 27px 62px rgba(16,52,79,.14);
-        }
+            <p>
+                Advancing Muslim philanthropy and humanitarian leadership
+                through specialized education, professional development,
+                research, and meaningful collaboration.
+            </p>
 
-        .zfi-academic-partner__icon {
-            transition: transform .35s ease, background-color .35s ease;
-        }
+        </div>
 
-        .zfi-academic-partner:hover .zfi-academic-partner__icon {
-            background: var(--zfi-about-green);
-            transform: rotate(-6deg);
-        }
+    </div>
 
-        /* Scroll reveal animation classes added by JavaScript */
+</section>
 
-        .zfi-reveal {
-            opacity: 0;
-            transform: translateY(28px);
-            transition: opacity .7s ease, transform .7s cubic-bezier(.2,.75,.25,1);
-        }
 
-        .zfi-reveal.zfi-is-visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
+{{-- =========================================================
+     ABOUT ZFI
+========================================================= --}}
 
-        .zfi-reveal-delay-1 {
-            transition-delay: .1s;
-        }
+<section class="zfi-section zfi-section-white">
 
-        .zfi-reveal-delay-2 {
-            transition-delay: .2s;
-        }
+    <div class="container">
 
-        @keyframes zfiHeroReveal {
-            from {
-                opacity: 0;
-                transform: translateY(22px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
+        <div class="row align-items-center">
 
-        @media (max-width: 991px) {
-            .zfi-about-hero {
-                min-height: 320px;
-                height: 320px;
-                padding: 42px 0 30px;
-                background-position: center 35%;
-            }
+            {{-- IMAGE --}}
+            <div class="col-lg-6">
 
-            .zfi-about-breadcrumb {
-                margin-bottom: 16px;
-            }
+                <div class="zfi-about-image-wrapper">
 
-            .zfi-about-hero h1 {
-                font-size: 39px;
-            }
-        }
+                    <div class="zfi-about-image-shape"></div>
 
-        @media (max-width: 767px) {
-            .zfi-about-hero {
-                min-height: 290px;
-                height: 290px;
-                padding: 34px 0 25px;
-                background-position: 58% center;
-            }
+                    <img
+                        src="https://www.zfinstitutes.com/wp-content/uploads/2026/08/Through-education-leadership-development-and-collaboration-Zakat-Foundation-Institute-is-help-819x1024.jpg"
+                        alt="About Zakat Foundation Institute"
+                        class="zfi-about-image"
+                    >
 
-            .zfi-about-hero h1 {
-                font-size: 32px;
-                letter-spacing: -.8px;
-            }
+                    <div class="zfi-founded-box">
 
-            .zfi-about-hero__content > p {
-                max-width: 500px;
-                font-size: 11.5px;
-            }
+                        <span>2020</span>
 
-            .zfi-about-hero__button {
-                padding: 9px 14px;
-                font-size: 9px;
-            }
-        }
+                        <p>
+                            Founded to advance professional education
+                            within Muslim philanthropy.
+                        </p>
 
-        @media (max-width: 480px) {
-            .zfi-about-hero {
-                min-height: 280px;
-                height: 280px;
-                background-position: 62% center;
-            }
+                    </div>
 
-            .zfi-about-hero h1 {
-                font-size: 28px;
-            }
+                </div>
 
-            .zfi-about-hero__content > p {
-                margin-bottom: 12px;
-            }
-        }
+            </div>
 
-        @media (prefers-reduced-motion: reduce) {
-            .zfi-about-hero__content {
-                animation: none;
-            }
 
-            .zfi-reveal,
-            .zfi-reveal.zfi-is-visible {
-                opacity: 1;
-                transform: none;
-                transition: none;
-            }
+            {{-- CONTENT --}}
+            <div class="col-lg-6 pl-lg-5">
 
-            .zfi-about-image__frame,
-            .zfi-about-image__frame img,
-            .zfi-about-highlight,
-            .zfi-fellowship-card,
-            .zfi-fellowship-card::before,
-            .zfi-experience-card__icon,
-            .zfi-academic-partner,
-            .zfi-academic-partner__icon {
-                transition: none;
-            }
-        }
-    </style>
+                <span class="zfi-section-label">
+                    About ZFI
+                </span>
 
-    <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+                <h2 class="zfi-section-title">
+                    About Zakat Foundation Institute
+                </h2>
 
-            const revealGroups = [
-                ".zfi-about-image",
-                ".zfi-about-copy",
-                ".zfi-fellowship-card",
-                ".zfi-section-heading",
-                ".zfi-experience-card",
-                ".zfi-learning-cta",
-                ".zfi-mission-copy",
-                ".zfi-academic-partner"
-            ];
+                <p class="zfi-section-text">
+                    Zakat Foundation Institute is dedicated to transforming
+                    the landscape of the social good sector through specialized
+                    education, professional development, and empowerment.
+                </p>
 
-            const revealItems = Array.from(
-                document.querySelectorAll(revealGroups.join(","))
-            );
+                <p class="zfi-section-text">
+                    Founded by the
+                    <strong style="color: #0C4A79;">
+                        Zakat Foundation of America in 2020
+                    </strong>,
+                    ZFI provides a distinctive and hands-on educational
+                    experience for professionals committed to serving Muslim
+                    charitable, humanitarian, and development organizations.
+                </p>
 
-            revealItems.forEach(function (item) {
-                item.classList.add("zfi-reveal");
-            });
+                <p class="zfi-section-text">
+                    Through education, leadership development, and collaboration,
+                    ZFI helps professionals develop the knowledge and practical
+                    capabilities required to strengthen charitable institutions
+                    and respond effectively to increasingly complex humanitarian
+                    challenges.
+                </p>
 
-            document.querySelectorAll(".zfi-experience-card").forEach(function (card, index) {
-                card.classList.add("zfi-reveal-delay-" + Math.min(index, 2));
-            });
 
-            if (reduceMotion || !("IntersectionObserver" in window)) {
-                revealItems.forEach(function (item) {
-                    item.classList.add("zfi-is-visible");
-                });
-                return;
-            }
+                <div class="zfi-accreditation-box">
 
-            const observer = new IntersectionObserver(function (entries) {
-                entries.forEach(function (entry) {
-                    if (!entry.isIntersecting) return;
-                    entry.target.classList.add("zfi-is-visible");
-                    observer.unobserve(entry.target);
-                });
-            }, {
-                threshold: 0.12,
-                rootMargin: "0px 0px -35px 0px"
-            });
+                    <div class="d-flex align-items-start">
 
-            revealItems.forEach(function (item) {
-                observer.observe(item);
-            });
-        });
-    </script>
+                        <div class="zfi-accreditation-icon">
+                            ✓
+                        </div>
+
+                        <div>
+
+                            <h5>
+                                Accredited Education
+                            </h5>
+
+                            <p>
+                                ZFI is accredited by the Indiana Board for
+                                Proprietary Education, reflecting our commitment
+                                to academic quality and excellence across our
+                                specialized programs.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+{{-- =========================================================
+     OUR PURPOSE
+========================================================= --}}
+
+<section class="zfi-section zfi-section-light">
+
+    <div class="container">
+
+        <div class="row">
+
+            <div class="col-lg-8 mx-auto text-center mb-5">
+
+                <span class="zfi-section-label">
+                    Education With Purpose
+                </span>
+
+                <h2 class="zfi-section-title">
+                    Building Stronger Leaders for a Stronger Humanitarian Sector
+                </h2>
+
+                <p class="zfi-section-text mb-0">
+                    ZFI connects academic excellence with practical experience,
+                    helping professionals develop the knowledge, perspective,
+                    and leadership capabilities needed to create meaningful
+                    and sustainable impact.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="row">
+
+            <div class="col-lg-4 col-md-6 mb-4">
+
+                <div class="zfi-purpose-card">
+
+                    <div class="zfi-purpose-icon">
+                        <i class="fa fa-graduation-cap"></i>
+                    </div>
+
+                    <h4>
+                        Specialized Education
+                    </h4>
+
+                    <p>
+                        Providing advanced learning in humanitarian,
+                        development, philanthropy, and charitable-sector
+                        leadership for professionals committed to social good.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-4 col-md-6 mb-4">
+
+                <div class="zfi-purpose-card">
+
+                    <div class="zfi-purpose-icon">
+                        <i class="fa fa-users"></i>
+                    </div>
+
+                    <h4>
+                        Leadership Development
+                    </h4>
+
+                    <p>
+                        Strengthening strategic thinking, organizational
+                        leadership, professional competence, and institutional
+                        capacity among emerging and established leaders.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-4 col-md-6 mb-4">
+
+                <div class="zfi-purpose-card">
+
+                    <div class="zfi-purpose-icon">
+                        <i class="fa fa-globe"></i>
+                    </div>
+
+                    <h4>
+                        Global Impact
+                    </h4>
+
+                    <p>
+                        Preparing professionals and institutions to respond
+                        more effectively to humanitarian challenges and create
+                        positive impact across communities worldwide.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+{{-- =========================================================
+     FELLOWSHIP & ACADEMIC PARTNERSHIP
+========================================================= --}}
+
+<section class="zfi-section zfi-section-white">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6 mb-5 mb-lg-0">
+
+                <span class="zfi-section-label">
+                    Graduate Fellowships
+                </span>
+
+                <h2 class="zfi-section-title">
+                    Developing the Next Generation of Philanthropic Leaders
+                </h2>
+
+                <p class="zfi-section-text">
+                    ZFI awards a number of graduate fellowships annually,
+                    fully funded by the Zakat Foundation of America, to
+                    professionals who have demonstrated a strong commitment
+                    to established Muslim charitable organizations.
+                </p>
+
+                <p class="zfi-section-text">
+                    These fellowships combine academic learning with professional
+                    development, helping participants strengthen their capacity
+                    to lead organizations and communities with knowledge,
+                    integrity, and purpose.
+                </p>
+
+
+                <ul class="zfi-feature-list">
+
+                    <li>
+                        Fully funded graduate fellowship opportunities.
+                    </li>
+
+                    <li>
+                        Professionally focused academic coursework.
+                    </li>
+
+                    <li>
+                        Practical learning connected with humanitarian work.
+                    </li>
+
+                    <li>
+                        Opportunities for continued graduate education.
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="col-lg-5 offset-lg-1">
+
+                <div class="zfi-partnership-card">
+
+                    <span class="zfi-partnership-badge">
+                        Academic Partnership
+                    </span>
+
+                    <h3>
+                        Indiana University Lilly Family School of Philanthropy
+                    </h3>
+
+                    <p class="zfi-section-text">
+                        ZFI partners with the Indiana University Lilly Family
+                        School of Philanthropy to provide specialized coursework
+                        and academic opportunities for professionals dedicated
+                        to serving the Muslim charitable sector.
+                    </p>
+
+
+                    <div class="zfi-pathway-item">
+
+                        <div class="zfi-pathway-icon">
+                            01
+                        </div>
+
+                        <div>
+
+                            <h5>
+                                Specialized Coursework
+                            </h5>
+
+                            <p>
+                                Professionally focused education in philanthropy,
+                                humanitarian service, and institutional development.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="zfi-pathway-item">
+
+                        <div class="zfi-pathway-icon">
+                            02
+                        </div>
+
+                        <div>
+
+                            <h5>
+                                Graduate Pathway
+                            </h5>
+
+                            <p>
+                                Successful fellowship participants may have
+                                opportunities to continue advanced graduate
+                                study in philanthropic studies.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="zfi-pathway-item">
+
+                        <div class="zfi-pathway-icon">
+                            03
+                        </div>
+
+                        <div>
+
+                            <h5>
+                                Academic Excellence
+                            </h5>
+
+                            <p>
+                                Learning connected with one of the world's
+                                leading academic institutions dedicated to
+                                philanthropy.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+{{-- =========================================================
+     LEARNING EXPERIENCE
+========================================================= --}}
+
+<section class="zfi-section zfi-section-light">
+
+    <div class="container">
+
+        <div class="zfi-learning-wrapper">
+
+            <div class="zfi-learning-content">
+
+                <div class="row align-items-center">
+
+                    <div class="col-lg-5 mb-5 mb-lg-0">
+
+                        <span
+                            class="zfi-section-label"
+                            style="color: #82B295;"
+                        >
+                            The ZFI Experience
+                        </span>
+
+                        <h2 class="zfi-learning-title mb-4">
+                            Flexible Learning.
+                            Practical Experience.
+                            Global Perspective.
+                        </h2>
+
+                        <p class="zfi-learning-description mb-0">
+                            Since welcoming its first cohort in Fall 2020,
+                            ZFI has brought together fellows from the United
+                            States and abroad. Coursework is primarily delivered
+                            online, complemented by selected in-person seminars
+                            and practical internship experiences.
+                        </p>
+
+                    </div>
+
+
+                    <div class="col-lg-6 offset-lg-1">
+
+                        <div class="row">
+
+                            <div class="col-md-6 mb-4">
+
+                                <div class="zfi-learning-card">
+
+                                    <h5>
+                                        Online Learning
+                                    </h5>
+
+                                    <p>
+                                        Accessible academic delivery designed
+                                        around the needs of working professionals.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="col-md-6 mb-4">
+
+                                <div class="zfi-learning-card">
+
+                                    <h5>
+                                        In-Person Seminars
+                                    </h5>
+
+                                    <p>
+                                        Selected opportunities for direct
+                                        academic engagement and collaboration.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="col-md-6 mb-4">
+
+                                <div class="zfi-learning-card">
+
+                                    <h5>
+                                        Practical Internships
+                                    </h5>
+
+                                    <p>
+                                        Professional experiences connecting
+                                        academic learning with practical work.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="col-md-6 mb-4">
+
+                                <div class="zfi-learning-card">
+
+                                    <h5>
+                                        Global Community
+                                    </h5>
+
+                                    <p>
+                                        Bringing together professionals and
+                                        fellows from diverse communities
+                                        around the world.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+{{-- =========================================================
+     AT A GLANCE
+========================================================= --}}
+
+<section class="zfi-section zfi-section-white">
+
+    <div class="container">
+
+        <div class="row">
+
+            <div class="col-lg-8 mx-auto text-center mb-5">
+
+                <span class="zfi-section-label">
+                    ZFI At a Glance
+                </span>
+
+                <h2 class="zfi-section-title">
+                    Education Designed for Meaningful Impact
+                </h2>
+
+                <p class="zfi-section-text">
+                    Our academic approach combines professional education,
+                    global perspectives, practical learning, and a strong
+                    commitment to advancing Muslim charitable leadership.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="row">
+
+            <div class="col-lg-3 col-md-6 mb-4">
+
+                <div class="zfi-fact-card">
+
+                    <span class="zfi-fact-value">
+                        2020
+                    </span>
+
+                    <strong>
+                        Founded
+                    </strong>
+
+                    <small>
+                        Established by Zakat Foundation of America
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-3 col-md-6 mb-4">
+
+                <div class="zfi-fact-card">
+
+                    <span
+                        class="zfi-fact-value"
+                        style="color: #82B295;"
+                    >
+                        ✓
+                    </span>
+
+                    <strong>
+                        Accredited
+                    </strong>
+
+                    <small>
+                        Indiana Board for Proprietary Education
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-3 col-md-6 mb-4">
+
+                <div class="zfi-fact-card">
+
+                    <span class="zfi-fact-value">
+                        Global
+                    </span>
+
+                    <strong>
+                        Learning Community
+                    </strong>
+
+                    <small>
+                        Fellows from the United States and abroad
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-3 col-md-6 mb-4">
+
+                <div class="zfi-fact-card">
+
+                    <span
+                        class="zfi-fact-value"
+                        style="color: #82B295;"
+                    >
+                        Hybrid
+                    </span>
+
+                    <strong>
+                        Learning Model
+                    </strong>
+
+                    <small>
+                        Online learning, seminars, and practical experience
+                    </small>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+{{-- =========================================================
+     FINAL COMMITMENT
+========================================================= --}}
+
+<section class="zfi-section zfi-section-light">
+
+    <div class="container">
+
+        <div class="row">
+
+            <div class="col-lg-10 mx-auto">
+
+                <div class="zfi-final-box">
+
+                    <span class="zfi-section-label">
+                        Our Commitment
+                    </span>
+
+                    <h2 class="zfi-section-title">
+                        Where Education Meets Purpose
+                    </h2>
+
+                    <p
+                        class="zfi-section-text mx-auto mb-4"
+                        style="max-width: 850px;"
+                    >
+                        Zakat Foundation Institute prepares thoughtful,
+                        capable, and professionally trained leaders who can
+                        strengthen Muslim charitable organizations and contribute
+                        meaningfully to the global humanitarian sector.
+                    </p>
+
+                    <p
+                        class="zfi-section-text mx-auto mb-0"
+                        style="max-width: 850px;"
+                    >
+                        Through education, professional development,
+                        collaboration, and applied learning, ZFI is helping
+                        build stronger institutions and professionals equipped
+                        to serve communities with knowledge, integrity,
+                        and lasting impact.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+@include('layouts.home.bot')
+@include('layouts.home.footer')
+@include('layouts.home.script')
 
 </body>

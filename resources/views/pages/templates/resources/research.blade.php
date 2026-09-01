@@ -1,931 +1,2136 @@
-r@include('layouts.home.head')
+@include('layouts.home.head')
+
 <title>Research & Publications | Zakat Foundation Institute</title>
+
+<style>
+
+    /* =========================================================
+       ZFI RESEARCH & PUBLICATIONS PAGE
+
+       Theme:
+       Primary   : #0C4A79
+       Secondary : #82B295
+       Accent    : #9C0E25
+    ========================================================== */
+
+    :root {
+        --zfi-primary: #0C4A79;
+        --zfi-secondary: #82B295;
+        --zfi-accent: #9C0E25;
+
+        --zfi-white: #ffffff;
+        --zfi-light: #f7f9fb;
+        --zfi-soft-green: #f5faf7;
+        --zfi-dark: #17222b;
+        --zfi-text: #66717c;
+        --zfi-border: #e6ebef;
+
+        --zfi-shadow:
+            0 15px 40px rgba(12, 74, 121, 0.07);
+    }
+
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+
+    body {
+        overflow-x: hidden;
+    }
+
+
+    /* =========================================================
+       PAGE HEADER
+    ========================================================== */
+
+    .zfi-page-header {
+        position: relative;
+
+        width: 100%;
+        height: 350px;
+        min-height: 350px;
+
+        display: flex;
+        align-items: center;
+
+        overflow: hidden;
+
+        background-image:
+            linear-gradient(
+                90deg,
+                rgba(12, 74, 121, 0.95) 0%,
+                rgba(12, 74, 121, 0.82) 48%,
+                rgba(12, 74, 121, 0.40) 100%
+            ),
+            url("{{ asset('templates/images/banners/Banner-9.jpg-scaled.jpeg') }}");
+
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+
+    .zfi-page-header::after {
+        content: "";
+
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+
+        height: 5px;
+
+        background: linear-gradient(
+            90deg,
+            var(--zfi-secondary),
+            var(--zfi-primary),
+            var(--zfi-accent)
+        );
+    }
+
+
+    .zfi-page-header .container {
+        position: relative;
+        z-index: 2;
+    }
+
+
+    .zfi-page-header-content {
+        max-width: 850px;
+    }
+
+
+    /* =========================================================
+       BREADCRUMB
+    ========================================================== */
+
+    .zfi-breadcrumb {
+        display: inline-flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 9px;
+
+        margin-bottom: 18px;
+        padding: 8px 16px;
+
+        color: var(--zfi-white);
+
+        background: rgba(255, 255, 255, 0.10);
+
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        border-radius: 30px;
+
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+
+        font-size: 12px;
+        font-weight: 500;
+    }
+
+
+    .zfi-breadcrumb a {
+        color: rgba(255, 255, 255, 0.90);
+
+        text-decoration: none;
+
+        transition: color 0.3s ease;
+    }
+
+
+    .zfi-breadcrumb a:hover {
+        color: var(--zfi-secondary);
+    }
+
+
+    .zfi-breadcrumb .separator {
+        color: var(--zfi-secondary);
+    }
+
+
+    /* =========================================================
+       HEADER CONTENT
+    ========================================================== */
+
+    .zfi-page-header h1 {
+        margin: 0 0 15px;
+
+        color: var(--zfi-white);
+
+        font-size: clamp(38px, 5vw, 58px);
+        font-weight: 700;
+        line-height: 1.1;
+    }
+
+
+    .zfi-page-header p {
+        max-width: 720px;
+
+        margin: 0;
+
+        color: rgba(255, 255, 255, 0.88);
+
+        font-size: 17px;
+        line-height: 1.7;
+    }
+
+
+    /* =========================================================
+       COMMON SECTION
+    ========================================================== */
+
+    .zfi-section {
+        padding: 85px 0;
+    }
+
+
+    .zfi-bg-white {
+        background: var(--zfi-white);
+    }
+
+
+    .zfi-bg-light {
+        background: var(--zfi-light);
+    }
+
+
+    .zfi-section-heading {
+        max-width: 820px;
+
+        margin: 0 auto 45px;
+
+        text-align: center;
+    }
+
+
+    .zfi-section-label {
+        display: inline-block;
+
+        margin-bottom: 13px;
+
+        color: var(--zfi-accent);
+
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 1.4px;
+        text-transform: uppercase;
+    }
+
+
+    .zfi-section-label::before {
+        content: "";
+
+        display: inline-block;
+
+        width: 28px;
+        height: 2px;
+
+        margin-right: 10px;
+
+        vertical-align: middle;
+
+        background: var(--zfi-secondary);
+    }
+
+
+    .zfi-section-title {
+        margin: 0 0 18px;
+
+        color: var(--zfi-primary);
+
+        font-size: clamp(30px, 4vw, 44px);
+        font-weight: 700;
+        line-height: 1.2;
+    }
+
+
+    .zfi-section-description {
+        margin: 0;
+
+        color: var(--zfi-text);
+
+        font-size: 15px;
+        line-height: 1.9;
+    }
+
+
+    /* =========================================================
+       BUTTONS
+    ========================================================== */
+
+    .zfi-button {
+        min-height: 44px;
+
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+
+        padding: 11px 18px;
+
+        border-radius: 8px;
+
+        font-size: 11px;
+        font-weight: 700;
+
+        text-decoration: none !important;
+
+        transition:
+            transform 0.3s ease,
+            color 0.3s ease,
+            background-color 0.3s ease,
+            border-color 0.3s ease;
+    }
+
+
+    .zfi-button:hover {
+        transform: translateY(-2px);
+    }
+
+
+    .zfi-button-primary {
+        color: var(--zfi-white) !important;
+        background: var(--zfi-primary);
+
+        border: 1px solid var(--zfi-primary);
+    }
+
+
+    .zfi-button-primary:hover {
+        color: var(--zfi-white) !important;
+        background: var(--zfi-accent);
+
+        border-color: var(--zfi-accent);
+    }
+
+
+    .zfi-button-outline {
+        color: var(--zfi-primary) !important;
+        background: var(--zfi-white);
+
+        border: 1px solid var(--zfi-primary);
+    }
+
+
+    .zfi-button-outline:hover {
+        color: var(--zfi-white) !important;
+        background: var(--zfi-primary);
+    }
+
+
+    /* =========================================================
+       RESEARCH INTRODUCTION
+    ========================================================== */
+
+    .zfi-research-intro {
+        max-width: 850px;
+
+        margin: 0 auto;
+
+        text-align: center;
+    }
+
+
+    .zfi-research-intro p {
+        margin: 0;
+
+        color: var(--zfi-text);
+
+        font-size: 16px;
+        line-height: 1.9;
+    }
+
+
+    /* =========================================================
+       FEATURED JOURNAL
+    ========================================================== */
+
+    .zfi-journal-card {
+        position: relative;
+
+        overflow: hidden;
+
+        background: var(--zfi-white);
+
+        border: 1px solid var(--zfi-border);
+        border-radius: 22px;
+
+        box-shadow: var(--zfi-shadow);
+    }
+
+
+    /* =========================================================
+       JOURNAL COVER
+    ========================================================== */
+
+    .zfi-journal-cover {
+        position: relative;
+
+        width: 100%;
+        height: 100%;
+        min-height: 500px;
+
+        overflow: hidden;
+
+        background: var(--zfi-light);
+    }
+
+
+    .zfi-journal-cover::after {
+        content: "";
+
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+
+        height: 5px;
+
+        background: linear-gradient(
+            90deg,
+            var(--zfi-primary),
+            var(--zfi-secondary),
+            var(--zfi-accent)
+        );
+    }
+
+
+    .zfi-journal-cover img {
+        width: 100%;
+        height: 100%;
+        min-height: 500px;
+
+        display: block;
+
+        object-fit: cover;
+        object-position: center;
+
+        transition: transform 0.5s ease;
+    }
+
+
+    .zfi-journal-card:hover .zfi-journal-cover img {
+        transform: scale(1.025);
+    }
+
+
+    .zfi-journal-badge {
+        position: absolute;
+
+        left: 22px;
+        bottom: 23px;
+        z-index: 3;
+
+        padding: 8px 14px;
+
+        color: var(--zfi-white);
+        background: var(--zfi-accent);
+
+        border-radius: 30px;
+
+        font-size: 9px;
+        font-weight: 700;
+        letter-spacing: 0.8px;
+        text-transform: uppercase;
+    }
+
+
+    /* =========================================================
+       JOURNAL CONTENT
+    ========================================================== */
+
+    .zfi-journal-content {
+        height: 100%;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+
+        padding: 42px 38px;
+    }
+
+
+    .zfi-journal-content h3 {
+        margin: 0 0 17px;
+
+        color: var(--zfi-primary);
+
+        font-size: clamp(27px, 3vw, 36px);
+        font-weight: 700;
+        line-height: 1.3;
+    }
+
+
+    .zfi-journal-lead {
+        margin-bottom: 17px;
+        padding-left: 16px;
+
+        color: var(--zfi-dark);
+
+        border-left: 4px solid var(--zfi-secondary);
+
+        font-size: 15px;
+        font-weight: 500;
+        line-height: 1.75;
+    }
+
+
+    .zfi-journal-description {
+        margin-bottom: 0;
+
+        color: var(--zfi-text);
+
+        font-size: 13px;
+        line-height: 1.85;
+    }
+
+
+    /* =========================================================
+       JOURNAL META
+    ========================================================== */
+
+    .zfi-journal-meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 9px;
+
+        margin: 23px 0;
+    }
+
+
+    .zfi-journal-meta-item {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+
+        padding: 8px 12px;
+
+        color: var(--zfi-primary);
+        background: var(--zfi-light);
+
+        border: 1px solid var(--zfi-border);
+        border-radius: 30px;
+
+        font-size: 10px;
+        font-weight: 600;
+    }
+
+
+    .zfi-journal-meta-item i {
+        color: var(--zfi-secondary);
+    }
+
+
+    /* =========================================================
+       JOURNAL ISSUES
+    ========================================================== */
+
+    .zfi-journal-issues {
+        margin-top: 2px;
+    }
+
+
+    .zfi-journal-issue {
+        position: relative;
+
+        height: 100%;
+
+        display: block;
+
+        padding: 17px 42px 17px 17px;
+
+        color: inherit;
+        background: var(--zfi-white);
+
+        border: 1px solid var(--zfi-border);
+        border-radius: 11px;
+
+        text-decoration: none !important;
+
+        transition:
+            transform 0.3s ease,
+            border-color 0.3s ease,
+            box-shadow 0.3s ease;
+    }
+
+
+    .zfi-journal-issue:hover {
+        transform: translateY(-3px);
+
+        border-color: rgba(130, 178, 149, 0.65);
+
+        box-shadow: 0 12px 28px rgba(12, 74, 121, 0.07);
+    }
+
+
+    .zfi-journal-issue span {
+        display: block;
+
+        margin-bottom: 5px;
+
+        color: var(--zfi-accent);
+
+        font-size: 9px;
+        font-weight: 700;
+        letter-spacing: 0.8px;
+        text-transform: uppercase;
+    }
+
+
+    .zfi-journal-issue strong {
+        display: block;
+
+        color: var(--zfi-primary);
+
+        font-size: 12px;
+        font-weight: 700;
+    }
+
+
+    .zfi-journal-issue i {
+        position: absolute;
+        top: 50%;
+        right: 17px;
+
+        color: var(--zfi-secondary);
+
+        font-size: 11px;
+
+        transform: translateY(-50%);
+    }
+
+
+    /* =========================================================
+       JOURNAL CONTRIBUTOR
+    ========================================================== */
+
+    .zfi-journal-contributor {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+
+        margin-top: 25px;
+        padding-top: 22px;
+
+        border-top: 1px solid var(--zfi-border);
+    }
+
+
+    .zfi-journal-contributor img {
+        width: 70px;
+        height: 70px;
+
+        flex-shrink: 0;
+
+        object-fit: cover;
+
+        border: 3px solid var(--zfi-light);
+        border-radius: 50%;
+
+        box-shadow: 0 8px 20px rgba(12, 74, 121, 0.10);
+    }
+
+
+    .zfi-journal-contributor-label {
+        display: block;
+
+        margin-bottom: 3px;
+
+        color: var(--zfi-accent);
+
+        font-size: 9px;
+        font-weight: 700;
+        letter-spacing: 0.8px;
+        text-transform: uppercase;
+    }
+
+
+    .zfi-journal-contributor strong {
+        display: block;
+
+        margin-bottom: 3px;
+
+        color: var(--zfi-primary);
+
+        font-size: 14px;
+        font-weight: 700;
+    }
+
+
+    .zfi-journal-contributor p {
+        margin: 0;
+
+        color: var(--zfi-text);
+
+        font-size: 11px;
+    }
+
+
+    /* =========================================================
+       PUBLICATION GRID
+
+       DESKTOP = 3
+       TABLET  = 2
+       MOBILE  = 1
+    ========================================================== */
+
+    .zfi-publication-column {
+        display: flex;
+    }
+
+
+    .zfi-publication-card {
+        position: relative;
+
+        width: 100%;
+        height: 100%;
+
+        display: flex;
+        flex-direction: column;
+
+        overflow: hidden;
+
+        background: var(--zfi-white);
+
+        border: 1px solid var(--zfi-border);
+        border-radius: 17px;
+
+        box-shadow: 0 10px 30px rgba(12, 74, 121, 0.05);
+
+        transition:
+            transform 0.3s ease,
+            box-shadow 0.3s ease,
+            border-color 0.3s ease;
+    }
+
+
+    .zfi-publication-card:hover {
+        transform: translateY(-6px);
+
+        border-color: rgba(130, 178, 149, 0.65);
+
+        box-shadow: 0 20px 40px rgba(12, 74, 121, 0.10);
+    }
+
+
+    /* =========================================================
+       PUBLICATION IMAGE
+    ========================================================== */
+
+    .zfi-publication-image {
+        position: relative;
+
+        width: 100%;
+        height: 190px;
+
+        flex-shrink: 0;
+
+        overflow: hidden;
+
+        background: #edf3f5;
+    }
+
+
+    .zfi-publication-image::after {
+        content: "";
+
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+
+        height: 4px;
+
+        background: linear-gradient(
+            90deg,
+            var(--zfi-primary),
+            var(--zfi-secondary),
+            var(--zfi-accent)
+        );
+    }
+
+
+    .zfi-publication-image img {
+        width: 100%;
+        height: 100%;
+
+        display: block;
+
+        object-fit: cover;
+
+        transition: transform 0.5s ease;
+    }
+
+
+    .zfi-publication-card:hover .zfi-publication-image img {
+        transform: scale(1.04);
+    }
+
+
+    .zfi-publication-year {
+        position: absolute;
+
+        top: 14px;
+        right: 14px;
+        z-index: 3;
+
+        padding: 7px 11px;
+
+        color: var(--zfi-white);
+        background: var(--zfi-accent);
+
+        border-radius: 30px;
+
+        font-size: 9px;
+        font-weight: 700;
+    }
+
+
+    /* =========================================================
+       PUBLICATION CONTENT
+    ========================================================== */
+
+    .zfi-publication-content {
+        display: flex;
+        flex-direction: column;
+
+        flex: 1;
+
+        padding: 24px 22px;
+    }
+
+
+    .zfi-publication-authors {
+        display: block;
+
+        margin-bottom: 9px;
+
+        color: var(--zfi-accent);
+
+        font-size: 9px;
+        font-weight: 700;
+        line-height: 1.5;
+        letter-spacing: 0.2px;
+    }
+
+
+    .zfi-publication-content h3 {
+        margin: 0 0 11px;
+
+        color: var(--zfi-primary);
+
+        font-size: 18px;
+        font-weight: 700;
+        line-height: 1.45;
+    }
+
+
+    .zfi-publication-content p {
+        margin: 0 0 20px;
+
+        color: var(--zfi-text);
+
+        font-size: 12px;
+        line-height: 1.75;
+    }
+
+
+    .zfi-publication-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+
+        width: fit-content;
+
+        margin-top: auto;
+
+        color: var(--zfi-primary) !important;
+
+        font-size: 11px;
+        font-weight: 700;
+
+        text-decoration: none !important;
+
+        transition:
+            color 0.3s ease,
+            transform 0.3s ease;
+    }
+
+
+    .zfi-publication-link i {
+        color: var(--zfi-secondary);
+    }
+
+
+    .zfi-publication-link:hover {
+        color: var(--zfi-accent) !important;
+
+        transform: translateX(3px);
+    }
+
+
+    /* =========================================================
+       FINAL CTA
+    ========================================================== */
+
+    .zfi-final-section {
+        padding: 65px 0 90px;
+
+        background: var(--zfi-white);
+    }
+
+
+    .zfi-final-box {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 30px;
+
+        padding: 38px 40px;
+
+        background: var(--zfi-light);
+
+        border: 1px solid var(--zfi-border);
+        border-radius: 19px;
+    }
+
+
+    .zfi-final-box h2 {
+        margin: 0 0 8px;
+
+        color: var(--zfi-primary);
+
+        font-size: clamp(25px, 3vw, 34px);
+        font-weight: 700;
+    }
+
+
+    .zfi-final-box p {
+        max-width: 680px;
+
+        margin: 0;
+
+        color: var(--zfi-text);
+
+        font-size: 14px;
+        line-height: 1.75;
+    }
+
+
+    .zfi-final-box .zfi-button {
+        flex-shrink: 0;
+    }
+
+
+    /* =========================================================
+       RESPONSIVE
+    ========================================================== */
+
+    @media (max-width: 1199.98px) {
+
+        .zfi-journal-cover,
+        .zfi-journal-cover img {
+            min-height: 470px;
+        }
+
+
+        .zfi-journal-content {
+            padding: 35px 30px;
+        }
+
+
+        .zfi-publication-image {
+            height: 180px;
+        }
+
+    }
+
+
+    @media (max-width: 991.98px) {
+
+        .zfi-section {
+            padding: 70px 0;
+        }
+
+
+        .zfi-journal-cover,
+        .zfi-journal-cover img {
+            height: 470px;
+            min-height: 470px;
+        }
+
+
+        .zfi-journal-content {
+            padding: 35px 30px;
+        }
+
+
+        .zfi-publication-image {
+            height: 220px;
+        }
+
+
+        .zfi-final-box {
+            align-items: flex-start;
+            flex-direction: column;
+        }
+
+    }
+
+
+    @media (max-width: 767.98px) {
+
+        .zfi-page-header {
+            width: 100%;
+            height: 350px;
+            min-height: 350px;
+        }
+
+
+        .zfi-page-header h1 {
+            font-size: 39px;
+        }
+
+
+        .zfi-page-header p {
+            font-size: 15px;
+        }
+
+
+        .zfi-section {
+            padding: 60px 0;
+        }
+
+
+        .zfi-section-heading {
+            margin-bottom: 35px;
+        }
+
+
+        .zfi-journal-cover,
+        .zfi-journal-cover img {
+            height: 420px;
+            min-height: 420px;
+        }
+
+
+        .zfi-journal-content {
+            padding: 30px 24px;
+        }
+
+
+        .zfi-publication-image {
+            height: 250px;
+        }
+
+
+        .zfi-final-section {
+            padding: 55px 0 70px;
+        }
+
+
+        .zfi-final-box {
+            padding: 30px 25px;
+        }
+
+
+        .zfi-final-box .zfi-button {
+            width: 100%;
+        }
+
+    }
+
+
+    @media (max-width: 575.98px) {
+
+        .zfi-page-header {
+            height: 350px;
+            min-height: 350px;
+        }
+
+
+        .zfi-page-header h1 {
+            font-size: 34px;
+        }
+
+
+        .zfi-breadcrumb {
+            font-size: 10px;
+        }
+
+
+        .zfi-section-title {
+            font-size: 29px;
+        }
+
+
+        .zfi-journal-card,
+        .zfi-publication-card {
+            border-radius: 14px;
+        }
+
+
+        .zfi-journal-cover,
+        .zfi-journal-cover img {
+            height: 360px;
+            min-height: 360px;
+        }
+
+
+        .zfi-journal-content {
+            padding: 27px 20px;
+        }
+
+
+        .zfi-journal-content h3 {
+            font-size: 27px;
+        }
+
+
+        .zfi-journal-issues .col-sm-6 + .col-sm-6 {
+            margin-top: 12px;
+        }
+
+
+        .zfi-journal-contributor {
+            align-items: flex-start;
+        }
+
+
+        .zfi-journal-contributor img {
+            width: 60px;
+            height: 60px;
+        }
+
+
+        .zfi-publication-image {
+            height: 220px;
+        }
+
+    }
+
+</style>
+
 
 <body>
 
-    @include('layouts.home.header')
-    @include('layouts.home.preloader')
+@include('layouts.home.header')
+@include('layouts.home.preloader')
 
-    <main>
-        <!-- =====================================================
-             PAGE HEADER
-        ====================================================== -->
-        <section class="zfi-research-hero" aria-labelledby="research-page-title">
-            <div class="zfi-research-hero__pattern" aria-hidden="true"></div>
 
-            <div class="container">
-                <nav class="zfi-research-breadcrumb" aria-label="Breadcrumb">
-                    <a href="{{ url('/') }}">Home</a>
-                    <i class="fa fa-chevron-right" aria-hidden="true"></i>
-                    <span aria-current="page">Research &amp; Publications</span>
+<main>
+
+    {{-- =========================================================
+         PAGE HEADER
+    ========================================================== --}}
+
+    <section
+        class="zfi-page-header"
+        aria-labelledby="research-page-title"
+    >
+
+        <div class="container">
+
+            <div class="zfi-page-header-content">
+
+
+                {{-- BREADCRUMB --}}
+
+                <nav
+                    class="zfi-breadcrumb"
+                    aria-label="Breadcrumb"
+                >
+
+                    <a href="{{ url('/') }}">
+                        Home
+                    </a>
+
+                    <span class="separator">
+                        /
+                    </span>
+
+                    <strong>
+                        Research & Publications
+                    </strong>
+
                 </nav>
 
-                <div class="zfi-research-hero__content">
-                    <span class="zfi-research-eyebrow zfi-research-eyebrow--light">
-                        Knowledge for Social Impact
-                    </span>
-                    <h1 id="research-page-title">Research &amp; Publications</h1>
-                    <p>
-                        Explore ZFI-sponsored journals and research authored by our team
-                        across humanitarianism, philanthropy, governance, education,
-                        nonprofit leadership, and public affairs.
-                    </p>
-                    <a href="#published-journals" class="zfi-research-hero__button">
-                        Explore Our Research
-                        <i class="fa fa-arrow-down" aria-hidden="true"></i>
-                    </a>
-                </div>
+
+
+                <h1 id="research-page-title">
+                    Research & Publications
+                </h1>
+
+
+                <p>
+                    Explore ZFI-sponsored journals and research authored
+                    by our team across humanitarianism, philanthropy,
+                    governance, education, nonprofit leadership,
+                    migration, and public affairs.
+                </p>
+
             </div>
-        </section>
 
-        <!-- =====================================================
-             INTRODUCTION
-        ====================================================== -->
-        <section class="zfi-research-intro">
-            <div class="container">
-                <header class="zfi-research-heading">
-                    <span class="zfi-research-eyebrow">Research at ZFI</span>
-                    <h2>Scholarship That Informs Humanitarian Practice</h2>
-                    <p>
-                        ZFI supports open academic dialogue and interdisciplinary research
-                        that helps scholars, practitioners, civil-society leaders, and
-                        humanitarian organizations respond to complex global challenges.
-                    </p>
-                </header>
+        </div>
 
-                <div class="zfi-research-strengths" aria-label="Research strengths">
-                    <div><i class="fa fa-book" aria-hidden="true"></i><span>Peer-Reviewed Scholarship</span></div>
-                    <div><i class="fa fa-unlock-alt" aria-hidden="true"></i><span>Open Access</span></div>
-                    <div><i class="fa fa-university" aria-hidden="true"></i><span>Academic Collaboration</span></div>
-                    <div><i class="fa fa-globe" aria-hidden="true"></i><span>Global Relevance</span></div>
-                </div>
+    </section>
+
+
+
+    {{-- =========================================================
+         RESEARCH INTRODUCTION
+    ========================================================== --}}
+
+    <section class="zfi-section zfi-bg-white">
+
+        <div class="container">
+
+            <div class="zfi-research-intro">
+
+                <span class="zfi-section-label">
+                    Research at ZFI
+                </span>
+
+
+                <h2 class="zfi-section-title">
+                    Scholarship That Informs Humanitarian Practice
+                </h2>
+
+
+                <p>
+                    ZFI supports open academic dialogue and
+                    interdisciplinary research that helps scholars,
+                    practitioners, civil-society leaders, and
+                    humanitarian organizations better understand
+                    and respond to complex global challenges.
+                </p>
+
             </div>
-        </section>
 
-        <!-- =====================================================
-             PUBLISHED JOURNAL
-        ====================================================== -->
-        <section class="zfi-journal-section" id="published-journals">
-            <div class="container">
-                <header class="zfi-journal-section__heading">
-                    <span class="zfi-research-eyebrow">Our Published Journal</span>
-                    <h2>Muslim Humanitarianism Review</h2>
-                    <p>
-                        An open-access platform advancing research and dialogue in
-                        Muslim humanitarianism and related fields.
-                    </p>
-                </header>
+        </div>
 
-                <article class="zfi-journal-feature">
-                    <div class="zfi-journal-feature__cover">
-                        <img
-                            src="https://www.zfinstitutes.com/wp-content/uploads/2026/08/Muslim-Humanitarianism-Review.png"
-                            alt="Muslim Humanitarianism Review journal cover"
-                        >
-                        <span>Open Access Journal</span>
-                    </div>
+    </section>
 
-                    <div class="zfi-journal-feature__content">
-                        <span class="zfi-research-eyebrow">Published Twice Annually</span>
-                        <h3>Muslim Humanitarianism Review (MHR)</h3>
-                        <p class="zfi-journal-feature__lead">
-                            MHR fosters scholarly dialogue and advances research in humanitarian
-                            affairs, philanthropy, civil society, public affairs, and Muslim
-                            humanitarianism.
-                        </p>
-                        <p>
-                            The peer-reviewed journal is published in September and March and is
-                            sponsored by Zakat Foundation Institute. Editorial operations bring
-                            together ZFI and the Muslim Philanthropy Initiative at the Indiana
-                            University Lilly Family School of Philanthropy, with publication by
-                            Indiana University Press.
-                        </p>
 
-                        <div class="zfi-journal-meta">
-                            <div><i class="fa fa-check-circle" aria-hidden="true"></i><span>Peer Reviewed</span></div>
-                            <div><i class="fa fa-calendar" aria-hidden="true"></i><span>March &amp; September</span></div>
-                            <div><i class="fa fa-unlock" aria-hidden="true"></i><span>Open Access</span></div>
+
+    {{-- =========================================================
+         FEATURED JOURNAL
+    ========================================================== --}}
+
+    <section
+        class="zfi-section zfi-bg-light"
+        id="published-journals"
+    >
+
+        <div class="container">
+
+
+            {{-- SECTION HEADING --}}
+
+            <div class="zfi-section-heading">
+
+                <span class="zfi-section-label">
+                    Our Published Journal
+                </span>
+
+
+                <h2 class="zfi-section-title">
+                    Muslim Humanitarianism Review
+                </h2>
+
+
+                <p class="zfi-section-description">
+                    An open-access platform advancing scholarly
+                    research and dialogue in Muslim humanitarianism,
+                    philanthropy, civil society, public affairs,
+                    and related fields.
+                </p>
+
+            </div>
+
+
+
+            {{-- =================================================
+                 JOURNAL FEATURE CARD
+            ================================================== --}}
+
+            <article class="zfi-journal-card">
+
+                <div class="row no-gutters align-items-stretch">
+
+
+                    {{-- =========================================
+                         JOURNAL COVER
+                    ========================================== --}}
+
+                    <div class="col-lg-5">
+
+                        <div class="zfi-journal-cover">
+
+                            <img
+                                src="https://www.zfinstitutes.com/wp-content/uploads/2026/08/Muslim-Humanitarianism-Review.png"
+                                alt="Muslim Humanitarianism Review journal cover"
+                                loading="lazy"
+                            >
+
+
+                            <span class="zfi-journal-badge">
+                                Open Access Journal
+                            </span>
+
                         </div>
 
-                        <div class="zfi-journal-issues">
-                            <a
-                                href="https://scholarworks.iu.edu/iupjournals/index.php/mhr/issue/view/204"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-                                <span>Journal Issue</span>
-                                <strong>Explore Issue 204</strong>
-                                <i class="fa fa-arrow-right" aria-hidden="true"></i>
-                            </a>
-
-                            <a
-                                href="https://scholarworks.iu.edu/iupjournals/index.php/mhr/issue/view/212"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-                                <span>Featured Issue</span>
-                                <strong>Explore Issue 212</strong>
-                                <i class="fa fa-arrow-right" aria-hidden="true"></i>
-                            </a>
-                        </div>
                     </div>
 
-                    <aside class="zfi-journal-editor">
-                        <img
-                            src="https://www.zfinstitutes.com/wp-content/uploads/2026/06/Amjad-Mohamed-Saleem.png"
-                            alt="Amjad Mohamed-Saleem"
-                            loading="lazy"
-                        >
-                        <span>Journal Contributor</span>
-                        <strong>Amjad Mohamed-Saleem</strong>
-                        <p>Muslim Humanitarianism Review</p>
-                    </aside>
-                </article>
+
+
+                    {{-- =========================================
+                         JOURNAL CONTENT
+                    ========================================== --}}
+
+                    <div class="col-lg-7">
+
+                        <div class="zfi-journal-content">
+
+                            <span class="zfi-section-label">
+                                Published Twice Annually
+                            </span>
+
+
+                            <h3>
+                                Muslim Humanitarianism Review (MHR)
+                            </h3>
+
+
+                            <div class="zfi-journal-lead">
+                                MHR fosters scholarly dialogue and
+                                advances research in humanitarian
+                                affairs, philanthropy, civil society,
+                                public affairs, and Muslim humanitarianism.
+                            </div>
+
+
+                            <p class="zfi-journal-description">
+                                The peer-reviewed journal is published
+                                in September and March and is sponsored
+                                by Zakat Foundation Institute. Editorial
+                                operations bring together ZFI and the
+                                Muslim Philanthropy Initiative at the
+                                Indiana University Lilly Family School
+                                of Philanthropy, with publication by
+                                Indiana University Press.
+                            </p>
+
+
+
+                            {{-- =====================================
+                                 JOURNAL META
+                            ====================================== --}}
+
+                            <div class="zfi-journal-meta">
+
+                                <div class="zfi-journal-meta-item">
+
+                                    <i
+                                        class="fa fa-check-circle"
+                                        aria-hidden="true"
+                                    ></i>
+
+                                    Peer Reviewed
+
+                                </div>
+
+
+                                <div class="zfi-journal-meta-item">
+
+                                    <i
+                                        class="fa fa-calendar"
+                                        aria-hidden="true"
+                                    ></i>
+
+                                    March & September
+
+                                </div>
+
+
+                                <div class="zfi-journal-meta-item">
+
+                                    <i
+                                        class="fa fa-unlock"
+                                        aria-hidden="true"
+                                    ></i>
+
+                                    Open Access
+
+                                </div>
+
+                            </div>
+
+
+
+                            {{-- =====================================
+                                 JOURNAL ISSUES
+                            ====================================== --}}
+
+                            <div class="zfi-journal-issues">
+
+                                <div class="row">
+
+
+                                    <div class="col-sm-6">
+
+                                        <a
+                                            href="https://scholarworks.iu.edu/iupjournals/index.php/mhr/issue/view/204"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            class="zfi-journal-issue"
+                                        >
+
+                                            <span>
+                                                Journal Issue
+                                            </span>
+
+                                            <strong>
+                                                Explore Issue 204
+                                            </strong>
+
+                                            <i
+                                                class="fa fa-arrow-right"
+                                                aria-hidden="true"
+                                            ></i>
+
+                                        </a>
+
+                                    </div>
+
+
+                                    <div class="col-sm-6">
+
+                                        <a
+                                            href="https://scholarworks.iu.edu/iupjournals/index.php/mhr/issue/view/212"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            class="zfi-journal-issue"
+                                        >
+
+                                            <span>
+                                                Featured Issue
+                                            </span>
+
+                                            <strong>
+                                                Explore Issue 212
+                                            </strong>
+
+                                            <i
+                                                class="fa fa-arrow-right"
+                                                aria-hidden="true"
+                                            ></i>
+
+                                        </a>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+
+                            {{-- =====================================
+                                 JOURNAL CONTRIBUTOR
+                            ====================================== --}}
+
+                            <div class="zfi-journal-contributor">
+
+                                <img
+                                    src="https://www.zfinstitutes.com/wp-content/uploads/2026/06/Amjad-Mohamed-Saleem.png"
+                                    alt="Amjad Mohamed-Saleem"
+                                    loading="lazy"
+                                >
+
+
+                                <div>
+
+                                    <span class="zfi-journal-contributor-label">
+                                        Journal Contributor
+                                    </span>
+
+
+                                    <strong>
+                                        Amjad Mohamed-Saleem
+                                    </strong>
+
+
+                                    <p>
+                                        Muslim Humanitarianism Review
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+
+    {{-- =========================================================
+         TEAM PUBLICATIONS
+    ========================================================== --}}
+
+    <section class="zfi-section zfi-bg-white">
+
+        <div class="container">
+
+
+            {{-- SECTION HEADING --}}
+
+            <div class="zfi-section-heading">
+
+                <span class="zfi-section-label">
+                    Selected Scholarship
+                </span>
+
+
+                <h2 class="zfi-section-title">
+                    Publications Co-Authored by ZFI Team Members
+                </h2>
+
+
+                <p class="zfi-section-description">
+                    Selected research spanning public administration,
+                    education, political participation, nonprofit
+                    leadership, governance, migration, and
+                    organizational development.
+                </p>
+
             </div>
-        </section>
 
-        <!-- =====================================================
-             TEAM PUBLICATIONS
-        ====================================================== -->
-        <section class="zfi-publications-section">
-            <div class="container">
-                <header class="zfi-publications-heading">
-                    <span class="zfi-research-eyebrow">Selected Scholarship</span>
-                    <h2>Publications Co-Authored by ZFI Team Members</h2>
-                    <p>
-                        Research spanning governance, education, political participation,
-                        nonprofit leadership, public administration, and migration.
-                    </p>
-                </header>
 
-                <div class="zfi-publications-grid">
-                    <!-- Publication 01 -->
+
+            {{-- =================================================
+                 PUBLICATION GRID
+            ================================================== --}}
+
+            <div class="row">
+
+
+                {{-- =====================================================
+                     PUBLICATION 01
+                ====================================================== --}}
+
+                <div
+                    class="
+                        col-xl-4
+                        col-lg-4
+                        col-md-6
+                        col-12
+                        mb-4
+                        zfi-publication-column
+                    "
+                >
+
                     <article class="zfi-publication-card">
-                        <div class="zfi-publication-card__image">
-                            <span>2020</span>
+
+
+                        <div class="zfi-publication-image">
+
                             <img
                                 src="https://www.zfinstitutes.com/wp-content/uploads/2026/06/images-6.jpg"
                                 alt="Public administration and ICT research publication"
                                 loading="lazy"
                             >
+
+
+                            <span class="zfi-publication-year">
+                                2020
+                            </span>
+
                         </div>
-                        <div class="zfi-publication-card__content">
-                            <span class="zfi-publication-card__authors">Ataee, M. A., &amp; Farhat, Z. (2020)</span>
-                            <h3>Role of ICT in Improving Efficiency of Public Administration</h3>
+
+
+                        <div class="zfi-publication-content">
+
+                            <span class="zfi-publication-authors">
+                                Ataee, M. A., & Farhat, Z. (2020)
+                            </span>
+
+
+                            <h3>
+                                Role of ICT in Improving Efficiency
+                                of Public Administration
+                            </h3>
+
+
                             <p>
-                                A case study of Herat Province, Afghanistan. Journal of Foreign
+                                A case study of Herat Province,
+                                Afghanistan. Journal of Foreign
                                 Languages, 8(1), 52–64.
                             </p>
-                            <a href="https://jflcc.com/vol-8-no-1-june-2020-abstract-6-jflcc" target="_blank" rel="noopener noreferrer">
-                                Read Publication <i class="fa fa-arrow-right" aria-hidden="true"></i>
+
+
+                            <a
+                                href="https://jflcc.com/vol-8-no-1-june-2020-abstract-6-jflcc"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="zfi-publication-link"
+                            >
+
+                                Read Publication
+
+                                <i
+                                    class="fa fa-arrow-right"
+                                    aria-hidden="true"
+                                ></i>
+
                             </a>
+
                         </div>
+
                     </article>
 
-                    <!-- Publication 02 -->
+                </div>
+
+
+
+                {{-- =====================================================
+                     PUBLICATION 02
+                ====================================================== --}}
+
+                <div
+                    class="
+                        col-xl-4
+                        col-lg-4
+                        col-md-6
+                        col-12
+                        mb-4
+                        zfi-publication-column
+                    "
+                >
+
                     <article class="zfi-publication-card">
-                        <div class="zfi-publication-card__image">
-                            <span>2019</span>
+
+
+                        <div class="zfi-publication-image">
+
                             <img
                                 src="https://www.zfinstitutes.com/wp-content/uploads/2026/06/images-5.jpg"
                                 alt="Education access and residential segregation research publication"
                                 loading="lazy"
                             >
+
+
+                            <span class="zfi-publication-year">
+                                2019
+                            </span>
+
                         </div>
-                        <div class="zfi-publication-card__content">
-                            <span class="zfi-publication-card__authors">Farhat, Z., &amp; Farhat, Z. (2019)</span>
-                            <h3>Accessing Education Among Muslims in India</h3>
+
+
+                        <div class="zfi-publication-content">
+
+                            <span class="zfi-publication-authors">
+                                Farhat, Z., & Farhat, Z. (2019)
+                            </span>
+
+
+                            <h3>
+                                Accessing Education Among Muslims in India
+                            </h3>
+
+
                             <p>
-                                Residential Segregation in Urban Landscape. Think India Journal,
+                                Residential Segregation in Urban
+                                Landscape. Think India Journal,
                                 22(12), 366–377.
                             </p>
-                            <a href="https://thinkindiaquarterly.org/index.php/think-india/article/view/20121" target="_blank" rel="noopener noreferrer">
-                                Read Publication <i class="fa fa-arrow-right" aria-hidden="true"></i>
+
+
+                            <a
+                                href="https://thinkindiaquarterly.org/index.php/think-india/article/view/20121"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="zfi-publication-link"
+                            >
+
+                                Read Publication
+
+                                <i
+                                    class="fa fa-arrow-right"
+                                    aria-hidden="true"
+                                ></i>
+
                             </a>
+
                         </div>
+
                     </article>
 
-                    <!-- Publication 03 -->
+                </div>
+
+
+
+                {{-- =====================================================
+                     PUBLICATION 03
+                ====================================================== --}}
+
+                <div
+                    class="
+                        col-xl-4
+                        col-lg-4
+                        col-md-6
+                        col-12
+                        mb-4
+                        zfi-publication-column
+                    "
+                >
+
                     <article class="zfi-publication-card">
-                        <div class="zfi-publication-card__image">
-                            <span>2019</span>
+
+
+                        <div class="zfi-publication-image">
+
                             <img
                                 src="https://www.zfinstitutes.com/wp-content/uploads/2026/06/online-research-publication.jpg"
                                 alt="Political participation and gender-gap research publication"
                                 loading="lazy"
                             >
+
+
+                            <span class="zfi-publication-year">
+                                2019
+                            </span>
+
                         </div>
-                        <div class="zfi-publication-card__content">
-                            <span class="zfi-publication-card__authors">Farhat, Z. (2019)</span>
-                            <h3>The Gender Gap in Political Participation</h3>
+
+
+                        <div class="zfi-publication-content">
+
+                            <span class="zfi-publication-authors">
+                                Farhat, Z. (2019)
+                            </span>
+
+
+                            <h3>
+                                The Gender Gap in Political Participation
+                            </h3>
+
+
                             <p>
-                                The Gender Gap in Political Participation in Nagaland Politics:
-                                A Question of “Mind-Set”.
+                                The Gender Gap in Political Participation
+                                in Nagaland Politics: A Question of
+                                “Mind-Set”.
                             </p>
-                            <a href="https://www.researchgate.net/publication/367559625_The_Gender_Gap_in_the_Political_Participation_in_Nagaland_Politics_A_question_of_Mind-Set" target="_blank" rel="noopener noreferrer">
-                                Read Publication <i class="fa fa-arrow-right" aria-hidden="true"></i>
+
+
+                            <a
+                                href="https://www.researchgate.net/publication/367559625_The_Gender_Gap_in_the_Political_Participation_in_Nagaland_Politics_A_question_of_Mind-Set"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="zfi-publication-link"
+                            >
+
+                                Read Publication
+
+                                <i
+                                    class="fa fa-arrow-right"
+                                    aria-hidden="true"
+                                ></i>
+
                             </a>
+
                         </div>
+
                     </article>
 
-                    <!-- Publication 04 -->
+                </div>
+
+
+
+                {{-- =====================================================
+                     PUBLICATION 04
+                ====================================================== --}}
+
+                <div
+                    class="
+                        col-xl-4
+                        col-lg-4
+                        col-md-6
+                        col-12
+                        mb-4
+                        zfi-publication-column
+                    "
+                >
+
                     <article class="zfi-publication-card">
-                        <div class="zfi-publication-card__image">
-                            <span>2016</span>
+
+
+                        <div class="zfi-publication-image">
+
                             <img
                                 src="https://www.zfinstitutes.com/wp-content/uploads/2026/06/Best-Online-Journals-for-Research-Publication-in-2025-Free-Paid-Options.jpg"
                                 alt="Quality education in urban Rajasthan research publication"
                                 loading="lazy"
                             >
+
+
+                            <span class="zfi-publication-year">
+                                2016
+                            </span>
+
                         </div>
-                        <div class="zfi-publication-card__content">
-                            <span class="zfi-publication-card__authors">Farhat, Z., &amp; Sole, N. A. (2016)</span>
-                            <h3>Quality Education in Urban Areas</h3>
+
+
+                        <div class="zfi-publication-content">
+
+                            <span class="zfi-publication-authors">
+                                Farhat, Z., & Sole, N. A. (2016)
+                            </span>
+
+
+                            <h3>
+                                Quality Education in Urban Areas
+                            </h3>
+
+
                             <p>
-                                The Status of Rajasthan. International Journal of Research in
-                                Social Sciences, 6(6), 104–119.
+                                The Status of Rajasthan.
+                                International Journal of Research
+                                in Social Sciences, 6(6), 104–119.
                             </p>
-                            <a href="https://indianjournals.com/article/ijrss-6-6-008" target="_blank" rel="noopener noreferrer">
-                                Read Publication <i class="fa fa-arrow-right" aria-hidden="true"></i>
+
+
+                            <a
+                                href="https://indianjournals.com/article/ijrss-6-6-008"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="zfi-publication-link"
+                            >
+
+                                Read Publication
+
+                                <i
+                                    class="fa fa-arrow-right"
+                                    aria-hidden="true"
+                                ></i>
+
                             </a>
+
                         </div>
+
                     </article>
 
-                    <!-- Publication 05 -->
+                </div>
+
+
+
+                {{-- =====================================================
+                     PUBLICATION 05
+                ====================================================== --}}
+
+                <div
+                    class="
+                        col-xl-4
+                        col-lg-4
+                        col-md-6
+                        col-12
+                        mb-4
+                        zfi-publication-column
+                    "
+                >
+
                     <article class="zfi-publication-card">
-                        <div class="zfi-publication-card__image">
-                            <span>2021</span>
+
+
+                        <div class="zfi-publication-image">
+
                             <img
                                 src="https://www.zfinstitutes.com/wp-content/uploads/2026/06/images-3.jpg"
                                 alt="Bureaucratic leadership research publication"
                                 loading="lazy"
                             >
+
+
+                            <span class="zfi-publication-year">
+                                2021
+                            </span>
+
                         </div>
-                        <div class="zfi-publication-card__content">
-                            <span class="zfi-publication-card__authors">Nag, D., &amp; Farhat, Z. (2021)</span>
-                            <h3>Bureaucratic Leadership at Ground Level</h3>
+
+
+                        <div class="zfi-publication-content">
+
+                            <span class="zfi-publication-authors">
+                                Nag, D., & Farhat, Z. (2021)
+                            </span>
+
+
+                            <h3>
+                                Bureaucratic Leadership at Ground Level
+                            </h3>
+
+
                             <p>
-                                A case study of Block Development Officers in West Bengal, India.
-                                Indian Journal of Public Administration, 67(2), 188–200.
+                                A case study of Block Development
+                                Officers in West Bengal, India.
+                                Indian Journal of Public Administration,
+                                67(2), 188–200.
                             </p>
-                            <a href="https://journals.sagepub.com/doi/abs/10.1177/00195561211025976" target="_blank" rel="noopener noreferrer">
-                                Read Publication <i class="fa fa-arrow-right" aria-hidden="true"></i>
+
+
+                            <a
+                                href="https://journals.sagepub.com/doi/abs/10.1177/00195561211025976"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="zfi-publication-link"
+                            >
+
+                                Read Publication
+
+                                <i
+                                    class="fa fa-arrow-right"
+                                    aria-hidden="true"
+                                ></i>
+
                             </a>
+
                         </div>
+
                     </article>
 
-                    <!-- Publication 06 -->
+                </div>
+
+
+
+                {{-- =====================================================
+                     PUBLICATION 06
+                ====================================================== --}}
+
+                <div
+                    class="
+                        col-xl-4
+                        col-lg-4
+                        col-md-6
+                        col-12
+                        mb-4
+                        zfi-publication-column
+                    "
+                >
+
                     <article class="zfi-publication-card">
-                        <div class="zfi-publication-card__image">
-                            <span>2021</span>
+
+
+                        <div class="zfi-publication-image">
+
                             <img
                                 src="https://www.zfinstitutes.com/wp-content/uploads/2026/06/images-2.jpg"
                                 alt="Muslim-American nonprofits and COVID-19 research publication"
                                 loading="lazy"
                             >
+
+
+                            <span class="zfi-publication-year">
+                                2021
+                            </span>
+
                         </div>
-                        <div class="zfi-publication-card__content">
-                            <span class="zfi-publication-card__authors">Noor, Z., Wasif, R., Siddiqui, S., &amp; Khan, S. (2021)</span>
-                            <h3>Racialized Minorities, Trust, and Crisis</h3>
+
+
+                        <div class="zfi-publication-content">
+
+                            <span class="zfi-publication-authors">
+                                Noor, Z., Wasif, R., Siddiqui, S.,
+                                & Khan, S. (2021)
+                            </span>
+
+
+                            <h3>
+                                Racialized Minorities, Trust, and Crisis
+                            </h3>
+
+
                             <p>
-                                Muslim-American nonprofits, their leadership, and government
-                                relations during COVID-19. Nonprofit Management and Leadership.
+                                Muslim-American nonprofits, their
+                                leadership, and government relations
+                                during COVID-19. Nonprofit Management
+                                and Leadership.
                             </p>
-                            <a href="https://onlinelibrary.wiley.com/doi/10.1002/nml.21486" target="_blank" rel="noopener noreferrer">
-                                Read Publication <i class="fa fa-arrow-right" aria-hidden="true"></i>
+
+
+                            <a
+                                href="https://onlinelibrary.wiley.com/doi/10.1002/nml.21486"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="zfi-publication-link"
+                            >
+
+                                Read Publication
+
+                                <i
+                                    class="fa fa-arrow-right"
+                                    aria-hidden="true"
+                                ></i>
+
                             </a>
+
                         </div>
+
                     </article>
 
-                    <!-- Publication 07 -->
-                    <article class="zfi-publication-card zfi-publication-card--last">
-                        <div class="zfi-publication-card__image">
-                            <span>2021</span>
+                </div>
+
+
+
+                {{-- =====================================================
+                     PUBLICATION 07
+                ====================================================== --}}
+
+                <div
+                    class="
+                        col-xl-4
+                        col-lg-4
+                        col-md-6
+                        col-12
+                        mb-4
+                        zfi-publication-column
+                    "
+                >
+
+                    <article class="zfi-publication-card">
+
+
+                        <div class="zfi-publication-image">
+
                             <img
                                 src="https://www.zfinstitutes.com/wp-content/uploads/2026/06/images-4.jpg"
                                 alt="Ethnic organizations and immigrant engineers research publication"
                                 loading="lazy"
                             >
+
+
+                            <span class="zfi-publication-year">
+                                2021
+                            </span>
+
                         </div>
-                        <div class="zfi-publication-card__content">
-                            <span class="zfi-publication-card__authors">Sabharwal, M., Varma, R., &amp; Noor, Z. (2021)</span>
-                            <h3>Ethnic Organizations and Adaptation</h3>
+
+
+                        <div class="zfi-publication-content">
+
+                            <span class="zfi-publication-authors">
+                                Sabharwal, M., Varma, R., & Noor, Z. (2021)
+                            </span>
+
+
+                            <h3>
+                                Ethnic Organizations and Adaptation
+                            </h3>
+
+
                             <p>
-                                A case study of Indian immigrant engineers in the US. Perspectives
-                                on Global Development and Technology, 20(4), 317–335.
+                                A case study of Indian immigrant
+                                engineers in the US. Perspectives on
+                                Global Development and Technology,
+                                20(4), 317–335.
                             </p>
-                            <a href="https://brill.com/view/journals/pgdt/20/4/article-p317_2.xml" target="_blank" rel="noopener noreferrer">
-                                Read Publication <i class="fa fa-arrow-right" aria-hidden="true"></i>
+
+
+                            <a
+                                href="https://brill.com/view/journals/pgdt/20/4/article-p317_2.xml"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="zfi-publication-link"
+                            >
+
+                                Read Publication
+
+                                <i
+                                    class="fa fa-arrow-right"
+                                    aria-hidden="true"
+                                ></i>
+
                             </a>
+
                         </div>
+
                     </article>
+
                 </div>
-            </div>
-        </section>
 
-        <!-- =====================================================
-             CTA
-        ====================================================== -->
-        <section class="zfi-research-cta">
-            <div class="container">
-                <div class="zfi-research-cta__card">
-                    <div>
-                        <span class="zfi-research-eyebrow zfi-research-eyebrow--light">Advance Knowledge</span>
-                        <h2>Study Humanitarian Leadership at ZFI</h2>
-                        <p>Explore programs that connect rigorous scholarship with real-world service.</p>
-                    </div>
-                    <a href="{{ url('/programs') }}">
-                        Explore Our Programs
-                        <i class="fa fa-arrow-right" aria-hidden="true"></i>
-                    </a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    {{-- =========================================================
+         FINAL CTA
+    ========================================================== --}}
+
+    <section class="zfi-final-section">
+
+        <div class="container">
+
+            <div class="zfi-final-box">
+
+                <div>
+
+                    <span class="zfi-section-label">
+                        Advance Knowledge
+                    </span>
+
+
+                    <h2>
+                        Study Humanitarian Leadership at ZFI
+                    </h2>
+
+
+                    <p>
+                        Explore academic programs that connect
+                        rigorous scholarship, humanitarian research,
+                        philanthropy, leadership, and real-world service.
+                    </p>
+
                 </div>
+
+
+                <a
+                    href="{{ url('/programs') }}"
+                    class="zfi-button zfi-button-primary"
+                >
+
+                    Explore Our Programs
+
+                    <i
+                        class="fa fa-arrow-right"
+                        aria-hidden="true"
+                    ></i>
+
+                </a>
+
             </div>
-        </section>
-    </main>
 
-    @include('layouts.home.bot')
-    @include('layouts.home.footer')
-    @include('layouts.home.script')
+        </div>
 
-    <style>
-        :root {
-            --zfi-research-blue: #055296;
-            --zfi-research-navy: #10344f;
-            --zfi-research-green: #82b295;
-            --zfi-research-text: #566b7b;
-            --zfi-research-light: #f5f8fa;
-            --zfi-research-border: #e2eaf0;
-        }
+    </section>
 
-        html { scroll-behavior: smooth; }
+</main>
 
-        /* Hero */
 
-        .zfi-research-hero {
-            position: relative;
-            display: flex;
-            align-items: center;
-            width: 100%;
-            min-height: 350px;
-            height: 350px;
-            overflow: hidden;
-            padding: 50px 0 35px;
-            background-image:
-                linear-gradient(90deg,rgba(7,38,63,.96),rgba(5,82,150,.82) 56%,rgba(10,48,72,.52)),
-                url("https://www.zfinstitutes.com/wp-content/uploads/2026/08/Muslim-Humanitarianism-Review.png");
-            background-position: center 36%;
-            background-repeat: no-repeat;
-            background-size: cover;
-        }
-
-        .zfi-research-hero__pattern {
-            position: absolute;
-            inset: 0;
-            background-image:
-                linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
-                linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
-            background-size: 48px 48px;
-            opacity: .45;
-            pointer-events: none;
-        }
-
-        .zfi-research-hero .container { position: relative; z-index: 1; }
-
-        .zfi-research-breadcrumb {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            margin-bottom: 22px;
-            color: rgba(255,255,255,.62);
-            font: 500 11px/1.4 "Poppins",sans-serif;
-        }
-
-        .zfi-research-breadcrumb a { color: rgba(255,255,255,.82); text-decoration: none; }
-        .zfi-research-breadcrumb i { font-size: 7px; }
-
-        .zfi-research-hero__content {
-            max-width: 760px;
-            animation: zfiResearchHero .85s cubic-bezier(.2,.75,.25,1) both;
-        }
-
-        .zfi-research-eyebrow {
-            display: inline-block;
-            margin-bottom: 9px;
-            color: var(--zfi-research-green);
-            font: 700 10px/1.4 "Poppins",sans-serif;
-            letter-spacing: 1.8px;
-            text-transform: uppercase;
-        }
-
-        .zfi-research-eyebrow--light { color: #b6dcc5; }
-
-        .zfi-research-hero h1 {
-            margin: 0 0 10px;
-            color: #fff;
-            font: 700 clamp(36px,5vw,52px)/1.1 "Poppins",sans-serif;
-            letter-spacing: -1.4px;
-        }
-
-        .zfi-research-hero__content > p {
-            max-width: 680px;
-            margin: 0 0 17px;
-            color: rgba(255,255,255,.77);
-            font: 400 13px/1.65 "Poppins",sans-serif;
-        }
-
-        .zfi-research-hero__button,
-        .zfi-research-cta a {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            padding: 11px 17px;
-            border-radius: 8px;
-            background: var(--zfi-research-green);
-            color: var(--zfi-research-navy) !important;
-            font: 700 10px/1.4 "Poppins",sans-serif;
-            text-decoration: none !important;
-            transition: transform .3s ease,background-color .3s ease;
-        }
-
-        .zfi-research-hero__button:hover,
-        .zfi-research-cta a:hover { background: #fff; transform: translateY(-3px); }
-
-        /* Intro */
-
-        .zfi-research-intro {
-            padding: 72px 0 48px;
-            background: #fff;
-        }
-
-        .zfi-research-heading,
-        .zfi-journal-section__heading,
-        .zfi-publications-heading {
-            max-width: 790px;
-            margin: 0 auto 32px;
-            text-align: center;
-        }
-
-        .zfi-research-heading h2,
-        .zfi-journal-section__heading h2,
-        .zfi-publications-heading h2 {
-            margin: 0 0 12px;
-            color: var(--zfi-research-navy);
-            font: 700 clamp(28px,3.7vw,40px)/1.25 "Poppins",sans-serif;
-            letter-spacing: -.8px;
-        }
-
-        .zfi-research-heading p,
-        .zfi-journal-section__heading p,
-        .zfi-publications-heading p {
-            margin: 0;
-            color: var(--zfi-research-text);
-            font: 400 13.5px/1.75 "Poppins",sans-serif;
-        }
-
-        .zfi-research-strengths {
-            display: grid;
-            grid-template-columns: repeat(4,minmax(0,1fr));
-            gap: 12px;
-            max-width: 940px;
-            margin: 0 auto;
-        }
-
-        .zfi-research-strengths div {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            padding: 13px 15px;
-            border: 1px solid var(--zfi-research-border);
-            border-radius: 11px;
-            background: var(--zfi-research-light);
-            color: var(--zfi-research-navy);
-            font: 600 10.5px/1.4 "Poppins",sans-serif;
-            transition: transform .3s ease,border-color .3s ease,box-shadow .3s ease;
-        }
-
-        .zfi-research-strengths div:hover {
-            border-color: rgba(130,178,149,.55);
-            transform: translateY(-4px);
-            box-shadow: 0 13px 28px rgba(16,52,79,.08);
-        }
-
-        .zfi-research-strengths i { color: var(--zfi-research-green); }
-
-        /* Journal */
-
-        .zfi-journal-section {
-            padding: 48px 0 82px;
-            background: #fff;
-        }
-
-        .zfi-journal-feature {
-            display: grid;
-            grid-template-columns: 280px minmax(0,1fr) 170px;
-            overflow: hidden;
-            border: 1px solid var(--zfi-research-border);
-            border-radius: 23px;
-            background: var(--zfi-research-light);
-            box-shadow: 0 24px 62px rgba(16,52,79,.13);
-        }
-
-        .zfi-journal-feature__cover {
-            position: relative;
-            min-height: 520px;
-            overflow: hidden;
-            background: var(--zfi-research-navy);
-        }
-
-        .zfi-journal-feature__cover img {
-            width: 100%;
-            height: 100%;
-            min-height: 520px;
-            object-fit: cover;
-            object-position: center;
-            transition: transform .65s ease;
-        }
-
-        .zfi-journal-feature:hover .zfi-journal-feature__cover img { transform: scale(1.035); }
-
-        .zfi-journal-feature__cover > span {
-            position: absolute;
-            bottom: 20px;
-            left: 18px;
-            padding: 8px 11px;
-            border-radius: 999px;
-            background: rgba(5,82,150,.82);
-            color: #fff;
-            font: 700 8px/1.4 "Poppins",sans-serif;
-            letter-spacing: .8px;
-            text-transform: uppercase;
-        }
-
-        .zfi-journal-feature__content {
-            align-self: center;
-            padding: 38px;
-        }
-
-        .zfi-journal-feature__content h3 {
-            margin: 0 0 12px;
-            color: var(--zfi-research-navy);
-            font: 700 27px/1.3 "Poppins",sans-serif;
-        }
-
-        .zfi-journal-feature__content > p {
-            margin: 0 0 12px;
-            color: var(--zfi-research-text);
-            font: 400 11.5px/1.72 "Poppins",sans-serif;
-        }
-
-        .zfi-journal-feature__lead {
-            padding-left: 14px;
-            border-left: 3px solid var(--zfi-research-green);
-            color: var(--zfi-research-navy) !important;
-            font-size: 13px !important;
-            font-weight: 500 !important;
-        }
-
-        .zfi-journal-meta {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin: 18px 0;
-        }
-
-        .zfi-journal-meta div {
-            display: flex;
-            align-items: center;
-            gap: 6px;
-            padding: 7px 9px;
-            border: 1px solid var(--zfi-research-border);
-            border-radius: 999px;
-            background: #fff;
-            color: var(--zfi-research-blue);
-            font: 600 8px/1.3 "Poppins",sans-serif;
-        }
-
-        .zfi-journal-meta i { color: var(--zfi-research-green); }
-
-        .zfi-journal-issues {
-            display: grid;
-            grid-template-columns: repeat(2,minmax(0,1fr));
-            gap: 10px;
-        }
-
-        .zfi-journal-issues a {
-            position: relative;
-            display: block;
-            padding: 13px 34px 13px 13px;
-            border: 1px solid var(--zfi-research-border);
-            border-radius: 10px;
-            background: #fff;
-            text-decoration: none !important;
-            transition: transform .3s ease,border-color .3s ease,box-shadow .3s ease;
-        }
-
-        .zfi-journal-issues a:hover {
-            border-color: rgba(130,178,149,.55);
-            transform: translateY(-3px);
-            box-shadow: 0 12px 25px rgba(16,52,79,.08);
-        }
-
-        .zfi-journal-issues span,
-        .zfi-journal-issues strong { display: block; }
-
-        .zfi-journal-issues span {
-            margin-bottom: 3px;
-            color: var(--zfi-research-green);
-            font: 700 7.5px/1.3 "Poppins",sans-serif;
-            letter-spacing: .7px;
-            text-transform: uppercase;
-        }
-
-        .zfi-journal-issues strong {
-            color: var(--zfi-research-navy);
-            font: 700 10px/1.4 "Poppins",sans-serif;
-        }
-
-        .zfi-journal-issues i {
-            position: absolute;
-            top: 50%;
-            right: 13px;
-            color: var(--zfi-research-blue);
-            font-size: 9px;
-            transform: translateY(-50%);
-        }
-
-        .zfi-journal-editor {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-direction: column;
-            padding: 20px;
-            border-left: 1px solid var(--zfi-research-border);
-            background: #fff;
-            text-align: center;
-        }
-
-        .zfi-journal-editor img {
-            width: 108px;
-            height: 108px;
-            margin-bottom: 13px;
-            border: 4px solid var(--zfi-research-light);
-            border-radius: 50%;
-            object-fit: cover;
-            box-shadow: 0 10px 25px rgba(16,52,79,.13);
-        }
-
-        .zfi-journal-editor span {
-            color: var(--zfi-research-green);
-            font: 700 7.5px/1.3 "Poppins",sans-serif;
-            letter-spacing: .7px;
-            text-transform: uppercase;
-        }
-
-        .zfi-journal-editor strong {
-            margin: 5px 0 3px;
-            color: var(--zfi-research-navy);
-            font: 700 12px/1.4 "Poppins",sans-serif;
-        }
-
-        .zfi-journal-editor p {
-            margin: 0;
-            color: var(--zfi-research-text);
-            font: 400 8.5px/1.5 "Poppins",sans-serif;
-        }
-
-        /* Publications */
-
-        .zfi-publications-section {
-            padding: 82px 0;
-            background:
-                linear-gradient(rgba(5,82,150,.02) 1px,transparent 1px),
-                linear-gradient(90deg,rgba(5,82,150,.02) 1px,transparent 1px),
-                radial-gradient(circle at 8% 14%,rgba(130,178,149,.13),transparent 25%),
-                var(--zfi-research-light);
-            background-size: 45px 45px,45px 45px,auto,auto;
-        }
-
-        .zfi-publications-grid {
-            display: grid;
-            grid-template-columns: repeat(3,minmax(0,1fr));
-            gap: 20px;
-        }
-
-        .zfi-publication-card {
-            display: flex;
-            flex-direction: column;
-            min-width: 0;
-            overflow: hidden;
-            border: 1px solid var(--zfi-research-border);
-            border-radius: 17px;
-            background: #fff;
-            box-shadow: 0 14px 38px rgba(16,52,79,.08);
-            transition: transform .35s ease,box-shadow .35s ease,border-color .35s ease;
-        }
-
-        .zfi-publication-card:hover {
-            border-color: rgba(130,178,149,.55);
-            transform: translateY(-6px);
-            box-shadow: 0 24px 52px rgba(16,52,79,.13);
-        }
-
-        .zfi-publication-card__image {
-            position: relative;
-            height: 155px;
-            overflow: hidden;
-            background: #e9f0f4;
-        }
-
-        .zfi-publication-card__image::after {
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(to top,rgba(8,42,67,.3),transparent 58%);
-            content: "";
-        }
-
-        .zfi-publication-card__image img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform .6s ease;
-        }
-
-        .zfi-publication-card:hover .zfi-publication-card__image img { transform: scale(1.05); }
-
-        .zfi-publication-card__image > span {
-            position: absolute;
-            top: 12px;
-            right: 12px;
-            z-index: 2;
-            padding: 6px 9px;
-            border-radius: 999px;
-            background: rgba(5,82,150,.86);
-            color: #fff;
-            font: 700 8px/1.3 "Poppins",sans-serif;
-        }
-
-        .zfi-publication-card__content {
-            display: flex;
-            flex: 1;
-            flex-direction: column;
-            align-items: flex-start;
-            padding: 21px;
-        }
-
-        .zfi-publication-card__authors {
-            margin-bottom: 7px;
-            color: var(--zfi-research-green);
-            font: 700 8px/1.45 "Poppins",sans-serif;
-            letter-spacing: .25px;
-        }
-
-        .zfi-publication-card h3 {
-            margin: 0 0 8px;
-            color: var(--zfi-research-navy);
-            font: 700 16px/1.45 "Poppins",sans-serif;
-        }
-
-        .zfi-publication-card p {
-            margin: 0 0 15px;
-            color: var(--zfi-research-text);
-            font: 400 10.5px/1.7 "Poppins",sans-serif;
-        }
-
-        .zfi-publication-card a {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            margin-top: auto;
-            color: var(--zfi-research-blue) !important;
-            font: 700 9.5px/1.4 "Poppins",sans-serif;
-            text-decoration: none !important;
-        }
-
-        .zfi-publication-card a:hover { color: var(--zfi-research-green) !important; }
-
-        .zfi-publication-card--last { grid-column: 2; }
-
-        /* CTA */
-
-        .zfi-research-cta { padding: 70px 0; background: #fff; }
-
-        .zfi-research-cta__card {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 35px;
-            padding: 34px 38px;
-            border-radius: 19px;
-            background: linear-gradient(125deg,var(--zfi-research-navy),var(--zfi-research-blue));
-            box-shadow: 0 22px 55px rgba(5,82,150,.19);
-        }
-
-        .zfi-research-cta h2 {
-            margin: 0 0 6px;
-            color: #fff;
-            font: 700 25px/1.3 "Poppins",sans-serif;
-        }
-
-        .zfi-research-cta p {
-            margin: 0;
-            color: rgba(255,255,255,.68);
-            font: 400 11.5px/1.6 "Poppins",sans-serif;
-        }
-
-        .zfi-research-cta a { white-space: nowrap; }
-
-        /* Animations */
-
-        .zfi-research-reveal {
-            opacity: 0;
-            transform: translateY(26px);
-            transition: opacity .7s ease,transform .7s cubic-bezier(.2,.75,.25,1);
-        }
-
-        .zfi-research-reveal.is-visible { opacity: 1; transform: translateY(0); }
-
-        @keyframes zfiResearchHero {
-            from { opacity: 0; transform: translateY(22px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        @media (max-width: 991px) {
-            .zfi-research-hero { min-height: 320px; height: 320px; padding: 42px 0 30px; }
-            .zfi-research-strengths { grid-template-columns: repeat(2,minmax(0,1fr)); }
-            .zfi-journal-feature { grid-template-columns: 240px minmax(0,1fr); }
-            .zfi-journal-editor { grid-column: 1/-1; flex-direction: row; gap: 12px; padding: 16px; border-top: 1px solid var(--zfi-research-border); border-left: 0; }
-            .zfi-journal-editor img { width: 62px; height: 62px; margin: 0; }
-            .zfi-publications-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
-            .zfi-publication-card--last { grid-column: auto; }
-        }
-
-        @media (max-width: 767px) {
-            .zfi-research-hero { min-height: 290px; height: 290px; padding: 34px 0 25px; background-position: 60% center; }
-            .zfi-research-hero h1 { font-size: 31px; }
-            .zfi-research-hero__content > p { font-size: 11.5px; }
-            .zfi-research-intro { padding: 58px 0 38px; }
-            .zfi-journal-section { padding: 38px 0 62px; }
-            .zfi-publications-section { padding: 62px 0; }
-            .zfi-research-cta { padding: 55px 0; }
-
-            .zfi-journal-feature { grid-template-columns: 1fr; }
-            .zfi-journal-feature__cover,
-            .zfi-journal-feature__cover img { min-height: 420px; height: 420px; }
-            .zfi-journal-feature__content { padding: 27px 23px; }
-
-            .zfi-publications-grid { grid-template-columns: 1fr; }
-
-            .zfi-research-cta__card { align-items: flex-start; flex-direction: column; padding: 28px 24px; }
-        }
-
-        @media (max-width: 520px) {
-            .zfi-research-hero { min-height: 280px; height: 280px; }
-            .zfi-research-hero h1 { font-size: 27px; }
-            .zfi-research-strengths { grid-template-columns: 1fr; }
-            .zfi-journal-feature__cover,
-            .zfi-journal-feature__cover img { min-height: 355px; height: 355px; }
-            .zfi-journal-issues { grid-template-columns: 1fr; }
-            .zfi-research-cta a { width: 100%; }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            html { scroll-behavior: auto; }
-            .zfi-research-hero__content { animation: none; }
-            .zfi-research-reveal,
-            .zfi-research-reveal.is-visible { opacity: 1; transform: none; transition: none; }
-            .zfi-publication-card,
-            .zfi-publication-card img,
-            .zfi-journal-feature__cover img,
-            .zfi-research-strengths div { transition: none; }
-        }
-    </style>
-
-    <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-            const revealItems = Array.from(document.querySelectorAll(
-                ".zfi-research-heading, .zfi-research-strengths, .zfi-journal-section__heading, " +
-                ".zfi-journal-feature, .zfi-publications-heading, .zfi-publication-card, .zfi-research-cta__card"
-            ));
-
-            revealItems.forEach(function (item) { item.classList.add("zfi-research-reveal"); });
-
-            if (reduceMotion || !("IntersectionObserver" in window)) {
-                revealItems.forEach(function (item) { item.classList.add("is-visible"); });
-                return;
-            }
-
-            const observer = new IntersectionObserver(function (entries) {
-                entries.forEach(function (entry) {
-                    if (!entry.isIntersecting) return;
-                    entry.target.classList.add("is-visible");
-                    observer.unobserve(entry.target);
-                });
-            }, { threshold: .1, rootMargin: "0px 0px -35px 0px" });
-
-            revealItems.forEach(function (item) { observer.observe(item); });
-        });
-    </script>
+@include('layouts.home.bot')
+@include('layouts.home.footer')
+@include('layouts.home.script')
 
 </body>
+</html>

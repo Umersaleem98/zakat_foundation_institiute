@@ -3,82 +3,2854 @@
 <title>ZFI Muslim Philanthropy and Humanitarian Studies Fellowship</title>
 
 <style>
-:root{--f-blue:#07569b;--f-blue-dark:#063d6d;--f-navy:#102f49;--f-green:#7caf8e;--f-green-dark:#527e62;--f-ink:#263b49;--f-muted:#687985;--f-light:#f4f8fa;--f-white:#fff;--f-border:#dce7ec;--f-gold:#d7b56d;--f-shadow:0 18px 48px rgba(16,47,73,.11)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{overflow-x:hidden}.f-page{color:var(--f-ink);font-family:"Poppins",sans-serif;background:#fff}.f-page h1,.f-page h2,.f-page h3,.f-page p{margin-top:0}.f-container{width:min(1180px,calc(100% - 40px));margin-inline:auto}
-.f-hero{position:relative;isolation:isolate;display:flex;min-height:350px;align-items:center;overflow:hidden;color:#fff;background:linear-gradient(90deg,rgba(7,41,67,.96),rgba(7,63,112,.81) 53%,rgba(7,86,155,.48)),url('https://www.zfinstitutes.com/wp-content/uploads/2026/05/ZFI-press-release-3-22-21-1024x576.webp') center 44%/cover no-repeat}.f-hero:after{position:absolute;inset:auto 0 0;z-index:-1;height:5px;content:"";background:linear-gradient(90deg,var(--f-gold),var(--f-green),var(--f-blue))}.f-hero__content{max-width:900px;padding:54px 0}.f-eyebrow{display:inline-flex;align-items:center;gap:9px;margin-bottom:14px;color:#e8f5ec;font-size:.76rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}.f-eyebrow:before{width:29px;height:2px;content:"";background:var(--f-gold)}.f-hero h1{max-width:870px;margin-bottom:14px;color:#fff;font-size:clamp(2rem,5vw,3.75rem);font-weight:700;letter-spacing:-.045em;line-height:1.09}.f-hero p{max-width:720px;margin-bottom:20px;color:rgba(255,255,255,.87);line-height:1.75}.f-breadcrumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.84rem}.f-breadcrumbs a{color:#dcf0e2;text-decoration:none}.f-breadcrumbs a:hover{color:#fff}
-.f-jump-wrap{position:sticky;top:0;z-index:20;border-bottom:1px solid var(--f-border);background:rgba(255,255,255,.96);box-shadow:0 8px 24px rgba(16,47,73,.06);backdrop-filter:blur(12px)}.f-jump{display:flex;gap:5px;padding:11px 0;overflow-x:auto;scrollbar-width:thin}.f-jump a{flex:0 0 auto;padding:9px 13px;border-radius:7px;color:var(--f-muted);font-size:.75rem;font-weight:600;text-decoration:none}.f-jump a:hover{color:var(--f-blue);background:var(--f-light)}
-.f-section{padding:82px 0;scroll-margin-top:76px}.f-section--soft{background:var(--f-light)}.f-kicker{display:block;margin-bottom:9px;color:var(--f-green-dark);font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}.f-title{margin-bottom:16px;color:var(--f-navy);font-size:clamp(1.85rem,3.4vw,2.85rem);font-weight:700;letter-spacing:-.035em;line-height:1.2}.f-title:after{display:block;width:56px;height:4px;margin-top:17px;border-radius:99px;content:"";background:var(--f-green)}.f-center{max-width:780px;margin:0 auto 38px;text-align:center}.f-center .f-title:after{margin-inline:auto}.f-center p{margin-bottom:0;color:var(--f-muted);line-height:1.76}.f-button{display:inline-flex;min-height:46px;align-items:center;justify-content:center;padding:11px 20px;border:1px solid var(--f-blue);border-radius:9px;color:#fff;font-size:.82rem;font-weight:700;text-decoration:none;background:var(--f-blue);transition:.25s ease}.f-button:hover{color:#fff;text-decoration:none;background:var(--f-blue-dark);transform:translateY(-2px)}.f-button--light{border-color:var(--f-green);color:var(--f-navy);background:#b9d9c4}.f-button--light:hover{color:var(--f-navy);background:#fff}.f-button--outline{color:var(--f-blue);background:#fff}.f-button--outline:hover{color:#fff;background:var(--f-blue)}
-.f-intro{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(320px,.82fr);gap:42px;align-items:start}.f-intro__copy p{color:var(--f-muted);line-height:1.9}.f-callout{position:sticky;top:84px;padding:31px;border-radius:20px;color:#fff;background:radial-gradient(circle at 100% 0,rgba(215,181,109,.3),transparent 35%),var(--f-navy);box-shadow:var(--f-shadow)}.f-callout h3{color:#fff;font-size:1.45rem}.f-callout p{color:rgba(255,255,255,.8);font-size:.9rem;line-height:1.78}.f-callout__actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.f-partners{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;margin-top:28px}.f-partner{padding:24px 20px;border:1px solid var(--f-border);border-radius:15px;background:#fff;box-shadow:0 9px 26px rgba(16,47,73,.05)}.f-partner span{display:grid;width:42px;height:42px;margin-bottom:16px;place-items:center;border-radius:11px;color:#fff;font-size:.72rem;font-weight:700;background:linear-gradient(145deg,var(--f-blue),var(--f-blue-dark))}.f-partner h3{margin-bottom:7px;color:var(--f-navy);font-size:1rem}.f-partner p{margin-bottom:0;color:var(--f-muted);font-size:.82rem;line-height:1.65}
-.f-features{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}.f-feature{padding:26px 21px;border:1px solid var(--f-border);border-radius:15px;background:#fff;box-shadow:0 9px 26px rgba(16,47,73,.05)}.f-feature__icon{display:grid;width:42px;height:42px;margin-bottom:16px;place-items:center;border-radius:11px;color:#fff;font-size:.75rem;font-weight:700;background:var(--f-green-dark)}.f-feature h3{margin-bottom:8px;color:var(--f-navy);font-size:1rem}.f-feature p{margin-bottom:0;color:var(--f-muted);font-size:.83rem;line-height:1.65}
-.f-path-tabs{display:flex;justify-content:center;gap:9px;margin-bottom:27px}.f-tab{padding:12px 20px;border:1px solid var(--f-border);border-radius:9px;color:var(--f-muted);font:600 .82rem "Poppins",sans-serif;background:#fff;cursor:pointer}.f-tab.is-active{border-color:var(--f-blue);color:#fff;background:var(--f-blue)}.f-path-panel{display:none}.f-path-panel.is-active{display:block;animation:fFade .35s ease}@keyframes fFade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.f-path-head{display:grid;grid-template-columns:1.05fr .95fr;gap:25px;margin-bottom:26px}.f-panel{padding:28px;border:1px solid var(--f-border);border-radius:17px;background:#fff;box-shadow:0 10px 30px rgba(16,47,73,.06)}.f-panel h3{margin-bottom:10px;color:var(--f-navy);font-size:1.23rem}.f-panel p{color:var(--f-muted);font-size:.89rem;line-height:1.73}.f-credentials{display:grid;gap:10px;margin-top:17px}.f-credential{padding:14px 16px;border-radius:10px;color:var(--f-navy);font-size:.85rem;font-weight:600;background:#edf5f8}.f-credential strong{color:var(--f-blue)}
-.f-checklist{display:grid;gap:11px;margin:15px 0 0;padding:0;list-style:none}.f-checklist li{position:relative;padding:13px 15px 13px 43px;border-radius:10px;color:var(--f-muted);font-size:.85rem;line-height:1.62;background:var(--f-light)}.f-checklist li:before{position:absolute;top:14px;left:15px;display:grid;width:20px;height:20px;place-items:center;border-radius:50%;color:#fff;content:"✓";font-size:.67rem;font-weight:700;background:var(--f-green-dark)}
-.f-alert{margin:18px 0 0;padding:16px 18px;border:1px solid #ecd99f;border-radius:11px;color:#755b13;font-size:.82rem;line-height:1.65;background:#fff8e7}
-.f-table-card{overflow:hidden;border:1px solid var(--f-border);border-radius:18px;background:#fff;box-shadow:var(--f-shadow)}.f-table-scroll{width:100%;overflow-x:auto}.f-table{width:100%;min-width:850px;border-collapse:collapse}.f-table th{padding:15px 16px;color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.03em;text-align:left;text-transform:uppercase;background:var(--f-navy)}.f-table td{padding:15px 16px;border-bottom:1px solid var(--f-border);color:var(--f-muted);font-size:.82rem;line-height:1.5;vertical-align:top}.f-table tbody tr:nth-child(even){background:#f8fbfc}.f-table tbody tr:hover{background:#eef6f1}.f-table tbody tr:last-child td{border-bottom:0}.f-table-summary{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding:17px 19px;border-top:1px solid var(--f-border);color:var(--f-navy);font-size:.85rem;font-weight:700;background:#edf5f8}.f-yes{color:var(--f-green-dark);font-weight:700}.f-no{color:#9aa8b1}
-.f-faq{display:grid;gap:12px;max-width:920px;margin:0 auto}.f-faq details{overflow:hidden;border:1px solid var(--f-border);border-radius:13px;background:#fff;box-shadow:0 7px 21px rgba(16,47,73,.05)}.f-faq summary{position:relative;padding:19px 52px 19px 21px;color:var(--f-navy);font-size:.92rem;font-weight:700;cursor:pointer;list-style:none}.f-faq summary::-webkit-details-marker{display:none}.f-faq summary:after{position:absolute;top:17px;right:18px;display:grid;width:28px;height:28px;place-items:center;border-radius:50%;color:var(--f-blue);content:"+";background:var(--f-light)}.f-faq details[open] summary:after{content:"−"}.f-answer{padding:0 21px 20px;color:var(--f-muted);font-size:.88rem;line-height:1.74}.f-answer a{color:var(--f-blue);font-weight:700}
-.f-cta{padding:0 0 88px}.f-cta__inner{display:flex;align-items:center;justify-content:space-between;gap:25px;padding:40px 43px;border-radius:21px;color:#fff;background:radial-gradient(circle at 90% 0,rgba(215,181,109,.35),transparent 35%),var(--f-blue-dark);box-shadow:var(--f-shadow)}.f-cta h2{margin-bottom:7px;color:#fff;font-size:clamp(1.55rem,3vw,2.2rem)}.f-cta p{max-width:670px;margin-bottom:0;color:rgba(255,255,255,.78);line-height:1.7}.f-reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.f-reveal.is-visible{opacity:1;transform:none}
-@media(max-width:991px){.f-hero{min-height:320px}.f-intro,.f-path-head{grid-template-columns:1fr}.f-callout{position:relative;top:auto}.f-partners,.f-features{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:767px){.f-container{width:min(100% - 28px,1180px)}.f-hero{min-height:290px}.f-hero__content{padding:44px 0}.f-section{padding:60px 0}.f-partners,.f-features{grid-template-columns:1fr}.f-callout,.f-panel{padding:24px 21px}.f-path-tabs{align-items:stretch;flex-direction:column}.f-tab{width:100%}.f-cta__inner{padding:32px 24px;align-items:flex-start;flex-direction:column}.f-cta .f-button{width:100%}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.f-reveal{opacity:1;transform:none;transition:none}.f-button{transition:none}}
+
+    /* =========================================================
+       ZFI FELLOWSHIP PAGE
+
+       Theme:
+       Primary   : #0C4A79
+       Secondary : #82B295
+       Accent    : #9C0E25
+    ========================================================== */
+
+    :root {
+        --zfi-primary: #0C4A79;
+        --zfi-secondary: #82B295;
+        --zfi-accent: #9C0E25;
+
+        --zfi-white: #ffffff;
+        --zfi-light: #f7f9fb;
+        --zfi-soft-green: #f5faf7;
+        --zfi-dark: #17222b;
+        --zfi-text: #66717c;
+        --zfi-border: #e6ebef;
+
+        --zfi-shadow:
+            0 15px 40px rgba(12, 74, 121, 0.07);
+    }
+
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+
+    body {
+        overflow-x: hidden;
+    }
+
+
+    /* =========================================================
+       PAGE HEADER
+    ========================================================== */
+
+    .zfi-page-header {
+        position: relative;
+
+        width: 100%;
+        height: 350px;
+        min-height: 350px;
+
+        display: flex;
+        align-items: center;
+
+        overflow: hidden;
+
+        background-image:
+            linear-gradient(
+                90deg,
+                rgba(12, 74, 121, 0.95) 0%,
+                rgba(12, 74, 121, 0.82) 48%,
+                rgba(12, 74, 121, 0.40) 100%
+            ),
+            url("{{ asset('templates/images/banners/Banner-7.jpg-scaled.jpeg') }}");
+
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+
+    .zfi-page-header::after {
+        content: "";
+
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+
+        height: 5px;
+
+        background: linear-gradient(
+            90deg,
+            var(--zfi-secondary),
+            var(--zfi-primary),
+            var(--zfi-accent)
+        );
+    }
+
+
+    .zfi-page-header .container {
+        position: relative;
+        z-index: 2;
+    }
+
+
+    .zfi-page-header-content {
+        max-width: 950px;
+    }
+
+
+    /* =========================================================
+       BREADCRUMB
+    ========================================================== */
+
+    .zfi-breadcrumb {
+        display: inline-flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 9px;
+
+        margin-bottom: 18px;
+        padding: 8px 16px;
+
+        color: var(--zfi-white);
+        background: rgba(255, 255, 255, 0.10);
+
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        border-radius: 30px;
+
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+
+        font-size: 12px;
+        font-weight: 500;
+    }
+
+
+    .zfi-breadcrumb a {
+        color: rgba(255, 255, 255, 0.90);
+
+        text-decoration: none;
+
+        transition: color 0.3s ease;
+    }
+
+
+    .zfi-breadcrumb a:hover {
+        color: var(--zfi-secondary);
+    }
+
+
+    .zfi-breadcrumb .separator {
+        color: var(--zfi-secondary);
+    }
+
+
+    /* =========================================================
+       HEADER CONTENT
+    ========================================================== */
+
+    .zfi-page-header h1 {
+        max-width: 950px;
+
+        margin: 0 0 15px;
+
+        color: var(--zfi-white);
+
+        font-size: clamp(34px, 5vw, 55px);
+        font-weight: 700;
+        line-height: 1.1;
+    }
+
+
+    .zfi-page-header p {
+        max-width: 760px;
+
+        margin: 0;
+
+        color: rgba(255, 255, 255, 0.88);
+
+        font-size: 17px;
+        line-height: 1.7;
+    }
+
+
+    /* =========================================================
+       STICKY NAVIGATION
+    ========================================================== */
+
+    .zfi-program-nav-wrapper {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+
+        background: rgba(255, 255, 255, 0.97);
+
+        border-bottom: 1px solid var(--zfi-border);
+
+        box-shadow: 0 5px 18px rgba(12, 74, 121, 0.05);
+
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+    }
+
+
+    .zfi-program-nav {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+
+        margin: 0;
+        padding: 10px 0;
+
+        overflow-x: auto;
+
+        scrollbar-width: thin;
+    }
+
+
+    .zfi-program-nav a {
+        flex: 0 0 auto;
+
+        padding: 9px 13px;
+
+        color: var(--zfi-text);
+
+        border-radius: 7px;
+
+        font-size: 12px;
+        font-weight: 600;
+
+        text-decoration: none;
+
+        transition:
+            color 0.3s ease,
+            background-color 0.3s ease;
+    }
+
+
+    .zfi-program-nav a:hover {
+        color: var(--zfi-primary);
+        background: var(--zfi-light);
+    }
+
+
+    /* =========================================================
+       COMMON SECTION
+    ========================================================== */
+
+    .zfi-section {
+        padding: 85px 0;
+
+        scroll-margin-top: 80px;
+    }
+
+
+    .zfi-bg-white {
+        background: var(--zfi-white);
+    }
+
+
+    .zfi-bg-light {
+        background: var(--zfi-light);
+    }
+
+
+    .zfi-section-heading {
+        max-width: 820px;
+
+        margin: 0 auto 45px;
+
+        text-align: center;
+    }
+
+
+    .zfi-section-label {
+        display: inline-block;
+
+        margin-bottom: 13px;
+
+        color: var(--zfi-accent);
+
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 1.4px;
+        text-transform: uppercase;
+    }
+
+
+    .zfi-section-label::before {
+        content: "";
+
+        display: inline-block;
+
+        width: 28px;
+        height: 2px;
+
+        margin-right: 10px;
+
+        vertical-align: middle;
+
+        background: var(--zfi-secondary);
+    }
+
+
+    .zfi-section-title {
+        margin: 0 0 18px;
+
+        color: var(--zfi-primary);
+
+        font-size: clamp(30px, 4vw, 44px);
+        font-weight: 700;
+        line-height: 1.2;
+    }
+
+
+    .zfi-section-description {
+        margin: 0;
+
+        color: var(--zfi-text);
+
+        font-size: 15px;
+        line-height: 1.9;
+    }
+
+
+    /* =========================================================
+       BUTTONS
+    ========================================================== */
+
+    .zfi-button {
+        min-height: 44px;
+
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+
+        padding: 11px 18px;
+
+        border-radius: 8px;
+
+        font-size: 11px;
+        font-weight: 700;
+
+        text-decoration: none !important;
+
+        transition:
+            transform 0.3s ease,
+            background-color 0.3s ease,
+            border-color 0.3s ease,
+            color 0.3s ease;
+    }
+
+
+    .zfi-button:hover {
+        transform: translateY(-2px);
+    }
+
+
+    .zfi-button-primary {
+        color: var(--zfi-white) !important;
+        background: var(--zfi-primary);
+
+        border: 1px solid var(--zfi-primary);
+    }
+
+
+    .zfi-button-primary:hover {
+        color: var(--zfi-white) !important;
+        background: var(--zfi-accent);
+
+        border-color: var(--zfi-accent);
+    }
+
+
+    .zfi-button-outline {
+        color: var(--zfi-primary) !important;
+        background: var(--zfi-white);
+
+        border: 1px solid var(--zfi-primary);
+    }
+
+
+    .zfi-button-outline:hover {
+        color: var(--zfi-white) !important;
+        background: var(--zfi-primary);
+    }
+
+
+    /* =========================================================
+       INTRODUCTION
+    ========================================================== */
+
+    .zfi-intro-content p {
+        margin-bottom: 18px;
+
+        color: var(--zfi-text);
+
+        font-size: 15px;
+        line-height: 1.9;
+    }
+
+
+    /* =========================================================
+       INTRO CALLOUT
+    ========================================================== */
+
+    .zfi-callout-card {
+        position: relative;
+
+        padding: 34px 31px;
+
+        overflow: hidden;
+
+        background: var(--zfi-primary);
+
+        border-radius: 20px;
+
+        box-shadow: var(--zfi-shadow);
+    }
+
+
+    .zfi-callout-card::before {
+        content: "";
+
+        position: absolute;
+        right: -80px;
+        top: -80px;
+
+        width: 220px;
+        height: 220px;
+
+        background: rgba(130, 178, 149, 0.15);
+
+        border-radius: 50%;
+    }
+
+
+    .zfi-callout-content {
+        position: relative;
+        z-index: 2;
+    }
+
+
+    .zfi-callout-label {
+        display: inline-block;
+
+        margin-bottom: 15px;
+
+        color: var(--zfi-secondary);
+
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+    }
+
+
+    .zfi-callout-card h3 {
+        margin-bottom: 15px;
+
+        color: var(--zfi-white);
+
+        font-size: 25px;
+        font-weight: 700;
+        line-height: 1.4;
+    }
+
+
+    .zfi-callout-card p {
+        color: rgba(255, 255, 255, 0.82);
+
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+
+    .zfi-callout-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+
+        margin-top: 22px;
+    }
+
+
+    .zfi-callout-card .zfi-button-primary {
+        color: var(--zfi-primary) !important;
+        background: var(--zfi-secondary);
+
+        border-color: var(--zfi-secondary);
+    }
+
+
+    .zfi-callout-card .zfi-button-primary:hover {
+        background: var(--zfi-white);
+
+        border-color: var(--zfi-white);
+    }
+
+
+    .zfi-callout-card .zfi-button-outline {
+        color: var(--zfi-white) !important;
+        background: transparent;
+
+        border-color: rgba(255, 255, 255, 0.45);
+    }
+
+
+    .zfi-callout-card .zfi-button-outline:hover {
+        color: var(--zfi-primary) !important;
+        background: var(--zfi-white);
+
+        border-color: var(--zfi-white);
+    }
+
+
+    /* =========================================================
+       PARTNER CARDS
+    ========================================================== */
+
+    .zfi-partner-card {
+        height: 100%;
+
+        padding: 25px 22px;
+
+        background: var(--zfi-white);
+
+        border: 1px solid var(--zfi-border);
+        border-radius: 15px;
+
+        box-shadow: 0 8px 25px rgba(12, 74, 121, 0.05);
+
+        transition:
+            transform 0.3s ease,
+            border-color 0.3s ease,
+            box-shadow 0.3s ease;
+    }
+
+
+    .zfi-partner-card:hover {
+        transform: translateY(-5px);
+
+        border-color: rgba(130, 178, 149, 0.65);
+
+        box-shadow: 0 16px 32px rgba(12, 74, 121, 0.09);
+    }
+
+
+    .zfi-partner-code {
+        width: 44px;
+        height: 44px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        margin-bottom: 17px;
+
+        color: var(--zfi-white);
+        background: var(--zfi-primary);
+
+        border-radius: 11px;
+
+        font-size: 11px;
+        font-weight: 700;
+    }
+
+
+    .zfi-partner-card h3 {
+        margin-bottom: 8px;
+
+        color: var(--zfi-primary);
+
+        font-size: 17px;
+        font-weight: 700;
+        line-height: 1.45;
+    }
+
+
+    .zfi-partner-card p {
+        margin: 0;
+
+        color: var(--zfi-text);
+
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+
+    /* =========================================================
+       FEATURE CARDS
+    ========================================================== */
+
+    .zfi-feature-card {
+        height: 100%;
+
+        padding: 26px 22px;
+
+        background: var(--zfi-white);
+
+        border: 1px solid var(--zfi-border);
+        border-radius: 15px;
+
+        box-shadow: 0 8px 25px rgba(12, 74, 121, 0.05);
+
+        transition:
+            transform 0.3s ease,
+            border-color 0.3s ease,
+            box-shadow 0.3s ease;
+    }
+
+
+    .zfi-feature-card:hover {
+        transform: translateY(-5px);
+
+        border-color: rgba(130, 178, 149, 0.65);
+
+        box-shadow: 0 16px 32px rgba(12, 74, 121, 0.09);
+    }
+
+
+    .zfi-feature-number {
+        width: 42px;
+        height: 42px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        margin-bottom: 17px;
+
+        color: var(--zfi-white);
+        background: var(--zfi-secondary);
+
+        border-radius: 11px;
+
+        font-size: 11px;
+        font-weight: 700;
+    }
+
+
+    .zfi-feature-card h3 {
+        margin-bottom: 9px;
+
+        color: var(--zfi-primary);
+
+        font-size: 17px;
+        font-weight: 700;
+    }
+
+
+    .zfi-feature-card p {
+        margin: 0;
+
+        color: var(--zfi-text);
+
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+
+    /* =========================================================
+       PATHWAY TABS
+    ========================================================== */
+
+    .zfi-path-tabs {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 9px;
+
+        margin-bottom: 30px;
+    }
+
+
+    .zfi-path-tab {
+        padding: 11px 20px;
+
+        color: var(--zfi-text);
+        background: var(--zfi-white);
+
+        border: 1px solid var(--zfi-border);
+        border-radius: 8px;
+
+        font-family: inherit;
+        font-size: 12px;
+        font-weight: 700;
+
+        cursor: pointer;
+
+        transition:
+            color 0.3s ease,
+            background-color 0.3s ease,
+            border-color 0.3s ease,
+            transform 0.3s ease;
+    }
+
+
+    .zfi-path-tab:hover {
+        color: var(--zfi-primary);
+
+        border-color: var(--zfi-secondary);
+
+        transform: translateY(-2px);
+    }
+
+
+    .zfi-path-tab.is-active {
+        color: var(--zfi-white);
+        background: var(--zfi-primary);
+
+        border-color: var(--zfi-primary);
+    }
+
+
+    .zfi-path-panel {
+        display: none;
+    }
+
+
+    .zfi-path-panel.is-active {
+        display: block;
+    }
+
+
+    /* =========================================================
+       INFORMATION PANELS
+    ========================================================== */
+
+    .zfi-info-card {
+        height: 100%;
+
+        padding: 29px 27px;
+
+        background: var(--zfi-white);
+
+        border: 1px solid var(--zfi-border);
+        border-radius: 17px;
+
+        box-shadow: 0 10px 30px rgba(12, 74, 121, 0.05);
+    }
+
+
+    .zfi-info-card h3 {
+        margin-bottom: 11px;
+
+        color: var(--zfi-primary);
+
+        font-size: 20px;
+        font-weight: 700;
+    }
+
+
+    .zfi-info-card p {
+        color: var(--zfi-text);
+
+        font-size: 13px;
+        line-height: 1.75;
+    }
+
+
+    /* =========================================================
+       CREDENTIALS
+    ========================================================== */
+
+    .zfi-credentials {
+        margin-top: 18px;
+    }
+
+
+    .zfi-credential {
+        margin-bottom: 10px;
+        padding: 14px 16px;
+
+        color: var(--zfi-dark);
+        background: #f0f5f8;
+
+        border-radius: 10px;
+
+        font-size: 13px;
+        font-weight: 600;
+        line-height: 1.65;
+    }
+
+
+    .zfi-credential:last-child {
+        margin-bottom: 0;
+    }
+
+
+    .zfi-credential strong {
+        color: var(--zfi-accent);
+    }
+
+
+    /* =========================================================
+       CHECKLIST
+    ========================================================== */
+
+    .zfi-checklist {
+        list-style: none;
+
+        margin: 17px 0 0;
+        padding: 0;
+    }
+
+
+    .zfi-checklist li {
+        position: relative;
+
+        margin-bottom: 11px;
+        padding: 14px 15px 14px 45px;
+
+        color: var(--zfi-text);
+        background: var(--zfi-light);
+
+        border-radius: 10px;
+
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+
+    .zfi-checklist li:last-child {
+        margin-bottom: 0;
+    }
+
+
+    .zfi-checklist li::before {
+        content: "✓";
+
+        position: absolute;
+        left: 15px;
+        top: 15px;
+
+        width: 21px;
+        height: 21px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        color: var(--zfi-white);
+        background: var(--zfi-secondary);
+
+        border-radius: 50%;
+
+        font-size: 11px;
+        font-weight: 700;
+    }
+
+
+    /* =========================================================
+       TABLES
+    ========================================================== */
+
+    .zfi-table-card {
+        overflow: hidden;
+
+        background: var(--zfi-white);
+
+        border: 1px solid var(--zfi-border);
+        border-radius: 17px;
+
+        box-shadow: var(--zfi-shadow);
+    }
+
+
+    .zfi-table-responsive {
+        width: 100%;
+
+        overflow-x: auto;
+    }
+
+
+    .zfi-table {
+        width: 100%;
+        min-width: 850px;
+
+        margin: 0;
+
+        border-collapse: collapse;
+    }
+
+
+    .zfi-table thead {
+        background: var(--zfi-primary);
+    }
+
+
+    .zfi-table th {
+        padding: 15px 16px;
+
+        color: var(--zfi-white);
+
+        border: 0;
+
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 0.4px;
+        text-transform: uppercase;
+
+        vertical-align: middle;
+    }
+
+
+    .zfi-table td {
+        padding: 15px 16px;
+
+        color: var(--zfi-text);
+
+        border-bottom: 1px solid var(--zfi-border);
+
+        font-size: 12px;
+        line-height: 1.6;
+
+        vertical-align: top;
+    }
+
+
+    .zfi-table tbody tr:nth-child(even) {
+        background: #fafcfd;
+    }
+
+
+    .zfi-table tbody tr:hover {
+        background: var(--zfi-soft-green);
+    }
+
+
+    .zfi-table tbody tr:last-child td {
+        border-bottom: 0;
+    }
+
+
+    .zfi-table-summary {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 10px;
+
+        padding: 17px 19px;
+
+        color: var(--zfi-primary);
+        background: #f0f5f8;
+
+        border-top: 1px solid var(--zfi-border);
+
+        font-size: 12px;
+        font-weight: 700;
+    }
+
+
+    .zfi-table-yes {
+        color: var(--zfi-secondary) !important;
+
+        font-weight: 700;
+    }
+
+
+    .zfi-table-no {
+        color: #9ba7af !important;
+    }
+
+
+    /* =========================================================
+       IMPORTANT NOTICE
+    ========================================================== */
+
+    .zfi-important-note {
+        margin-top: 18px;
+        padding: 16px 18px;
+
+        color: #765622;
+        background: #fff9ea;
+
+        border: 1px solid #ead8a8;
+        border-radius: 11px;
+
+        font-size: 12px;
+        line-height: 1.7;
+    }
+
+
+    .zfi-important-note strong {
+        color: var(--zfi-accent);
+    }
+
+
+    /* =========================================================
+       FAQ
+    ========================================================== */
+
+    .zfi-faq-wrapper {
+        max-width: 950px;
+
+        margin: 0 auto;
+    }
+
+
+    .zfi-faq-item {
+        overflow: hidden;
+
+        margin-bottom: 13px;
+
+        background: var(--zfi-white);
+
+        border: 1px solid var(--zfi-border);
+        border-radius: 13px;
+
+        box-shadow: 0 7px 22px rgba(12, 74, 121, 0.04);
+    }
+
+
+    .zfi-faq-item summary {
+        position: relative;
+
+        padding: 19px 55px 19px 21px;
+
+        color: var(--zfi-primary);
+
+        font-size: 14px;
+        font-weight: 700;
+
+        cursor: pointer;
+        list-style: none;
+    }
+
+
+    .zfi-faq-item summary::-webkit-details-marker {
+        display: none;
+    }
+
+
+    .zfi-faq-item summary::after {
+        content: "+";
+
+        position: absolute;
+        top: 14px;
+        right: 18px;
+
+        width: 32px;
+        height: 32px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        color: var(--zfi-primary);
+        background: var(--zfi-light);
+
+        border-radius: 50%;
+
+        font-size: 18px;
+    }
+
+
+    .zfi-faq-item[open] summary::after {
+        content: "−";
+
+        color: var(--zfi-white);
+        background: var(--zfi-primary);
+    }
+
+
+    .zfi-faq-answer {
+        padding: 0 21px 20px;
+
+        color: var(--zfi-text);
+
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+
+    .zfi-faq-answer a {
+        color: var(--zfi-primary);
+
+        font-weight: 700;
+
+        text-decoration: none;
+    }
+
+
+    .zfi-faq-answer a:hover {
+        color: var(--zfi-accent);
+    }
+
+
+    /* =========================================================
+       FINAL CTA
+    ========================================================== */
+
+    .zfi-final-application {
+        padding: 65px 0 90px;
+
+        background: var(--zfi-white);
+    }
+
+
+    .zfi-final-box {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 30px;
+
+        padding: 38px 40px;
+
+        background: var(--zfi-light);
+
+        border: 1px solid var(--zfi-border);
+        border-radius: 19px;
+    }
+
+
+    .zfi-final-box h2 {
+        margin: 0 0 8px;
+
+        color: var(--zfi-primary);
+
+        font-size: clamp(25px, 3vw, 34px);
+        font-weight: 700;
+    }
+
+
+    .zfi-final-box p {
+        max-width: 700px;
+
+        margin: 0;
+
+        color: var(--zfi-text);
+
+        font-size: 14px;
+        line-height: 1.75;
+    }
+
+
+    .zfi-final-box .zfi-button {
+        flex-shrink: 0;
+    }
+
+
+    /* =========================================================
+       RESPONSIVE
+    ========================================================== */
+
+    @media (max-width: 991.98px) {
+
+        .zfi-section {
+            padding: 70px 0;
+        }
+
+
+        .zfi-callout-card {
+            margin-top: 35px;
+        }
+
+
+        .zfi-final-box {
+            align-items: flex-start;
+            flex-direction: column;
+        }
+
+    }
+
+
+    @media (max-width: 767.98px) {
+
+        .zfi-page-header {
+            width: 100%;
+            height: 350px;
+            min-height: 350px;
+        }
+
+
+        .zfi-page-header h1 {
+            font-size: 35px;
+        }
+
+
+        .zfi-page-header p {
+            font-size: 15px;
+        }
+
+
+        .zfi-section {
+            padding: 60px 0;
+        }
+
+
+        .zfi-section-heading {
+            margin-bottom: 35px;
+        }
+
+
+        .zfi-info-card {
+            padding: 25px 21px;
+        }
+
+
+        .zfi-callout-card {
+            padding: 28px 23px;
+        }
+
+
+        .zfi-path-tabs {
+            flex-direction: column;
+        }
+
+
+        .zfi-path-tab {
+            width: 100%;
+        }
+
+
+        .zfi-final-application {
+            padding: 55px 0 70px;
+        }
+
+
+        .zfi-final-box {
+            padding: 30px 25px;
+        }
+
+
+        .zfi-final-box .zfi-button {
+            width: 100%;
+        }
+
+    }
+
+
+    @media (max-width: 575.98px) {
+
+        .zfi-page-header {
+            height: 350px;
+            min-height: 350px;
+        }
+
+
+        .zfi-page-header h1 {
+            font-size: 29px;
+        }
+
+
+        .zfi-breadcrumb {
+            font-size: 10px;
+        }
+
+
+        .zfi-section-title {
+            font-size: 29px;
+        }
+
+
+        .zfi-partner-card,
+        .zfi-feature-card,
+        .zfi-info-card,
+        .zfi-table-card {
+            border-radius: 13px;
+        }
+
+
+        .zfi-callout-actions {
+            flex-direction: column;
+        }
+
+
+        .zfi-callout-actions .zfi-button {
+            width: 100%;
+        }
+
+    }
+
 </style>
 
+
 <body>
+
 @include('layouts.home.header')
 @include('layouts.home.preloader')
 
-<main class="f-page" id="content">
-<header class="f-hero"><div class="f-container"><div class="f-hero__content f-reveal"><span class="f-eyebrow">Faith · Scholarship · Service</span><h1>ZFI Muslim Philanthropy and Humanitarian Studies Fellowship</h1><p>A funded academic pathway cultivating ethical, faith-driven leaders who will shape Muslim philanthropy and humanitarian work around the world.</p><nav class="f-breadcrumbs" aria-label="Breadcrumb"><a href="{{ url('/') }}">Home</a><span>/</span><a href="{{ url('/programs') }}">Programs</a><span>/</span><span>Fellowship</span></nav></div></div></header>
 
-<div class="f-jump-wrap"><nav class="f-container f-jump" aria-label="Page navigation"><a href="#introduction">Introduction</a><a href="#partners">Partners</a><a href="#features">Features</a><a href="#pathways">Pathways</a><a href="#requirements">Requirements</a><a href="#faq">FAQ</a></nav></div>
+<main>
 
-<section class="f-section" id="introduction" aria-labelledby="intro-title"><div class="f-container f-intro">
-    <div class="f-intro__copy f-reveal"><span class="f-kicker">A fellowship bridging faith and academia</span><h2 class="f-title" id="intro-title">Lead with purpose, compassion, and integrity</h2><p>The ZFI Muslim Philanthropy and Humanitarian Studies Fellowship is an academic initiative designed to cultivate ethical, faith-driven leaders who can transform Muslim philanthropy and humanitarian work globally.</p><p>Fellows engage in a rigorous pathway that combines modern philanthropic studies with Islamic humanitarian principles. Through graduate education, practical leadership training, research, and publication, the fellowship prepares participants to serve humanity with knowledge and compassion.</p><p>Graduate Certificate candidates may work toward dual certificates, while Master of Arts candidates can progress toward graduate credentials from both ZFI and Indiana University.</p></div>
-    <aside class="f-callout f-reveal"><span class="f-eyebrow">Your journey begins here</span><h3>Join a global network of change-makers</h3><p>Build academic expertise, professional capability, and a meaningful scholarly contribution to the future of philanthropy and humanitarian leadership.</p><div class="f-callout__actions"><a class="f-button f-button--light" href="{{ url('/admissions') }}">Apply Through ZFI</a><a class="f-button f-button--outline" href="https://philanthropy.indianapolis.iu.edu/institutes/muslim-initiative/fellowships-awards/zfi-fellowship/index.html" target="_blank" rel="noopener noreferrer">View IU Details</a></div></aside>
-</div></section>
+    {{-- =========================================================
+         PAGE HEADER
+    ========================================================== --}}
 
-<section class="f-section f-section--soft" id="partners" aria-labelledby="partners-title"><div class="f-container"><div class="f-center f-reveal"><span class="f-kicker">A four-partner collaboration</span><h2 class="f-title" id="partners-title">Partners advancing Muslim philanthropy</h2><p>Four institutions contribute funding, scholarship, research leadership, and graduate education to this distinctive fellowship.</p></div><div class="f-partners">
-    <article class="f-partner f-reveal"><span>ZFA</span><h3>Zakat Foundation of America</h3><p>Funds the fellowship and advances faith-based humanitarian service globally.</p></article><article class="f-partner f-reveal"><span>IU</span><h3>Indiana University</h3><p>Home to the Lilly Family School of Philanthropy and its pioneering philanthropy programs.</p></article><article class="f-partner f-reveal"><span>MPI</span><h3>Muslim Philanthropy Initiative</h3><p>Advances research, thought leadership, and initiatives strengthening Muslim philanthropy.</p></article><article class="f-partner f-reveal"><span>ZFI</span><h3>Zakat Foundation Institute</h3><p>Advances Islamic scholarship through graduate humanitarian and philanthropic education.</p></article>
-</div></div></section>
+    <section
+        class="zfi-page-header"
+        aria-labelledby="fellowship-page-title"
+    >
 
-<section class="f-section" id="features" aria-labelledby="features-title"><div class="f-container"><div class="f-center f-reveal"><span class="f-kicker">Fellowship experience</span><h2 class="f-title" id="features-title">What makes the fellowship distinctive</h2></div><div class="f-features">
-    <article class="f-feature f-reveal"><span class="f-feature__icon">01</span><h3>Funded Pathway</h3><p>Approved Indiana University tuition is supported through the collaboration among ZFA, ZFI, and IU.</p></article><article class="f-feature f-reveal"><span class="f-feature__icon">02</span><h3>Multiple Credentials</h3><p>Pursue complementary graduate credentials in humanitarian leadership and philanthropic studies.</p></article><article class="f-feature f-reveal"><span class="f-feature__icon">03</span><h3>Online Access</h3><p>Complete coursework online through an asynchronous format designed for a global cohort.</p></article><article class="f-feature f-reveal"><span class="f-feature__icon">04</span><h3>Research &amp; Publication</h3><p>Develop a white paper and book chapter for publication through ZFI.</p></article>
-</div></div></section>
+        <div class="container">
 
-<section class="f-section f-section--soft" id="pathways" aria-labelledby="pathways-title"><div class="f-container"><div class="f-center f-reveal"><span class="f-kicker">Choose your academic route</span><h2 class="f-title" id="pathways-title">Fellowship Pathways</h2><p>Review the Graduate Certificate and Master of Arts pathways separately.</p></div>
-    <div class="f-path-tabs f-reveal" role="tablist"><button class="f-tab is-active" type="button" data-path="certificate" role="tab" aria-selected="true">Graduate Certificate Pathway</button><button class="f-tab" type="button" data-path="masters" role="tab" aria-selected="false">Master of Arts Pathway</button></div>
+            <div class="zfi-page-header-content">
 
-    <div class="f-path-panel is-active" id="certificate">
-        <div class="f-path-head"><div class="f-panel"><h3>Dual Graduate Certificates</h3><p>Certificate fellows can pursue two complementary credentials through ZFI and Indiana University.</p><div class="f-credentials"><div class="f-credential"><strong>15 credits:</strong> Graduate Certificate in Muslim Philanthropy and Humanitarian Studies — ZFI</div><div class="f-credential"><strong>12 credits:</strong> Graduate Certificate in Philanthropic Studies — Indiana University</div></div></div><div class="f-panel"><h3>Certificate Highlights</h3><ul class="f-checklist"><li>Dual credential pathway.</li><li>100% online, asynchronous learning.</li><li>Indiana University tuition support for approved fellowship courses.</li><li>White paper and book chapter contribution.</li><li>Pathway toward Master of Arts degrees.</li></ul></div></div>
-        <div class="f-table-card"><div class="f-table-scroll"><table class="f-table"><thead><tr><th>Term</th><th>Institution</th><th>Code</th><th>Course</th><th>Credits</th><th>ZFI Cert.</th><th>IU Cert.</th></tr></thead><tbody>
-            <tr><td>Fall 1</td><td>ZFI</td><td>HL501</td><td>Realizing the Localization Agenda</td><td>3</td><td class="f-yes">Yes</td><td class="f-no">No</td></tr><tr><td>Spring 1</td><td>ZFI</td><td>HL502</td><td>Understanding the Global Institutions of Aid and Development</td><td>3</td><td class="f-yes">Yes</td><td class="f-no">No</td></tr><tr><td>Summer 1</td><td>IU</td><td>PHST-P521</td><td>Nonprofit and Voluntary Sector</td><td>3</td><td class="f-no">No</td><td class="f-yes">Yes</td></tr><tr><td>Summer 1</td><td>IU</td><td>PHST-P558</td><td>Principles and Practices of Fundraising</td><td>3</td><td class="f-no">No</td><td class="f-yes">Yes</td></tr><tr><td>Fall 2</td><td>IU</td><td>PHST-P536</td><td>Muslim Philanthropy</td><td>3</td><td class="f-yes">Yes</td><td class="f-no">No</td></tr><tr><td>Fall 2</td><td>IU</td><td>PHST-P537</td><td>Muslim Humanitarianism</td><td>3</td><td class="f-yes">Yes</td><td class="f-no">No</td></tr><tr><td>Spring 2</td><td>IU</td><td>PHST-P532</td><td>Applying Ethics in Philanthropy</td><td>3</td><td class="f-no">No</td><td class="f-yes">Yes</td></tr><tr><td>Spring 2</td><td>IU</td><td>PHST-P538</td><td>Muslim Philanthropic and Humanitarian Leadership Capstone</td><td>3</td><td class="f-yes">Yes</td><td class="f-yes">Yes</td></tr>
-        </tbody></table></div><div class="f-table-summary"><span>ZFI Certificate: 15 credits</span><span>IU Certificate: 12 credits</span></div></div>
+                <nav
+                    class="zfi-breadcrumb"
+                    aria-label="Breadcrumb"
+                >
+
+                    <a href="{{ url('/') }}">
+                        Home
+                    </a>
+
+                    <span class="separator">
+                        /
+                    </span>
+
+                    <a href="{{ url('/programs') }}">
+                        Programs
+                    </a>
+
+                    <span class="separator">
+                        /
+                    </span>
+
+                    <strong>
+                        Fellowship
+                    </strong>
+
+                </nav>
+
+
+                <h1 id="fellowship-page-title">
+                    ZFI Muslim Philanthropy and Humanitarian Studies Fellowship
+                </h1>
+
+
+                <p>
+                    A funded academic pathway cultivating ethical,
+                    faith-driven leaders prepared to advance Muslim
+                    philanthropy and humanitarian service around the world.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    {{-- =========================================================
+         PAGE NAVIGATION
+    ========================================================== --}}
+
+    <div class="zfi-program-nav-wrapper">
+
+        <div class="container">
+
+            <nav
+                class="zfi-program-nav"
+                aria-label="Fellowship page navigation"
+            >
+
+                <a href="#introduction">
+                    Introduction
+                </a>
+
+                <a href="#partners">
+                    Partners
+                </a>
+
+                <a href="#features">
+                    Features
+                </a>
+
+                <a href="#pathways">
+                    Pathways
+                </a>
+
+                <a href="#requirements">
+                    Requirements
+                </a>
+
+                <a href="#faq">
+                    FAQ
+                </a>
+
+            </nav>
+
+        </div>
+
     </div>
 
-    <div class="f-path-panel" id="masters">
-        <div class="f-path-head"><div class="f-panel"><h3>Graduate Certificates &amp; Master’s Degrees</h3><p>The Master of Arts route builds from the certificate pathway toward advanced degrees in humanitarian leadership and philanthropic studies.</p><div class="f-credentials"><div class="f-credential">Graduate Certificate — ZFI: <strong>15 credits</strong></div><div class="f-credential">M.A. in Humanitarian Leadership — ZFI: <strong>30 credits</strong></div><div class="f-credential">Graduate Certificate — IU: <strong>12 credits</strong></div><div class="f-credential">M.A. in Philanthropic Studies — IU: <strong>36 credits</strong></div></div></div><div class="f-panel"><h3>Master of Arts Highlights</h3><ul class="f-checklist"><li>Multiple graduate credentials from ZFI and IU.</li><li>Up to approximately three years.</li><li>Online, flexible, and globally connected.</li><li>IU tuition support for the approved fellowship pathway.</li><li>White paper and book chapter publication requirement.</li></ul></div></div>
-        <div class="f-table-card"><div class="f-table-scroll"><table class="f-table"><thead><tr><th>Institution</th><th>Term</th><th>Code</th><th>Course</th><th>Credits</th><th>ZFI M.A.</th><th>IU M.A.</th></tr></thead><tbody>
-            <tr><td>ZFI</td><td>Fall 1</td><td>HL501</td><td>Realizing the Localization Agenda</td><td>3</td><td class="f-yes">Yes</td><td class="f-no">—</td></tr><tr><td>ZFI</td><td>Fall 1</td><td>HL506</td><td>Humanitarian Leadership Writing I</td><td>3</td><td class="f-yes">Yes</td><td class="f-no">—</td></tr><tr><td>ZFI</td><td>Spring 1</td><td>HL502</td><td>Understanding the Global Institutions of Aid and Development</td><td>3</td><td class="f-yes">Yes</td><td class="f-no">—</td></tr><tr><td>ZFI</td><td>Spring 1</td><td>HL507</td><td>Humanitarian Leadership Writing II</td><td>3</td><td class="f-yes">Yes</td><td class="f-no">—</td></tr><tr><td>IU</td><td>Summer 1</td><td>—</td><td>Nonprofit and Voluntary Sector</td><td>—</td><td class="f-no">—</td><td class="f-yes">Yes</td></tr><tr><td>IU</td><td>Summer 1</td><td>—</td><td>Principles and Practices of Fundraising</td><td>3</td><td class="f-no">—</td><td class="f-yes">Yes</td></tr><tr><td>IU</td><td>Fall 2</td><td>HL503</td><td>Muslim Philanthropy</td><td>3</td><td class="f-yes">Yes</td><td class="f-yes">Yes</td></tr><tr><td>IU</td><td>Fall 2</td><td>HL505</td><td>Muslim Humanitarianism</td><td>3</td><td class="f-yes">Yes</td><td class="f-yes">Yes</td></tr><tr><td>IU</td><td>Spring 2</td><td>—</td><td>Ethics and Values in Philanthropy</td><td>3</td><td class="f-no">—</td><td class="f-yes">Yes</td></tr><tr><td>IU</td><td>Spring 2</td><td>HL504</td><td>Muslim Philanthropic and Humanitarian Leadership Capstone</td><td>3</td><td class="f-yes">Yes</td><td class="f-yes">Yes</td></tr><tr><td>ZFI</td><td>Summer 2</td><td>HL508</td><td>Humanitarian Leadership Portfolio</td><td>6</td><td class="f-yes">Yes</td><td class="f-no">—</td></tr><tr><td>IU</td><td>Fall 3</td><td>HL509</td><td>Internship</td><td>3</td><td class="f-yes">Yes</td><td class="f-yes">Yes</td></tr><tr><td>IU</td><td>Fall 3</td><td>—</td><td>IU Requirement</td><td>3</td><td class="f-no">—</td><td class="f-yes">Yes</td></tr><tr><td>IU</td><td>Spring 3</td><td>—</td><td>IU Requirement</td><td>3</td><td class="f-no">—</td><td class="f-yes">Yes</td></tr><tr><td>IU</td><td>Summer 3</td><td>—</td><td>IU Requirement</td><td>3</td><td class="f-no">—</td><td class="f-yes">Yes</td></tr>
-        </tbody></table></div><div class="f-table-summary"><span>ZFI: Certificate 15 · M.A. 30 credits</span><span>IU: Certificate 12 · M.A. 36 credits</span></div></div>
-    </div>
-</div></section>
 
-<section class="f-section" id="requirements" aria-labelledby="requirements-title"><div class="f-container"><div class="f-center f-reveal"><span class="f-kicker">Eligibility and continuation</span><h2 class="f-title" id="requirements-title">Maintain Your Fellowship</h2><p>Admission to ZFI and Indiana University is handled independently, and fellows must remain in good academic and professional standing.</p></div><div class="f-path-head">
-    <div class="f-panel f-reveal"><h3>Eligibility</h3><ul class="f-checklist"><li>Be admitted to the relevant ZFI Graduate Certificate or Master of Arts program.</li><li>Independently secure admission to the corresponding Indiana University program. Admission to ZFI does not guarantee admission to IU.</li><li>Demonstrate strong interest in Islam, Muslim philanthropy, nonprofits, or humanitarian work.</li><li>Students already admitted to an eligible IU program may also apply for the Master of Arts fellowship route.</li></ul></div>
-    <div class="f-panel f-reveal"><h3>Continuation Requirements</h3><ul class="f-checklist"><li>Maintain a minimum cumulative GPA of 3.0 or the required B+ course standard.</li><li>Maintain continuity between ZFI and IU admissions.</li><li>Uphold the professional conduct standards of both institutions.</li><li>Complete all academic and fellowship participation requirements.</li><li>Submit an unofficial IU transcript to ZFI at the end of each IU semester.</li></ul><p class="f-alert"><strong>Important:</strong> Failure to maintain eligibility may result in discontinuation of fellowship funding.</p></div>
-</div></div></section>
 
-<section class="f-section f-section--soft" id="faq" aria-labelledby="faq-title"><div class="f-container"><div class="f-center f-reveal"><span class="f-kicker">Helpful information</span><h2 class="f-title" id="faq-title">Frequently Asked Questions</h2></div><div class="f-faq">
-    <details class="f-reveal"><summary>How do I apply to ZFI?</summary><div class="f-answer">Review the program requirements and submit your application through the <a href="{{ url('/admissions') }}">ZFI admissions page</a>. Supporting documents should be attached to the online application.</div></details><details class="f-reveal"><summary>Does admission to ZFI guarantee admission to Indiana University?</summary><div class="f-answer">No. Candidates must meet IU’s requirements and secure admission independently. ZFI admission does not guarantee IU admission.</div></details><details class="f-reveal"><summary>Can I complete the fellowship online?</summary><div class="f-answer">The published fellowship pathway is designed for online, asynchronous study, making it accessible to students in different locations.</div></details><details class="f-reveal"><summary>What scholarly work do fellows complete?</summary><div class="f-answer">Fellows produce a white paper and a book chapter for publication through ZFI.</div></details><details class="f-reveal"><summary>Where should late supporting documents be sent?</summary><div class="f-answer">If documents are submitted after the application, contact the Admissions Department at <a href="mailto:admissions@zfinstitute.com">admissions@zfinstitute.com</a>. Fellowship questions may also be directed to <a href="mailto:program.manager@zfinstitute.com">program.manager@zfinstitute.com</a>.</div></details>
-</div></div></section>
+    {{-- =========================================================
+         INTRODUCTION
+    ========================================================== --}}
 
-<section class="f-cta"><div class="f-container"><div class="f-cta__inner f-reveal"><div><h2>Join a global community of purpose-led leaders</h2><p>Begin a graduate pathway that connects academic excellence, Islamic humanitarian principles, and practical leadership.</p></div><a class="f-button f-button--light" href="{{ url('/admissions') }}">View Admissions</a></div></div></section>
+    <section
+        class="zfi-section zfi-bg-white"
+        id="introduction"
+    >
+
+        <div class="container">
+
+            <div class="row align-items-start">
+
+
+                <div class="col-lg-7">
+
+                    <div class="zfi-intro-content">
+
+                        <span class="zfi-section-label">
+                            Faith, Scholarship & Service
+                        </span>
+
+
+                        <h2 class="zfi-section-title">
+                            Lead With Purpose, Compassion & Integrity
+                        </h2>
+
+
+                        <p>
+                            The ZFI Muslim Philanthropy and Humanitarian
+                            Studies Fellowship is an academic initiative
+                            designed to cultivate ethical, faith-driven
+                            leaders who can transform Muslim philanthropy
+                            and humanitarian work globally.
+                        </p>
+
+
+                        <p>
+                            Fellows engage in a rigorous pathway that
+                            combines modern philanthropic studies with
+                            Islamic humanitarian principles.
+                        </p>
+
+
+                        <p>
+                            Through graduate education, practical leadership
+                            training, research, and publication, the fellowship
+                            prepares participants to serve humanity with
+                            knowledge and compassion.
+                        </p>
+
+
+                        <p>
+                            Graduate Certificate candidates may work toward
+                            dual certificates, while Master of Arts candidates
+                            can progress toward graduate credentials from
+                            both ZFI and Indiana University.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="col-lg-5">
+
+                    <aside class="zfi-callout-card">
+
+                        <div class="zfi-callout-content">
+
+                            <span class="zfi-callout-label">
+                                Your Journey Begins Here
+                            </span>
+
+
+                            <h3>
+                                Join a Global Network of Change-Makers
+                            </h3>
+
+
+                            <p>
+                                Build academic expertise, professional
+                                capability, and a meaningful scholarly
+                                contribution to the future of philanthropy
+                                and humanitarian leadership.
+                            </p>
+
+
+                            <div class="zfi-callout-actions">
+
+                                <a
+                                    href="{{ url('/admissions') }}"
+                                    class="zfi-button zfi-button-primary"
+                                >
+                                    Apply Through ZFI
+                                </a>
+
+
+                                <a
+                                    href="https://philanthropy.indianapolis.iu.edu/institutes/muslim-initiative/fellowships-awards/zfi-fellowship/index.html"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="zfi-button zfi-button-outline"
+                                >
+                                    View IU Details
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </aside>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    {{-- =========================================================
+         PARTNERS
+    ========================================================== --}}
+
+    <section
+        class="zfi-section zfi-bg-light"
+        id="partners"
+    >
+
+        <div class="container">
+
+            <div class="zfi-section-heading">
+
+                <span class="zfi-section-label">
+                    Collaborative Network
+                </span>
+
+
+                <h2 class="zfi-section-title">
+                    Partners Advancing Muslim Philanthropy
+                </h2>
+
+
+                <p class="zfi-section-description">
+                    Four institutions contribute funding, scholarship,
+                    research leadership, and graduate education to this
+                    distinctive fellowship pathway.
+                </p>
+
+            </div>
+
+
+
+            <div class="row">
+
+
+                <div class="col-lg-3 col-md-6 mb-4">
+
+                    <article class="zfi-partner-card">
+
+                        <div class="zfi-partner-code">
+                            ZFA
+                        </div>
+
+
+                        <h3>
+                            Zakat Foundation of America
+                        </h3>
+
+
+                        <p>
+                            Funds the fellowship and advances
+                            faith-based humanitarian service globally.
+                        </p>
+
+                    </article>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-6 mb-4">
+
+                    <article class="zfi-partner-card">
+
+                        <div class="zfi-partner-code">
+                            IU
+                        </div>
+
+
+                        <h3>
+                            Indiana University
+                        </h3>
+
+
+                        <p>
+                            Home to the Lilly Family School of
+                            Philanthropy and its pioneering
+                            philanthropy programs.
+                        </p>
+
+                    </article>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-6 mb-4">
+
+                    <article class="zfi-partner-card">
+
+                        <div class="zfi-partner-code">
+                            MPI
+                        </div>
+
+
+                        <h3>
+                            Muslim Philanthropy Initiative
+                        </h3>
+
+
+                        <p>
+                            Advances research, thought leadership,
+                            and initiatives strengthening Muslim
+                            philanthropy.
+                        </p>
+
+                    </article>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-6 mb-4">
+
+                    <article class="zfi-partner-card">
+
+                        <div class="zfi-partner-code">
+                            ZFI
+                        </div>
+
+
+                        <h3>
+                            Zakat Foundation Institute
+                        </h3>
+
+
+                        <p>
+                            Advances Islamic scholarship through
+                            graduate humanitarian and philanthropic
+                            education.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    {{-- =========================================================
+         FELLOWSHIP FEATURES
+    ========================================================== --}}
+
+    <section
+        class="zfi-section zfi-bg-white"
+        id="features"
+    >
+
+        <div class="container">
+
+            <div class="zfi-section-heading">
+
+                <span class="zfi-section-label">
+                    Fellowship Experience
+                </span>
+
+
+                <h2 class="zfi-section-title">
+                    What Makes the Fellowship Distinctive
+                </h2>
+
+
+                <p class="zfi-section-description">
+                    A graduate experience combining funded education,
+                    multiple academic credentials, global access,
+                    research, and professional development.
+                </p>
+
+            </div>
+
+
+
+            <div class="row">
+
+
+                <div class="col-lg-3 col-md-6 mb-4">
+
+                    <article class="zfi-feature-card">
+
+                        <div class="zfi-feature-number">
+                            01
+                        </div>
+
+
+                        <h3>
+                            Funded Pathway
+                        </h3>
+
+
+                        <p>
+                            Approved Indiana University tuition is
+                            supported through the collaboration among
+                            ZFA, ZFI, and IU.
+                        </p>
+
+                    </article>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-6 mb-4">
+
+                    <article class="zfi-feature-card">
+
+                        <div class="zfi-feature-number">
+                            02
+                        </div>
+
+
+                        <h3>
+                            Multiple Credentials
+                        </h3>
+
+
+                        <p>
+                            Pursue complementary graduate credentials
+                            in humanitarian leadership and philanthropic
+                            studies.
+                        </p>
+
+                    </article>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-6 mb-4">
+
+                    <article class="zfi-feature-card">
+
+                        <div class="zfi-feature-number">
+                            03
+                        </div>
+
+
+                        <h3>
+                            Online Access
+                        </h3>
+
+
+                        <p>
+                            Complete coursework online through an
+                            asynchronous format designed for a
+                            global cohort.
+                        </p>
+
+                    </article>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-6 mb-4">
+
+                    <article class="zfi-feature-card">
+
+                        <div class="zfi-feature-number">
+                            04
+                        </div>
+
+
+                        <h3>
+                            Research & Publication
+                        </h3>
+
+
+                        <p>
+                            Develop a white paper and book chapter
+                            for publication through ZFI.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    {{-- =========================================================
+         FELLOWSHIP PATHWAYS
+    ========================================================== --}}
+
+    <section
+        class="zfi-section zfi-bg-light"
+        id="pathways"
+    >
+
+        <div class="container">
+
+            <div class="zfi-section-heading">
+
+                <span class="zfi-section-label">
+                    Academic Routes
+                </span>
+
+
+                <h2 class="zfi-section-title">
+                    Fellowship Pathways
+                </h2>
+
+
+                <p class="zfi-section-description">
+                    Review the Graduate Certificate and Master of Arts
+                    fellowship pathways separately.
+                </p>
+
+            </div>
+
+
+
+            {{-- =================================================
+                 PATHWAY TABS
+            ================================================== --}}
+
+            <div
+                class="zfi-path-tabs"
+                role="tablist"
+                aria-label="Fellowship pathways"
+            >
+
+                <button
+                    class="zfi-path-tab is-active"
+                    type="button"
+                    data-path="zfi-certificate-path"
+                    role="tab"
+                    aria-selected="true"
+                >
+                    Graduate Certificate Pathway
+                </button>
+
+
+                <button
+                    class="zfi-path-tab"
+                    type="button"
+                    data-path="zfi-masters-path"
+                    role="tab"
+                    aria-selected="false"
+                >
+                    Master of Arts Pathway
+                </button>
+
+            </div>
+
+
+
+            {{-- =================================================
+                 CERTIFICATE PATHWAY
+            ================================================== --}}
+
+            <div
+                class="zfi-path-panel is-active"
+                id="zfi-certificate-path"
+            >
+
+                <div class="row align-items-stretch mb-4">
+
+
+                    <div class="col-lg-6 mb-4">
+
+                        <div class="zfi-info-card">
+
+                            <span class="zfi-section-label">
+                                Certificate Pathway
+                            </span>
+
+
+                            <h3>
+                                Dual Graduate Certificates
+                            </h3>
+
+
+                            <p>
+                                Certificate fellows can pursue two
+                                complementary credentials through ZFI
+                                and Indiana University.
+                            </p>
+
+
+                            <div class="zfi-credentials">
+
+                                <div class="zfi-credential">
+
+                                    <strong>
+                                        15 credits:
+                                    </strong>
+
+                                    Graduate Certificate in Muslim
+                                    Philanthropy and Humanitarian
+                                    Studies — ZFI
+
+                                </div>
+
+
+                                <div class="zfi-credential">
+
+                                    <strong>
+                                        12 credits:
+                                    </strong>
+
+                                    Graduate Certificate in
+                                    Philanthropic Studies —
+                                    Indiana University
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="col-lg-6 mb-4">
+
+                        <div class="zfi-info-card">
+
+                            <h3>
+                                Certificate Highlights
+                            </h3>
+
+
+                            <ul class="zfi-checklist">
+
+                                <li>
+                                    Dual credential pathway.
+                                </li>
+
+                                <li>
+                                    100% online, asynchronous learning.
+                                </li>
+
+                                <li>
+                                    Indiana University tuition support
+                                    for approved fellowship courses.
+                                </li>
+
+                                <li>
+                                    White paper and book chapter contribution.
+                                </li>
+
+                                <li>
+                                    Pathway toward Master of Arts degrees.
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                {{-- =============================================
+                     CERTIFICATE TABLE
+                ============================================== --}}
+
+                <div class="zfi-table-card">
+
+                    <div class="zfi-table-responsive">
+
+                        <table class="zfi-table">
+
+                            <thead>
+
+                                <tr>
+
+                                    <th>Term</th>
+
+                                    <th>Institution</th>
+
+                                    <th>Code</th>
+
+                                    <th>Course</th>
+
+                                    <th>Credits</th>
+
+                                    <th>ZFI Cert.</th>
+
+                                    <th>IU Cert.</th>
+
+                                </tr>
+
+                            </thead>
+
+
+                            <tbody>
+
+                                <tr>
+                                    <td>Fall 1</td>
+                                    <td>ZFI</td>
+                                    <td>HL501</td>
+                                    <td>Realizing the Localization Agenda</td>
+                                    <td>3</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                    <td class="zfi-table-no">No</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Spring 1</td>
+                                    <td>ZFI</td>
+                                    <td>HL502</td>
+                                    <td>
+                                        Understanding the Global Institutions
+                                        of Aid and Development
+                                    </td>
+                                    <td>3</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                    <td class="zfi-table-no">No</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Summer 1</td>
+                                    <td>IU</td>
+                                    <td>PHST-P521</td>
+                                    <td>Nonprofit and Voluntary Sector</td>
+                                    <td>3</td>
+                                    <td class="zfi-table-no">No</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Summer 1</td>
+                                    <td>IU</td>
+                                    <td>PHST-P558</td>
+                                    <td>
+                                        Principles and Practices of Fundraising
+                                    </td>
+                                    <td>3</td>
+                                    <td class="zfi-table-no">No</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Fall 2</td>
+                                    <td>IU</td>
+                                    <td>PHST-P536</td>
+                                    <td>Muslim Philanthropy</td>
+                                    <td>3</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                    <td class="zfi-table-no">No</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Fall 2</td>
+                                    <td>IU</td>
+                                    <td>PHST-P537</td>
+                                    <td>Muslim Humanitarianism</td>
+                                    <td>3</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                    <td class="zfi-table-no">No</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Spring 2</td>
+                                    <td>IU</td>
+                                    <td>PHST-P532</td>
+                                    <td>Applying Ethics in Philanthropy</td>
+                                    <td>3</td>
+                                    <td class="zfi-table-no">No</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Spring 2</td>
+                                    <td>IU</td>
+                                    <td>PHST-P538</td>
+                                    <td>
+                                        Muslim Philanthropic and Humanitarian
+                                        Leadership Capstone
+                                    </td>
+                                    <td>3</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+
+                    <div class="zfi-table-summary">
+
+                        <span>
+                            ZFI Certificate: 15 Credits
+                        </span>
+
+                        <span>
+                            IU Certificate: 12 Credits
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            {{-- =================================================
+                 MASTER OF ARTS PATHWAY
+            ================================================== --}}
+
+            <div
+                class="zfi-path-panel"
+                id="zfi-masters-path"
+            >
+
+                <div class="row align-items-stretch mb-4">
+
+
+                    <div class="col-lg-6 mb-4">
+
+                        <div class="zfi-info-card">
+
+                            <span class="zfi-section-label">
+                                Master of Arts Pathway
+                            </span>
+
+
+                            <h3>
+                                Graduate Certificates & Master's Degrees
+                            </h3>
+
+
+                            <p>
+                                The Master of Arts route builds from
+                                the certificate pathway toward advanced
+                                degrees in humanitarian leadership and
+                                philanthropic studies.
+                            </p>
+
+
+                            <div class="zfi-credentials">
+
+                                <div class="zfi-credential">
+                                    Graduate Certificate — ZFI:
+                                    <strong>15 credits</strong>
+                                </div>
+
+                                <div class="zfi-credential">
+                                    M.A. in Humanitarian Leadership — ZFI:
+                                    <strong>30 credits</strong>
+                                </div>
+
+                                <div class="zfi-credential">
+                                    Graduate Certificate — IU:
+                                    <strong>12 credits</strong>
+                                </div>
+
+                                <div class="zfi-credential">
+                                    M.A. in Philanthropic Studies — IU:
+                                    <strong>36 credits</strong>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="col-lg-6 mb-4">
+
+                        <div class="zfi-info-card">
+
+                            <h3>
+                                Master of Arts Highlights
+                            </h3>
+
+
+                            <ul class="zfi-checklist">
+
+                                <li>
+                                    Multiple graduate credentials
+                                    from ZFI and IU.
+                                </li>
+
+                                <li>
+                                    Up to approximately three years.
+                                </li>
+
+                                <li>
+                                    Online, flexible, and globally connected.
+                                </li>
+
+                                <li>
+                                    IU tuition support for the approved
+                                    fellowship pathway.
+                                </li>
+
+                                <li>
+                                    White paper and book chapter
+                                    publication requirement.
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                {{-- =============================================
+                     MASTER TABLE
+                ============================================== --}}
+
+                <div class="zfi-table-card">
+
+                    <div class="zfi-table-responsive">
+
+                        <table class="zfi-table">
+
+                            <thead>
+
+                                <tr>
+
+                                    <th>Institution</th>
+
+                                    <th>Term</th>
+
+                                    <th>Code</th>
+
+                                    <th>Course</th>
+
+                                    <th>Credits</th>
+
+                                    <th>ZFI M.A.</th>
+
+                                    <th>IU M.A.</th>
+
+                                </tr>
+
+                            </thead>
+
+
+                            <tbody>
+
+                                <tr>
+                                    <td>ZFI</td>
+                                    <td>Fall 1</td>
+                                    <td>HL501</td>
+                                    <td>Realizing the Localization Agenda</td>
+                                    <td>3</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                    <td class="zfi-table-no">—</td>
+                                </tr>
+
+                                <tr>
+                                    <td>ZFI</td>
+                                    <td>Fall 1</td>
+                                    <td>HL506</td>
+                                    <td>Humanitarian Leadership Writing I</td>
+                                    <td>3</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                    <td class="zfi-table-no">—</td>
+                                </tr>
+
+                                <tr>
+                                    <td>ZFI</td>
+                                    <td>Spring 1</td>
+                                    <td>HL502</td>
+                                    <td>
+                                        Understanding the Global Institutions
+                                        of Aid and Development
+                                    </td>
+                                    <td>3</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                    <td class="zfi-table-no">—</td>
+                                </tr>
+
+                                <tr>
+                                    <td>ZFI</td>
+                                    <td>Spring 1</td>
+                                    <td>HL507</td>
+                                    <td>Humanitarian Leadership Writing II</td>
+                                    <td>3</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                    <td class="zfi-table-no">—</td>
+                                </tr>
+
+                                <tr>
+                                    <td>IU</td>
+                                    <td>Summer 1</td>
+                                    <td>—</td>
+                                    <td>Nonprofit and Voluntary Sector</td>
+                                    <td>—</td>
+                                    <td class="zfi-table-no">—</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                </tr>
+
+                                <tr>
+                                    <td>IU</td>
+                                    <td>Summer 1</td>
+                                    <td>—</td>
+                                    <td>
+                                        Principles and Practices of Fundraising
+                                    </td>
+                                    <td>3</td>
+                                    <td class="zfi-table-no">—</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                </tr>
+
+                                <tr>
+                                    <td>IU</td>
+                                    <td>Fall 2</td>
+                                    <td>HL503</td>
+                                    <td>Muslim Philanthropy</td>
+                                    <td>3</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                </tr>
+
+                                <tr>
+                                    <td>IU</td>
+                                    <td>Fall 2</td>
+                                    <td>HL505</td>
+                                    <td>Muslim Humanitarianism</td>
+                                    <td>3</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                </tr>
+
+                                <tr>
+                                    <td>IU</td>
+                                    <td>Spring 2</td>
+                                    <td>—</td>
+                                    <td>Ethics and Values in Philanthropy</td>
+                                    <td>3</td>
+                                    <td class="zfi-table-no">—</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                </tr>
+
+                                <tr>
+                                    <td>IU</td>
+                                    <td>Spring 2</td>
+                                    <td>HL504</td>
+                                    <td>
+                                        Muslim Philanthropic and Humanitarian
+                                        Leadership Capstone
+                                    </td>
+                                    <td>3</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                </tr>
+
+                                <tr>
+                                    <td>ZFI</td>
+                                    <td>Summer 2</td>
+                                    <td>HL508</td>
+                                    <td>Humanitarian Leadership Portfolio</td>
+                                    <td>6</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                    <td class="zfi-table-no">—</td>
+                                </tr>
+
+                                <tr>
+                                    <td>IU</td>
+                                    <td>Fall 3</td>
+                                    <td>HL509</td>
+                                    <td>Internship</td>
+                                    <td>3</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                </tr>
+
+                                <tr>
+                                    <td>IU</td>
+                                    <td>Fall 3</td>
+                                    <td>—</td>
+                                    <td>IU Requirement</td>
+                                    <td>3</td>
+                                    <td class="zfi-table-no">—</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                </tr>
+
+                                <tr>
+                                    <td>IU</td>
+                                    <td>Spring 3</td>
+                                    <td>—</td>
+                                    <td>IU Requirement</td>
+                                    <td>3</td>
+                                    <td class="zfi-table-no">—</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                </tr>
+
+                                <tr>
+                                    <td>IU</td>
+                                    <td>Summer 3</td>
+                                    <td>—</td>
+                                    <td>IU Requirement</td>
+                                    <td>3</td>
+                                    <td class="zfi-table-no">—</td>
+                                    <td class="zfi-table-yes">Yes</td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+
+                    <div class="zfi-table-summary">
+
+                        <span>
+                            ZFI: Certificate 15 · M.A. 30 Credits
+                        </span>
+
+                        <span>
+                            IU: Certificate 12 · M.A. 36 Credits
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    {{-- =========================================================
+         REQUIREMENTS
+    ========================================================== --}}
+
+    <section
+        class="zfi-section zfi-bg-white"
+        id="requirements"
+    >
+
+        <div class="container">
+
+            <div class="zfi-section-heading">
+
+                <span class="zfi-section-label">
+                    Eligibility & Continuation
+                </span>
+
+
+                <h2 class="zfi-section-title">
+                    Maintain Your Fellowship
+                </h2>
+
+
+                <p class="zfi-section-description">
+                    Admission to ZFI and Indiana University is handled
+                    independently, and fellows must remain in good
+                    academic and professional standing.
+                </p>
+
+            </div>
+
+
+
+            <div class="row align-items-stretch">
+
+
+                <div class="col-lg-6 mb-4">
+
+                    <div class="zfi-info-card">
+
+                        <h3>
+                            Eligibility
+                        </h3>
+
+
+                        <ul class="zfi-checklist">
+
+                            <li>
+                                Be admitted to the relevant ZFI Graduate
+                                Certificate or Master of Arts program.
+                            </li>
+
+                            <li>
+                                Independently secure admission to the
+                                corresponding Indiana University program.
+                                Admission to ZFI does not guarantee
+                                admission to IU.
+                            </li>
+
+                            <li>
+                                Demonstrate strong interest in Islam,
+                                Muslim philanthropy, nonprofits, or
+                                humanitarian work.
+                            </li>
+
+                            <li>
+                                Students already admitted to an eligible
+                                IU program may also apply for the Master
+                                of Arts fellowship route.
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="col-lg-6 mb-4">
+
+                    <div class="zfi-info-card">
+
+                        <h3>
+                            Continuation Requirements
+                        </h3>
+
+
+                        <ul class="zfi-checklist">
+
+                            <li>
+                                Maintain a minimum cumulative GPA of
+                                3.0 or the required B+ course standard.
+                            </li>
+
+                            <li>
+                                Maintain continuity between ZFI and
+                                IU admissions.
+                            </li>
+
+                            <li>
+                                Uphold the professional conduct standards
+                                of both institutions.
+                            </li>
+
+                            <li>
+                                Complete all academic and fellowship
+                                participation requirements.
+                            </li>
+
+                            <li>
+                                Submit an unofficial IU transcript to
+                                ZFI at the end of each IU semester.
+                            </li>
+
+                        </ul>
+
+
+                        <div class="zfi-important-note">
+
+                            <strong>
+                                Important:
+                            </strong>
+
+                            Failure to maintain eligibility may result
+                            in discontinuation of fellowship funding.
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    {{-- =========================================================
+         FAQ
+    ========================================================== --}}
+
+    <section
+        class="zfi-section zfi-bg-light"
+        id="faq"
+    >
+
+        <div class="container">
+
+            <div class="zfi-section-heading">
+
+                <span class="zfi-section-label">
+                    Helpful Information
+                </span>
+
+
+                <h2 class="zfi-section-title">
+                    Frequently Asked Questions
+                </h2>
+
+            </div>
+
+
+
+            <div class="zfi-faq-wrapper">
+
+
+                <details class="zfi-faq-item">
+
+                    <summary>
+                        How do I apply to ZFI?
+                    </summary>
+
+                    <div class="zfi-faq-answer">
+
+                        Review the program requirements and submit
+                        your application through the
+
+                        <a href="{{ url('/admissions') }}">
+                            ZFI admissions page
+                        </a>.
+
+                        Supporting documents should be attached to
+                        the online application.
+
+                    </div>
+
+                </details>
+
+
+
+                <details class="zfi-faq-item">
+
+                    <summary>
+                        Does admission to ZFI guarantee admission to Indiana University?
+                    </summary>
+
+                    <div class="zfi-faq-answer">
+
+                        No. Candidates must meet IU's requirements
+                        and secure admission independently. ZFI
+                        admission does not guarantee IU admission.
+
+                    </div>
+
+                </details>
+
+
+
+                <details class="zfi-faq-item">
+
+                    <summary>
+                        Can I complete the fellowship online?
+                    </summary>
+
+                    <div class="zfi-faq-answer">
+
+                        The published fellowship pathway is designed
+                        for online, asynchronous study, making it
+                        accessible to students in different locations.
+
+                    </div>
+
+                </details>
+
+
+
+                <details class="zfi-faq-item">
+
+                    <summary>
+                        What scholarly work do fellows complete?
+                    </summary>
+
+                    <div class="zfi-faq-answer">
+
+                        Fellows produce a white paper and a book
+                        chapter for publication through ZFI.
+
+                    </div>
+
+                </details>
+
+
+
+                <details class="zfi-faq-item">
+
+                    <summary>
+                        Where should late supporting documents be sent?
+                    </summary>
+
+                    <div class="zfi-faq-answer">
+
+                        If documents are submitted after the application,
+                        contact the Admissions Department at
+
+                        <a href="mailto:admissions@zfinstitute.com">
+                            admissions@zfinstitute.com
+                        </a>.
+
+                        Fellowship questions may also be directed to
+
+                        <a href="mailto:program.manager@zfinstitute.com">
+                            program.manager@zfinstitute.com
+                        </a>.
+
+                    </div>
+
+                </details>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    {{-- =========================================================
+         FINAL CTA
+    ========================================================== --}}
+
+    <section class="zfi-final-application">
+
+        <div class="container">
+
+            <div class="zfi-final-box">
+
+                <div>
+
+                    <span class="zfi-section-label">
+                        ZFI Fellowship
+                    </span>
+
+
+                    <h2>
+                        Join a Global Community of Purpose-Led Leaders
+                    </h2>
+
+
+                    <p>
+                        Begin a graduate pathway that connects academic
+                        excellence, Islamic humanitarian principles,
+                        philanthropy, research, and practical leadership.
+                    </p>
+
+                </div>
+
+
+                <a
+                    href="{{ url('/admissions') }}"
+                    class="zfi-button zfi-button-primary"
+                >
+
+                    View Admissions
+
+                    <i
+                        class="fa fa-arrow-right"
+                        aria-hidden="true"
+                    ></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
 </main>
+
 
 @include('layouts.home.bot')
 @include('layouts.home.footer')
 @include('layouts.home.script')
+
+
+{{-- =============================================================
+     FELLOWSHIP PATHWAY TABS
+============================================================= --}}
+
 <script>
-document.addEventListener('DOMContentLoaded',function(){const tabs=document.querySelectorAll('.f-tab'),panels=document.querySelectorAll('.f-path-panel');tabs.forEach(tab=>tab.addEventListener('click',function(){tabs.forEach(t=>{t.classList.remove('is-active');t.setAttribute('aria-selected','false')});panels.forEach(p=>p.classList.remove('is-active'));this.classList.add('is-active');this.setAttribute('aria-selected','true');document.getElementById(this.dataset.path).classList.add('is-active')}));const items=document.querySelectorAll('.f-reveal');if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){items.forEach(i=>i.classList.add('is-visible'));return}const observer=new IntersectionObserver((entries,current)=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');current.unobserve(entry.target)}})},{threshold:.1,rootMargin:'0px 0px -40px 0px'});items.forEach((item,index)=>{item.style.transitionDelay=Math.min(index%3,2)*80+'ms';observer.observe(item)})});
+
+    document.addEventListener('DOMContentLoaded', function () {
+
+        const tabs =
+            document.querySelectorAll('.zfi-path-tab');
+
+        const panels =
+            document.querySelectorAll('.zfi-path-panel');
+
+
+        tabs.forEach(function (tab) {
+
+            tab.addEventListener('click', function () {
+
+
+                tabs.forEach(function (currentTab) {
+
+                    currentTab.classList.remove('is-active');
+
+                    currentTab.setAttribute(
+                        'aria-selected',
+                        'false'
+                    );
+
+                });
+
+
+                panels.forEach(function (panel) {
+
+                    panel.classList.remove('is-active');
+
+                });
+
+
+                this.classList.add('is-active');
+
+                this.setAttribute(
+                    'aria-selected',
+                    'true'
+                );
+
+
+                const target =
+                    document.getElementById(
+                        this.dataset.path
+                    );
+
+
+                if (target) {
+                    target.classList.add('is-active');
+                }
+
+            });
+
+        });
+
+    });
+
 </script>
+
 </body>
+</html>

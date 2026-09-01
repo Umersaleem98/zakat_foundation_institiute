@@ -615,7 +615,7 @@
 
               <ul class="sub-menu">
                 <li>
-                  <a href="{{ route('who.we.are') }}">Who We Are</a>
+                  <a href="{{ route('who.we.are') }}">About Us</a>
                 </li>
 
 
@@ -623,7 +623,7 @@
                   <a href="{{ route('management') }}">Management</a>
                 </li>
                 <li>
-                  <a href="{{ route('faculty') }}">Management</a>
+                  <a href="{{ route('faculty') }}">Faculty</a>
                 </li>
 
 
@@ -646,24 +646,24 @@
               <ul class="sub-menu">
                 <li>
                   <a href="{{route('programs.index') }}">
-                    All Programs
+                    Our Programs
                   </a>
                 </li>
                 <li>
                   <a href="{{route('graducate.certificate') }}">
-                    Graducate Certificate
+                    Graducate Certificate Program
                   </a>
                 </li>
 
                 <li>
                   <a href="{{route('master.of.arts') }}">
-                    Master of Arts
+                    Master of Arts Program
                   </a>
                 </li>
 
                 <li>
                   <a href="{{route('doctorate.program') }}">
-                     Professional Doctorate in Humanitarian Leadership
+                     Professional Doctorate in Humanitarian Leadership Program
                   </a>
                 </li>
                 <li>

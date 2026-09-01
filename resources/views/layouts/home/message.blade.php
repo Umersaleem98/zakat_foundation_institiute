@@ -1,334 +1,437 @@
-<!-- ==========================================
-     EXECUTIVE DIRECTOR MESSAGE
-========================================== -->
-<section class="executive-message" id="executive-message">
+<!-- =========================================================
+     ZFI LEADERSHIP MESSAGES
+     Clean Current Theme
+========================================================= -->
 
-    <!-- Background Glass Effects -->
-    <div class="executive-bg-orb orb-blue"></div>
-    <div class="executive-bg-orb orb-green"></div>
-    <div class="executive-bg-orb orb-light"></div>
-
-    <div class="executive-glass-overlay"></div>
+<section
+    class="zfi-leadership-section"
+    id="executive-message"
+>
 
     <div class="container">
 
-        <!-- ==========================================
+
+        <!-- =====================================================
              SECTION HEADING
-        =========================================== -->
-        <div class="row">
-            <div class="col-lg-12">
+        ====================================================== -->
 
-                <div class="executive-section-heading">
+        <div class="zfi-leadership-heading">
 
-                   
+            <span class="zfi-section-label">
+                Leadership & Vision
+            </span>
 
-                    <h2>
-                        Message from Our Leadership
-                    </h2>
+            <h2>
+                Messages From ZFI Leadership
+            </h2>
 
-                    <div class="heading-line"></div>
+            <p>
+                Hear from the leaders guiding Zakat Foundation
+                Institute's mission to advance ethical leadership,
+                humanitarian education, and meaningful service.
+            </p>
 
-                </div>
-
-            </div>
         </div>
 
 
-        <!-- Leadership slider -->
-        <div class="leadership-slider" aria-roledescription="carousel">
 
-          <!-- Chairman Message: First Slide -->
-          <article class="leadership-slide is-active" data-slide="0" aria-hidden="false">
-            <div class="row align-items-center executive-wrapper">
-              <div class="col-lg-5 col-md-12">
-                <div class="executive-image-wrapper">
-                  <div class="image-decoration decoration-one"></div>
-                  <div class="image-decoration decoration-two"></div>
+        <!-- =====================================================
+             LEADERSHIP SWITCHER
+        ====================================================== -->
 
-                  <div class="executive-image-card">
-                    <img
-                      src="templates/assets/images/team/chairman.jpg.jpeg"
-                      alt="Mr. Halil Demir - Chairman"
-                      class="executive-image"
-                    >
-                    <div class="executive-image-overlay"></div>
-                    <div class="executive-identity">
-                      <div class="identity-accent"></div>
-                      <div>
-                        <h3>Mr. Halil Demir</h3>
-                        <span>Chairman</span>
-                        <small>Zakat Foundation Institute</small>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+        <div
+            class="zfi-leadership-tabs"
+            role="tablist"
+            aria-label="Choose a leadership message"
+        >
 
-              <div class="col-lg-7 col-md-12">
-                <div class="executive-content">
-                  <div class="content-top">
-                    
-                    <div>
-                      <h3>Message from Our Chairman</h3>
-                    </div>
-                  </div>
+            <button
+                type="button"
+                class="zfi-leadership-tab is-active"
+                data-leadership-target="zfi-chairman-message"
+                role="tab"
+                aria-selected="true"
+            >
 
-                  <div class="message-text chairman-message-text">
-                    <p>
-                     Education is among the most enduring forms of empowerment. At Zakat Foundation Institute (ZFI), we believe that meaningful humanitarian progress begins with leaders who are intellectually prepared, ethically grounded, and deeply committed to service.
-                    </p>
-                    <p>
-                      ZFI was established to respond to a critical need within the humanitarian and nonprofit sectors: leadership that combines academic rigor with moral clarity and real-world relevance. Our programs are designed to cultivate individuals who can think critically, lead responsibly, and serve communities with integrity.
-                    </p>
-                    <p>
-                      This mission is made possible through the continued support of Zakat Foundation of America (ZFA). By investing in education, ZFA enables ZFI to develop programs that strengthen individuals, institutions, and communities for the long term.
-                    </p>
-                    <p>
-                     We are grateful to ZFA's donors whose trust and generosity support this vision. Their contributions help ensure that education remains a catalyst for ethical leadership and sustainable impact across the globe.
-                    </p>
-                  </div>
+                <span class="zfi-tab-number">
+                    01
+                </span>
 
-                  <div class="executive-footer">
-                    <div class="executive-signature">
-                      <span class="signature-line"></span>
-                      <div>
-                        <strong>Mr. Halil Demir</strong>
-                        <small>Chairman, Zakat Foundation Institute</small>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </article>
+                Chairman
 
-          <!-- Executive Director Message: Second Slide -->
-          <article class="leadership-slide" data-slide="1" aria-hidden="true">
-
-        <!-- ==========================================
-             MAIN CONTENT
-        =========================================== -->
-        <div class="row align-items-center executive-wrapper">
+            </button>
 
 
-            <!-- ==========================================
-                 EXECUTIVE IMAGE
-            =========================================== -->
-            <div class="col-lg-5 col-md-12">
+            <button
+                type="button"
+                class="zfi-leadership-tab"
+                data-leadership-target="zfi-director-message"
+                role="tab"
+                aria-selected="false"
+            >
 
-                <div class="executive-image-wrapper">
+                <span class="zfi-tab-number">
+                    02
+                </span>
 
-                    <!-- Decorative Glass Shapes -->
-                    <div class="image-decoration decoration-one"></div>
-                    <div class="image-decoration decoration-two"></div>
+                Executive Director
 
-                    <div class="executive-image-card">
+            </button>
 
-                        <img
-                            src="templates/assets/images/team/Dr. İbrahim Özdemir.jpg"
-                            alt="Dr. İbrahim Özdemir - Executive Director"
-                            class="executive-image"
-                        >
+        </div>
 
-                        <!-- Image Overlay -->
-                        <div class="executive-image-overlay"></div>
 
-                        <!-- Executive Identity -->
-                        <div class="executive-identity">
 
-                            <div class="identity-accent"></div>
+        <!-- =====================================================
+             LEADERSHIP CONTENT
+        ====================================================== -->
 
-                            <div>
+        <div class="zfi-leadership-content-wrapper">
+
+
+            <!-- =================================================
+                 CHAIRMAN
+            ================================================== -->
+
+            <article
+                class="zfi-leadership-panel is-active"
+                id="zfi-chairman-message"
+                role="tabpanel"
+            >
+
+                <div class="row align-items-stretch">
+
+
+                    <!-- =========================================
+                         IMAGE
+                    ========================================== -->
+
+                    <div class="col-lg-5 mb-4 mb-lg-0">
+
+                        <div class="zfi-leader-image-card">
+
+                            <img
+                                src="{{ asset('templates/assets/images/team/chairman.jpg.jpeg') }}"
+                                alt="Mr. Halil Demir - Chairman"
+                                class="zfi-leader-image"
+                            >
+
+                            <div class="zfi-leader-image-info">
+
+                                <span>
+                                    Chairman
+                                </span>
+
                                 <h3>
-                                    Dr. İbrahim Özdemir
+                                    Mr. Halil Demir
                                 </h3>
+
+                                <p>
+                                    Zakat Foundation Institute
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- =========================================
+                         MESSAGE
+                    ========================================== -->
+
+                    <div class="col-lg-7">
+
+                        <div class="zfi-leadership-message-card">
+
+
+                            <!-- QUOTE -->
+
+                            <div class="zfi-message-quote-icon">
+
+                                <i
+                                    class="fa fa-quote-left"
+                                    aria-hidden="true"
+                                ></i>
+
+                            </div>
+
+
+
+                            <!-- MESSAGE TEXT -->
+
+                            <div class="zfi-leadership-message-text">
+
+                                <p class="zfi-message-intro">
+                                    Education is among the most enduring
+                                    forms of empowerment.
+                                </p>
+
+
+                                <p>
+                                    At Zakat Foundation Institute (ZFI),
+                                    we believe that meaningful humanitarian
+                                    progress begins with leaders who are
+                                    intellectually prepared, ethically
+                                    grounded, and deeply committed to service.
+                                </p>
+
+
+                                <p>
+                                    ZFI was established to respond to a
+                                    critical need within the humanitarian
+                                    and nonprofit sectors: leadership that
+                                    combines academic rigor with moral
+                                    clarity and real-world relevance.
+                                    Our programs are designed to cultivate
+                                    individuals who can think critically,
+                                    lead responsibly, and serve communities
+                                    with integrity.
+                                </p>
+
+
+                                <p>
+                                    This mission is made possible through
+                                    the continued support of Zakat Foundation
+                                    of America (ZFA). By investing in
+                                    education, ZFA enables ZFI to develop
+                                    programs that strengthen individuals,
+                                    institutions, and communities for the
+                                    long term.
+                                </p>
+
+
+                                <p>
+                                    We are grateful to ZFA's donors whose
+                                    trust and generosity support this vision.
+                                    Their contributions help ensure that
+                                    education remains a catalyst for ethical
+                                    leadership and sustainable impact
+                                    across the globe.
+                                </p>
+
+                            </div>
+
+
+                            <!-- SIMPLE FOOTER -->
+
+                            <div class="zfi-leadership-message-footer">
+
+                                <span class="zfi-footer-line"></span>
+
+                                <p>
+                                    Advancing education for ethical,
+                                    responsible, and sustainable
+                                    humanitarian leadership.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- =================================================
+                 EXECUTIVE DIRECTOR
+            ================================================== -->
+
+            <article
+                class="zfi-leadership-panel"
+                id="zfi-director-message"
+                role="tabpanel"
+                hidden
+            >
+
+                <div class="row align-items-stretch">
+
+
+                    <!-- =========================================
+                         IMAGE
+                    ========================================== -->
+
+                    <div class="col-lg-5 mb-4 mb-lg-0">
+
+                        <div class="zfi-leader-image-card">
+
+                            <img
+                                src="{{ asset('templates/assets/images/team/Dr. İbrahim Özdemir.jpg') }}"
+                                alt="Dr. İbrahim Özdemir - Executive Director"
+                                class="zfi-leader-image"
+                            >
+
+                            <div class="zfi-leader-image-info">
 
                                 <span>
                                     Executive Director
                                 </span>
 
-                                <small>
-                                    Zakat Foundation Institute
-                                </small>
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-            <!-- ==========================================
-                 MESSAGE CONTENT
-            =========================================== -->
-            <div class="col-lg-7 col-md-12">
-
-                <div class="executive-content">
-
-                    <!-- Glass Header -->
-                    <div class="content-top">
-
-                        
-
-                        <div>
-
-
-
-                            <h3>Message from Our Executive Director</h3>
-
-                        </div>
-
-                    </div>
-
-
-                    <!-- Message -->
-                    <div class="message-text">
-
-                        <p>
-                            I assume the role of
-                            <strong>Executive Director</strong>
-                            at the
-                            <strong>Zakat Foundation Institute</strong>,
-                            returning to a place I initially knew years ago
-                            as a volunteer.
-                        </p>
-
-                        <p>
-                            This confirms my strong conviction, developed over
-                            <strong>thirty years</strong> of teaching philosophy
-                            and environmental ethics, that the true purpose of
-                            knowledge is to support the
-                            <strong>
-                                vulnerable, needy, marginalized, and alienated.
-                            </strong>
-                            Without this focus, knowledge does not fulfill its
-                            intended role.
-                        </p>
-
-                        <p>
-                            <strong>
-                                Zakat Foundation of America’s
-                            </strong>
-                            mission exemplifies this commitment by guiding and
-                            assisting individuals in fulfilling their Zakat
-                            obligations and addressing urgent needs, including
-                            hunger, displacement, persecution, disasters, and
-                            illness. This is accomplished through both immediate
-                            relief efforts and long-term self-sufficiency
-                            programs on a global scale.
-                        </p>
-
-                        <p>
-                            As an
-                            <strong>eco-philosopher and activist</strong>,
-                            I have spent much of my career working at this
-                            intersection, contributing to the Islamic
-                            Declaration on Global Climate Change and
-                            co-authoring
-                            <strong>
-                                <em>
-                                    Al-Mizan: A Covenant for the Earth.
-                                </em>
-                            </strong>
-                        </p>
-
-                        <p>
-                            My research has consistently highlighted the close
-                            link between environmental care and helping others,
-                            emphasizing a delicate balance we all share
-                            responsibility for. ZFI provides a solid foundation
-                            for this belief, complemented by a graduate
-                            curriculum and innovative certificate programs aimed
-                            at inspiring and supporting dedicated practitioners
-                            in the field.
-                        </p>
-
-                        <p>
-                            In the coming months, we aim to achieve
-                            <strong>DEAC accreditation</strong>,
-                            expand our faculty and practitioner-in-residence
-                            network, and enhance collaborations with academic
-                            and humanitarian organizations both in Chicago and
-                            internationally. These efforts require time and
-                            ongoing dedication in solidarity.
-                        </p>
-
-                        <p>
-                            Guided by the visionary leadership of
-                            <strong>Mr. Halil Demir</strong>
-                            and supported by the trust of the broader Zakat
-                            Foundation of America community, I am deeply honored
-                            to continue advancing this important initiative.
-                        </p>
-
-                    </div>
-
-
-                    <!-- ==========================================
-                         FOOTER / SIGNATURE
-                    =========================================== -->
-                    <div class="executive-footer">
-
-                        <div class="executive-signature">
-
-                            <span class="signature-line"></span>
-
-                            <div>
-
-                                <strong>
+                                <h3>
                                     Dr. İbrahim Özdemir
-                                </strong>
+                                </h3>
 
-                                <small>
-                                    Executive Director, Zakat Foundation Institute
-                                </small>
+                                <p>
+                                    Zakat Foundation Institute
+                                </p>
 
                             </div>
 
                         </div>
 
+                    </div>
 
-                        <a
-                            href="https://icounselor34.blogspot.com/"
-                            target="_blank"
-                            class="executive-button"
-                        >
 
-                            <span>
-                                Learn More
-                            </span>
 
-                            <i class="fa fa-arrow-right"></i>
+                    <!-- =========================================
+                         MESSAGE
+                    ========================================== -->
 
-                        </a>
+                    <div class="col-lg-7">
+
+                        <div class="zfi-leadership-message-card">
+
+
+                            <!-- QUOTE -->
+
+                            <div class="zfi-message-quote-icon">
+
+                                <i
+                                    class="fa fa-quote-left"
+                                    aria-hidden="true"
+                                ></i>
+
+                            </div>
+
+
+
+                            <!-- MESSAGE TEXT -->
+
+                            <div class="zfi-leadership-message-text">
+
+                                <p class="zfi-message-intro">
+                                    The true purpose of knowledge is to
+                                    support the vulnerable, the marginalized,
+                                    and those most in need.
+                                </p>
+
+
+                                <p>
+                                    I assume the role of
+                                    <strong>Executive Director</strong>
+                                    at the
+                                    <strong>Zakat Foundation Institute</strong>,
+                                    returning to a place I initially knew
+                                    years ago as a volunteer.
+                                </p>
+
+
+                                <p>
+                                    This confirms my strong conviction,
+                                    developed over
+                                    <strong>thirty years</strong>
+                                    of teaching philosophy and environmental
+                                    ethics, that knowledge must ultimately
+                                    serve humanity. Without this focus,
+                                    knowledge does not fulfill its intended
+                                    role.
+                                </p>
+
+
+                                <p>
+                                    <strong>
+                                        Zakat Foundation of America
+                                    </strong>
+                                    exemplifies this commitment by helping
+                                    individuals fulfill their Zakat
+                                    obligations while addressing urgent
+                                    challenges including hunger,
+                                    displacement, persecution, disasters,
+                                    and illness through both immediate relief
+                                    and long-term self-sufficiency programs.
+                                </p>
+
+
+                                <p>
+                                    As an
+                                    <strong>
+                                        eco-philosopher and activist,
+                                    </strong>
+                                    I have spent much of my career working
+                                    at the intersection of environmental
+                                    responsibility, ethics, and humanitarian
+                                    service, including contributions to the
+                                    Islamic Declaration on Global Climate
+                                    Change and
+                                    <strong>
+                                        <em>
+                                            Al-Mizan: A Covenant for the Earth.
+                                        </em>
+                                    </strong>
+                                </p>
+
+
+                                <p>
+                                    My research has consistently highlighted
+                                    the close connection between environmental
+                                    responsibility and helping others.
+                                    ZFI provides a strong foundation for
+                                    bringing these principles into graduate
+                                    education, professional development,
+                                    and humanitarian practice.
+                                </p>
+
+
+                                <p>
+                                    Looking ahead, we aim to strengthen
+                                    ZFI's academic quality, expand our
+                                    faculty and practitioner network,
+                                    and deepen collaboration with academic
+                                    and humanitarian institutions in
+                                    Chicago and internationally.
+                                </p>
+
+
+                                <p>
+                                    Guided by the leadership of
+                                    <strong>Mr. Halil Demir</strong>
+                                    and supported by the wider Zakat
+                                    Foundation of America community,
+                                    I am honored to contribute to the
+                                    continued development of this
+                                    important institution.
+                                </p>
+
+                            </div>
+
+
+                            <!-- SIMPLE FOOTER -->
+
+                            <div class="zfi-leadership-message-footer">
+
+                                <span class="zfi-footer-line"></span>
+
+                                <p>
+                                    Connecting knowledge, ethics,
+                                    environmental responsibility,
+                                    and humanitarian service.
+                                </p>
+
+                            </div>
+
+                        </div>
 
                     </div>
 
                 </div>
 
-            </div>
-
-        </div>
-
-          </article>
-
-          <div class="leadership-controls" aria-label="Leadership message controls">
-            <button class="leadership-arrow leadership-prev" type="button" aria-label="Previous message">
-              <i class="fa fa-arrow-left" aria-hidden="true"></i>
-            </button>
-
-            <div class="leadership-dots" role="tablist" aria-label="Choose a leadership message">
-              <button class="leadership-dot is-active" type="button" data-go-to="0" aria-label="Show Chairman message" aria-selected="true"></button>
-              <button class="leadership-dot" type="button" data-go-to="1" aria-label="Show Executive Director message" aria-selected="false"></button>
-            </div>
-
-            <button class="leadership-arrow leadership-next" type="button" aria-label="Next message">
-              <i class="fa fa-arrow-right" aria-hidden="true"></i>
-            </button>
-          </div>
+            </article>
 
         </div>
 
@@ -337,337 +440,384 @@
 </section>
 
 
-<!-- ==========================================
-     EXECUTIVE DIRECTOR GLASSMORPHISM CSS
-========================================== -->
+
+<!-- =========================================================
+     LEADERSHIP SECTION CSS
+========================================================= -->
+
 <style>
 
-    /* ==========================================
-       ZFI COLOR SYSTEM
-    =========================================== */
+    /* =========================================================
+       CURRENT ZFI THEME
+    ========================================================== */
 
-    :root {
+    .zfi-leadership-section {
 
-        --zfi-blue: #055296;
-        --zfi-light-blue: #85A7D5;
-        --zfi-green: #82B295;
-
-        --zfi-dark: #16324F;
-        --zfi-text: #526475;
+        --zfi-primary: #0C4A79;
+        --zfi-secondary: #82B295;
+        --zfi-accent: #9C0E25;
 
         --zfi-white: #ffffff;
+        --zfi-light: #f7f9fb;
+        --zfi-soft-green: #f5faf7;
 
-        --glass-white: rgba(255, 255, 255, 0.58);
-        --glass-border: rgba(255, 255, 255, 0.70);
+        --zfi-dark: #17222b;
+        --zfi-text: #66717c;
+        --zfi-border: #e6ebef;
 
-    }
-
-
-    /* ==========================================
-       MAIN SECTION
-    =========================================== */
-
-    .executive-message {
 
         position: relative;
 
-        padding: 105px 0;
-
-
+        padding: 85px 0;
 
         overflow: hidden;
 
         background:
+            var(--zfi-light);
+
+    }
+
+
+    /* =========================================================
+       TOP THEME LINE
+    ========================================================== */
+
+    .zfi-leadership-section::before {
+
+        content: "";
+
+        position: absolute;
+
+        top: 0;
+        left: 0;
+        right: 0;
+
+        height: 4px;
+
+        background:
             linear-gradient(
-                135deg,
-                #eef5fb 0%,
-                #f7fbfd 42%,
-                #eef7f1 100%
+                90deg,
+                var(--zfi-secondary),
+                var(--zfi-primary),
+                var(--zfi-accent)
             );
 
     }
 
 
-    /* ==========================================
-       GLASS OVERLAY
-    =========================================== */
+    /* =========================================================
+       SECTION HEADING
+    ========================================================== */
 
-    .executive-glass-overlay {
+    .zfi-leadership-heading {
+
+        max-width: 780px;
+
+        margin: 0 auto 35px;
+
+        text-align: center;
+
+    }
+
+
+    .zfi-section-label {
+
+        display: inline-block;
+
+        margin-bottom: 12px;
+
+        color:
+            var(--zfi-accent);
+
+        font-size: 11px;
+
+        font-weight: 700;
+
+        letter-spacing: 1.5px;
+
+        text-transform: uppercase;
+
+    }
+
+
+    .zfi-section-label::before {
+
+        content: "";
+
+        display: inline-block;
+
+        width: 28px;
+        height: 2px;
+
+        margin-right: 10px;
+
+        vertical-align: middle;
+
+        background:
+            var(--zfi-secondary);
+
+    }
+
+
+    .zfi-leadership-heading h2 {
+
+        margin: 0 0 14px;
+
+        color:
+            var(--zfi-primary);
+
+        font-size:
+            clamp(31px, 4vw, 43px);
+
+        font-weight: 700;
+
+        line-height: 1.2;
+
+    }
+
+
+    .zfi-leadership-heading p {
+
+        margin: 0 auto;
+
+        max-width: 690px;
+
+        color:
+            var(--zfi-text);
+
+        font-size: 14px;
+
+        line-height: 1.8;
+
+    }
+
+
+    /* =========================================================
+       LEADERSHIP TABS
+    ========================================================== */
+
+    .zfi-leadership-tabs {
+
+        display: flex;
+
+        align-items: center;
+        justify-content: center;
+
+        flex-wrap: wrap;
+
+        gap: 8px;
+
+        margin-bottom: 28px;
+
+    }
+
+
+    .zfi-leadership-tab {
+
+        min-height: 43px;
+
+        display: inline-flex;
+
+        align-items: center;
+        justify-content: center;
+
+        gap: 8px;
+
+        padding: 8px 16px 8px 9px;
+
+        color:
+            var(--zfi-text);
+
+        background:
+            var(--zfi-white);
+
+        border:
+            1px solid var(--zfi-border);
+
+        border-radius: 8px;
+
+        font-family: inherit;
+
+        font-size: 10px;
+
+        font-weight: 700;
+
+        cursor: pointer;
+
+        transition:
+            color 0.3s ease,
+            background-color 0.3s ease,
+            border-color 0.3s ease,
+            transform 0.3s ease,
+            box-shadow 0.3s ease;
+
+    }
+
+
+    .zfi-leadership-tab:hover {
+
+        color:
+            var(--zfi-primary);
+
+        border-color:
+            rgba(130, 178, 149, 0.70);
+
+        transform:
+            translateY(-2px);
+
+    }
+
+
+    .zfi-leadership-tab.is-active {
+
+        color:
+            var(--zfi-white);
+
+        background:
+            var(--zfi-primary);
+
+        border-color:
+            var(--zfi-primary);
+
+        box-shadow:
+            0 8px 20px rgba(12, 74, 121, 0.14);
+
+    }
+
+
+    .zfi-tab-number {
+
+        width: 27px;
+        height: 27px;
+
+        display: flex;
+
+        align-items: center;
+        justify-content: center;
+
+        color:
+            var(--zfi-primary);
+
+        background:
+            var(--zfi-light);
+
+        border-radius: 6px;
+
+        font-size: 8px;
+
+        font-weight: 700;
+
+    }
+
+
+    .zfi-leadership-tab.is-active
+    .zfi-tab-number {
+
+        color:
+            var(--zfi-primary);
+
+        background:
+            var(--zfi-secondary);
+
+    }
+
+
+    /* =========================================================
+       PANELS
+    ========================================================== */
+
+    .zfi-leadership-panel {
+
+        display: none;
+
+    }
+
+
+    .zfi-leadership-panel.is-active {
+
+        display: block;
+
+    }
+
+
+    /* =========================================================
+       IMAGE CARD
+    ========================================================== */
+
+    .zfi-leader-image-card {
+
+        position: relative;
+
+        height: 100%;
+        min-height: 575px;
+
+        overflow: hidden;
+
+        background:
+            var(--zfi-white);
+
+        border:
+            1px solid var(--zfi-border);
+
+        border-radius: 18px;
+
+        box-shadow:
+            0 14px 38px rgba(12, 74, 121, 0.08);
+
+    }
+
+
+    .zfi-leader-image-card::after {
+
+        content: "";
+
+        position: absolute;
+
+        left: 0;
+        right: 0;
+        bottom: 0;
+
+        height: 5px;
+
+        z-index: 4;
+
+        background:
+            linear-gradient(
+                90deg,
+                var(--zfi-primary),
+                var(--zfi-secondary),
+                var(--zfi-accent)
+            );
+
+    }
+
+
+    /* =========================================================
+       IMAGE
+    ========================================================== */
+
+    .zfi-leader-image {
 
         position: absolute;
 
         inset: 0;
 
-        background:
-            linear-gradient(
-                135deg,
-                rgba(255,255,255,0.32),
-                rgba(255,255,255,0.08)
-            );
-
-        backdrop-filter: blur(2px);
-
-        -webkit-backdrop-filter: blur(2px);
-
-        pointer-events: none;
-
-        z-index: 0;
-
-    }
-
-
-    /* ==========================================
-       BACKGROUND ORBS
-    =========================================== */
-
-    .executive-bg-orb {
-
-        position: absolute;
-
-        border-radius: 50%;
-
-        filter: blur(70px);
-
-        -webkit-filter: blur(70px);
-
-        pointer-events: none;
-
-        z-index: 0;
-
-    }
-
-
-    /* Blue Orb */
-
-    .orb-blue {
-
-        width: 450px;
-
-        height: 450px;
-
-        top: -180px;
-
-        right: -100px;
-
-        background:
-            rgba(5, 82, 150, 0.20);
-
-    }
-
-
-    /* Green Orb */
-
-    .orb-green {
-
-        width: 400px;
-
-        height: 400px;
-
-        bottom: -180px;
-
-        left: -120px;
-
-        background:
-            rgba(130, 178, 149, 0.23);
-
-    }
-
-
-    /* Light Blue Orb */
-
-    .orb-light {
-
-        width: 300px;
-
-        height: 300px;
-
-        top: 40%;
-
-        left: 35%;
-
-        background:
-            rgba(133, 167, 213, 0.15);
-
-    }
-
-
-    /* ==========================================
-       CONTENT POSITION
-    ========================================== */
-
-    .executive-message .container {
-
-        position: relative;
-
-        z-index: 2;
-
-    }
-
-
-    /* ==========================================
-       SECTION HEADING
-    ========================================== */
-
-    .executive-section-heading {
-
-        position: relative;
-
-        text-align: center;
-
-        margin-bottom: 65px;
-
-    }
-
-
-    .executive-label {
-
-        display: inline-block;
-
-        padding: 7px 17px;
-
-        border-radius: 50px;
-
-        background:
-            rgba(130, 178, 149, 0.16);
-
-        border:
-            1px solid rgba(130, 178, 149, 0.35);
-
-        color: var(--zfi-green);
-
-        font-size: 12px;
-
-        font-weight: 700;
-
-        letter-spacing: 1.8px;
-
-        text-transform: uppercase;
-
-        margin-bottom: 15px;
-
-        backdrop-filter: blur(10px);
-
-        -webkit-backdrop-filter: blur(10px);
-
-    }
-
-
-    .executive-section-heading h2 {
-
-        margin: 0;
-
-        color: var(--zfi-blue);
-
-        font-size: 40px;
-
-        font-weight: 700;
-
-        line-height: 1.25;
-
-        letter-spacing: -0.5px;
-
-    }
-
-
-    .heading-line {
-
-        width: 70px;
-
-        height: 4px;
-
-        margin: 18px auto 0;
-
-        border-radius: 50px;
-
-        background:
-            linear-gradient(
-                90deg,
-                var(--zfi-blue),
-                var(--zfi-green)
-            );
-
-    }
-
-
-    /* ==========================================
-       MAIN WRAPPER
-    ========================================== */
-
-    .executive-wrapper {
-
-        position: relative;
-
-    }
-
-
-    /* ==========================================
-       IMAGE WRAPPER
-    ========================================== */
-
-    .executive-image-wrapper {
-
-        position: relative;
-
-        padding:
-            0 30px 30px 0;
-
-    }
-
-
-    /* ==========================================
-       IMAGE CARD
-    ========================================== */
-
-    .executive-image-card {
-
-        position: relative;
-
-        overflow: hidden;
-
-        border-radius: 24px;
-
-        background:
-            rgba(255,255,255,0.32);
-
-        border:
-            1px solid rgba(255,255,255,0.75);
-
-        box-shadow:
-            0 30px 70px rgba(5, 82, 150, 0.16);
-
-        backdrop-filter:
-            blur(12px);
-
-        -webkit-backdrop-filter:
-            blur(12px);
-
-    }
-
-
-    /* ==========================================
-       EXECUTIVE IMAGE
-    ========================================== */
-
-    .executive-image {
-
         width: 100%;
-
-        height: 590px;
-
-        object-fit: cover;
-
-        object-position: center top;
+        height: 100%;
 
         display: block;
 
+        object-fit: cover;
+        object-position: center top;
+
         transition:
-            transform 0.6s ease;
+            transform 0.45s ease;
 
     }
 
 
-    .executive-image-card:hover
-    .executive-image {
+    .zfi-leader-image-card:hover
+    .zfi-leader-image {
 
         transform:
             scale(1.025);
@@ -675,22 +825,26 @@
     }
 
 
-    /* ==========================================
-       IMAGE DARK GLASS OVERLAY
-    ========================================== */
+    /* =========================================================
+       SIMPLE IMAGE GRADIENT
+    ========================================================== */
 
-    .executive-image-overlay {
+    .zfi-leader-image-card::before {
+
+        content: "";
 
         position: absolute;
 
         inset: 0;
 
+        z-index: 2;
+
         background:
             linear-gradient(
                 to top,
-                rgba(5, 82, 150, 0.72) 0%,
-                rgba(5, 82, 150, 0.12) 42%,
-                rgba(5, 82, 150, 0) 70%
+                rgba(12, 74, 121, 0.90) 0%,
+                rgba(12, 74, 121, 0.38) 27%,
+                transparent 55%
             );
 
         pointer-events: none;
@@ -698,294 +852,33 @@
     }
 
 
-    /* ==========================================
-       IMAGE DECORATIONS
-    ========================================== */
+    /* =========================================================
+       PERSON INFORMATION
+    ========================================================== */
 
-    .image-decoration {
-
-        position: absolute;
-
-        border-radius: 22px;
-
-        z-index: -1;
-
-        backdrop-filter:
-            blur(12px);
-
-        -webkit-backdrop-filter:
-            blur(12px);
-
-    }
-
-
-    .decoration-one {
-
-        width: 150px;
-
-        height: 150px;
-
-        bottom: 0;
-
-        left: -20px;
-
-        background:
-            rgba(130,178,149,0.28);
-
-        border:
-            1px solid rgba(255,255,255,0.40);
-
-        box-shadow:
-            0 15px 40px rgba(130,178,149,0.20);
-
-    }
-
-
-    .decoration-two {
-
-        width: 115px;
-
-        height: 115px;
-
-        top: -25px;
-
-        right: 0;
-
-        background:
-            rgba(133,167,213,0.30);
-
-        border:
-            1px solid rgba(255,255,255,0.45);
-
-        box-shadow:
-            0 15px 40px rgba(133,167,213,0.20);
-
-    }
-
-
-    /* ==========================================
-       EXECUTIVE IDENTITY GLASS CARD
-    ========================================== */
-
-    .executive-identity {
+    .zfi-leader-image-info {
 
         position: absolute;
 
-        left: 25px;
+        left: 24px;
+        right: 24px;
+        bottom: 27px;
 
-        right: 25px;
-
-        bottom: 25px;
-
-        display: flex;
-
-        align-items: center;
-
-        gap: 15px;
-
-        padding: 20px 22px;
-
-        border-radius: 16px;
-
-        background:
-            rgba(255,255,255,0.16);
-
-        border:
-            1px solid rgba(255,255,255,0.40);
-
-        box-shadow:
-            0 15px 40px rgba(0,0,0,0.16);
-
-        backdrop-filter:
-            blur(18px);
-
-        -webkit-backdrop-filter:
-            blur(18px);
+        z-index: 3;
 
     }
 
 
-    .identity-accent {
-
-        width: 4px;
-
-        min-width: 4px;
-
-        height: 55px;
-
-        border-radius: 50px;
-
-        background:
-            var(--zfi-green);
-
-        box-shadow:
-            0 0 15px rgba(130,178,149,0.7);
-
-    }
-
-
-    .executive-identity h3 {
-
-        margin: 0 0 4px;
-
-        color: #ffffff;
-
-        font-size: 22px;
-
-        font-weight: 700;
-
-        text-shadow:
-            0 2px 8px rgba(0,0,0,0.18);
-
-    }
-
-
-    .executive-identity span {
+    .zfi-leader-image-info span {
 
         display: block;
 
-        color: #ffffff;
-
-        font-size: 14px;
-
-        font-weight: 600;
-
-    }
-
-
-    .executive-identity small {
-
-        display: block;
-
-        margin-top: 3px;
+        margin-bottom: 5px;
 
         color:
-            rgba(255,255,255,0.78);
+            var(--zfi-secondary);
 
-        font-size: 12px;
-
-    }
-
-
-    /* ==========================================
-       GLASS MESSAGE CARD
-    ========================================== */
-
-    .executive-content {
-
-        position: relative;
-
-        padding: 45px 48px;
-
-        border-radius: 24px;
-
-        background:
-            rgba(255,255,255,0.58);
-
-        border:
-            1px solid rgba(255,255,255,0.80);
-
-        box-shadow:
-            0 30px 70px rgba(5,82,150,0.11),
-            inset 0 1px 0 rgba(255,255,255,0.85);
-
-        backdrop-filter:
-            blur(22px);
-
-        -webkit-backdrop-filter:
-            blur(22px);
-
-    }
-
-
-    /* Glass shine */
-
-    .executive-content::before {
-
-        content: "";
-
-        position: absolute;
-
-        top: 0;
-
-        left: 10%;
-
-        right: 10%;
-
-        height: 1px;
-
-        background:
-            rgba(255,255,255,0.95);
-
-        opacity: 0.8;
-
-    }
-
-
-    /* ==========================================
-       CONTENT HEADER
-    ========================================== */
-
-    .content-top {
-
-        display: flex;
-
-        align-items: flex-start;
-
-        gap: 18px;
-
-        padding-bottom: 25px;
-
-        margin-bottom: 25px;
-
-        border-bottom:
-            1px solid rgba(5,82,150,0.10);
-
-    }
-
-
-    .quote-icon {
-
-        flex:
-            0 0 52px;
-
-        width: 52px;
-
-        height: 52px;
-
-        display: flex;
-
-        align-items: center;
-
-        justify-content: center;
-
-        border-radius: 15px;
-
-        background:
-            rgba(5,82,150,0.09);
-
-        border:
-            1px solid rgba(5,82,150,0.12);
-
-        color:
-            var(--zfi-blue);
-
-        font-size: 19px;
-
-        box-shadow:
-            inset 0 1px 0 rgba(255,255,255,0.8);
-
-    }
-
-
-    .message-label {
-
-        display: block;
-
-        color:
-            var(--zfi-green);
-
-        font-size: 11px;
+        font-size: 9px;
 
         font-weight: 700;
 
@@ -993,19 +886,17 @@
 
         text-transform: uppercase;
 
-        margin-bottom: 6px;
-
     }
 
 
-    .content-top h3 {
+    .zfi-leader-image-info h3 {
 
-        margin: 0;
+        margin: 0 0 4px;
 
         color:
-            var(--zfi-blue);
+            var(--zfi-white);
 
-        font-size: 28px;
+        font-size: 24px;
 
         font-weight: 700;
 
@@ -1014,73 +905,150 @@
     }
 
 
-    /* ==========================================
-       MESSAGE TEXT
-    ========================================== */
+    .zfi-leader-image-info p {
 
-    .message-text {
+        margin: 0;
 
-        max-height: 475px;
+        color:
+            rgba(255, 255, 255, 0.74);
+
+        font-size: 11px;
+
+    }
+
+
+    /* =========================================================
+       MESSAGE CARD
+    ========================================================== */
+
+    .zfi-leadership-message-card {
+
+        position: relative;
+
+        height: 100%;
+        min-height: 575px;
+
+        display: flex;
+
+        flex-direction: column;
+
+        padding: 36px 35px;
+
+        background:
+            var(--zfi-white);
+
+        border:
+            1px solid var(--zfi-border);
+
+        border-radius: 18px;
+
+        box-shadow:
+            0 14px 38px rgba(12, 74, 121, 0.06);
+
+    }
+
+
+    /* =========================================================
+       QUOTE ICON
+    ========================================================== */
+
+    .zfi-message-quote-icon {
+
+        width: 48px;
+        height: 48px;
+
+        flex: 0 0 48px;
+
+        display: flex;
+
+        align-items: center;
+        justify-content: center;
+
+        margin-bottom: 20px;
+
+        color:
+            var(--zfi-primary);
+
+        background:
+            rgba(130, 178, 149, 0.15);
+
+        border:
+            1px solid rgba(130, 178, 149, 0.25);
+
+        border-radius: 11px;
+
+        font-size: 17px;
+
+    }
+
+
+    /* =========================================================
+       MESSAGE BODY
+    ========================================================== */
+
+    .zfi-leadership-message-text {
+
+        flex: 1;
+
+        max-height: 405px;
 
         overflow-y: auto;
 
-        padding-right: 15px;
+        padding-right: 11px;
 
     }
 
 
-    .message-text::-webkit-scrollbar {
+    .zfi-leadership-message-text::-webkit-scrollbar {
 
-        width: 5px;
+        width: 4px;
 
     }
 
 
-    .message-text::-webkit-scrollbar-track {
+    .zfi-leadership-message-text::-webkit-scrollbar-track {
 
         background:
-            rgba(5,82,150,0.05);
+            var(--zfi-light);
 
         border-radius: 20px;
 
     }
 
 
-    .message-text::-webkit-scrollbar-thumb {
+    .zfi-leadership-message-text::-webkit-scrollbar-thumb {
 
         background:
-            linear-gradient(
-                var(--zfi-light-blue),
-                var(--zfi-green)
-            );
+            var(--zfi-secondary);
 
         border-radius: 20px;
 
     }
 
 
-    .message-text p {
+    .zfi-leadership-message-text p {
+
+        margin: 0 0 14px;
 
         color:
             var(--zfi-text);
 
-        font-size: 15px;
+        font-size: 12.5px;
 
-        line-height: 1.85;
-
-        margin-bottom: 18px;
+        line-height: 1.78;
 
     }
 
 
-    .message-text p:last-child {
+    .zfi-leadership-message-text
+    p:last-child {
 
         margin-bottom: 0;
 
     }
 
 
-    .message-text strong {
+    .zfi-leadership-message-text strong {
 
         color:
             var(--zfi-dark);
@@ -1090,651 +1058,417 @@
     }
 
 
-    /* ==========================================
-       FOOTER
-    ========================================== */
+    /* =========================================================
+       MESSAGE INTRO
+    ========================================================== */
 
-    .executive-footer {
+    .zfi-message-intro {
+
+        margin-bottom: 18px !important;
+
+        padding-left: 15px;
+
+        color:
+            var(--zfi-primary) !important;
+
+        border-left:
+            4px solid var(--zfi-secondary);
+
+        font-size: 15px !important;
+
+        font-weight: 600;
+
+        line-height: 1.7 !important;
+
+    }
+
+
+    /* =========================================================
+       MESSAGE FOOTER
+    ========================================================== */
+
+    .zfi-leadership-message-footer {
 
         display: flex;
 
-        align-items: center;
-
-        justify-content: space-between;
-
-        gap: 25px;
-
-        padding-top: 28px;
-
-        margin-top: 28px;
-
-        border-top:
-            1px solid rgba(5,82,150,0.10);
-
-    }
-
-
-    /* ==========================================
-       SIGNATURE
-    ========================================== */
-
-    .executive-signature {
-
-        display: flex;
-
-        align-items: center;
-
-        gap: 13px;
-
-    }
-
-
-    .signature-line {
-
-        width: 4px;
-
-        height: 48px;
-
-        border-radius: 50px;
-
-        background:
-            linear-gradient(
-                to bottom,
-                var(--zfi-blue),
-                var(--zfi-green)
-            );
-
-        box-shadow:
-            0 0 12px rgba(130,178,149,0.35);
-
-    }
-
-
-    .executive-signature strong {
-
-        display: block;
-
-        color:
-            var(--zfi-blue);
-
-        font-size: 15px;
-
-        font-weight: 700;
-
-        margin-bottom: 3px;
-
-    }
-
-
-    .executive-signature small {
-
-        display: block;
-
-        color:
-            #718191;
-
-        font-size: 12px;
-
-    }
-
-
-    /* ==========================================
-       LEARN MORE BUTTON
-    ========================================== */
-
-    .executive-button {
-
-        display: inline-flex;
-
-        align-items: center;
-
-        justify-content: center;
+        align-items: flex-start;
 
         gap: 11px;
 
-        padding: 13px 22px;
+        margin-top: 20px;
 
-        border-radius: 10px;
+        padding-top: 18px;
+
+        border-top:
+            1px solid var(--zfi-border);
+
+    }
+
+
+    .zfi-footer-line {
+
+        width: 4px;
+        height: 34px;
+
+        flex: 0 0 4px;
+
+        border-radius: 20px;
 
         background:
-            linear-gradient(
-                135deg,
-                var(--zfi-blue),
-                #0867b7
-            );
+            var(--zfi-accent);
 
-        border:
-            1px solid rgba(255,255,255,0.30);
+    }
+
+
+    .zfi-leadership-message-footer p {
+
+        max-width: 510px;
+
+        margin: 0;
 
         color:
-            #ffffff !important;
+            var(--zfi-text);
 
-        font-size: 13px;
+        font-size: 10px;
 
-        font-weight: 700;
-
-        text-decoration: none !important;
-
-        white-space: nowrap;
-
-        box-shadow:
-            0 10px 25px rgba(5,82,150,0.20);
-
-        transition:
-            all 0.3s ease;
+        line-height: 1.65;
 
     }
 
 
-    .executive-button i {
-
-        font-size: 11px;
-
-        transition:
-            transform 0.3s ease;
-
-    }
-
-
-    .executive-button:hover {
-
-        background:
-            linear-gradient(
-                135deg,
-                var(--zfi-green),
-                #6fa686
-            );
-
-        color:
-            #ffffff !important;
-
-        transform:
-            translateY(-3px);
-
-        box-shadow:
-            0 14px 30px rgba(130,178,149,0.28);
-
-    }
-
-
-    .executive-button:hover i {
-
-        transform:
-            translateX(4px);
-
-    }
-
-
-    /* ==========================================
+    /* =========================================================
        TABLET
-    ========================================== */
+    ========================================================== */
 
-    @media (max-width: 991px) {
+    @media (max-width: 991.98px) {
 
-        .executive-message {
+        .zfi-leadership-section {
 
-            padding: 80px 0;
-
-        }
-
-
-        .executive-section-heading {
-
-            margin-bottom: 50px;
+            padding:
+                70px 0;
 
         }
 
 
-        .executive-section-heading h2 {
+        .zfi-leader-image-card {
 
-            font-size: 33px;
-
-        }
-
-
-        .executive-image-wrapper {
-
-            max-width: 650px;
-
-            margin:
-                0 auto 45px;
+            min-height:
+                500px;
 
         }
 
 
-        .executive-image {
+        .zfi-leadership-message-card {
 
-            height: 550px;
-
-        }
-
-
-        .executive-content {
-
-            padding: 40px;
+            min-height:
+                auto;
 
         }
 
 
-        .message-text {
+        .zfi-leadership-message-text {
 
-            max-height: none;
+            max-height:
+                none;
 
-            overflow-y: visible;
+            overflow:
+                visible;
+
+            padding-right:
+                0;
 
         }
 
     }
 
 
-    /* ==========================================
+    /* =========================================================
        MOBILE
-    ========================================== */
+    ========================================================== */
 
-    @media (max-width: 767px) {
+    @media (max-width: 767.98px) {
 
-        .executive-message {
-
-            padding: 65px 0;
-
-            margin-top: 150px;
-
-        }
-
-
-        .executive-section-heading {
-
-            margin-bottom: 40px;
-
-        }
-
-
-        .executive-section-heading h2 {
-
-            font-size: 27px;
-
-        }
-
-
-        .executive-label {
-
-            font-size: 10px;
-
-        }
-
-
-        .executive-image-wrapper {
+        .zfi-leadership-section {
 
             padding:
-                0 15px 20px 0;
-
-            margin-bottom: 30px;
+                60px 0;
 
         }
 
 
-        .executive-image {
+        .zfi-leadership-heading {
 
-            height: 450px;
-
-        }
-
-
-        .executive-identity {
-
-            left: 15px;
-
-            right: 15px;
-
-            bottom: 15px;
-
-            padding: 17px 18px;
+            margin-bottom:
+                28px;
 
         }
 
 
-        .executive-identity h3 {
+        .zfi-leadership-tabs {
 
-            font-size: 19px;
+            display: grid;
 
-        }
-
-
-        .executive-content {
-
-            padding: 28px 22px;
-
-            border-radius: 18px;
+            grid-template-columns:
+                repeat(2, minmax(0, 1fr));
 
         }
 
 
-        .content-top {
+        .zfi-leadership-tab {
 
-            gap: 14px;
-
-        }
-
-
-        .quote-icon {
-
-            flex:
-                0 0 44px;
-
-            width: 44px;
-
-            height: 44px;
-
-            font-size: 16px;
+            width:
+                100%;
 
         }
 
 
-        .message-label {
+        .zfi-leader-image-card {
 
-            font-size: 9px;
-
-        }
-
-
-        .content-top h3 {
-
-            font-size: 21px;
+            min-height:
+                430px;
 
         }
 
 
-        .message-text p {
+        .zfi-leadership-message-card {
 
-            font-size: 14px;
-
-            line-height: 1.75;
-
-        }
-
-
-        .executive-footer {
-
-            align-items:
-                flex-start;
-
-            flex-direction:
-                column;
+            padding:
+                28px 24px;
 
         }
 
 
-        .executive-button {
+        .zfi-message-intro {
 
-            width: 100%;
+            font-size:
+                14px !important;
 
         }
 
     }
 
 
-    /* ==========================================
+    /* =========================================================
        SMALL MOBILE
-    ========================================== */
+    ========================================================== */
 
-    @media (max-width: 480px) {
+    @media (max-width: 575.98px) {
 
-        .executive-message {
+        .zfi-leadership-heading h2 {
 
-            margin-top: 100px;
-
-        }
-
-
-        .executive-image {
-
-            height: 380px;
+            font-size:
+                29px;
 
         }
 
 
-        .executive-content {
+        .zfi-leadership-heading p {
+
+            font-size:
+                12px;
+
+        }
+
+
+        .zfi-leadership-tabs {
+
+            grid-template-columns:
+                1fr;
+
+        }
+
+
+        .zfi-leader-image-card,
+        .zfi-leadership-message-card {
+
+            border-radius:
+                14px;
+
+        }
+
+
+        .zfi-leader-image-card {
+
+            min-height:
+                390px;
+
+        }
+
+
+        .zfi-leader-image-info {
+
+            left:
+                19px;
+
+            right:
+                19px;
+
+            bottom:
+                22px;
+
+        }
+
+
+        .zfi-leader-image-info h3 {
+
+            font-size:
+                21px;
+
+        }
+
+
+        .zfi-leadership-message-card {
 
             padding:
-                25px 18px;
+                25px 20px;
 
         }
 
 
-        .content-top h3 {
+        .zfi-message-quote-icon {
 
-            font-size: 19px;
+            width:
+                43px;
 
-        }
+            height:
+                43px;
 
+            flex-basis:
+                43px;
 
-        .message-text p {
-
-            font-size: 13.5px;
-
-        }
-
-
-        .decoration-one {
-
-            width: 100px;
-
-            height: 100px;
+            font-size:
+                15px;
 
         }
 
 
-        .decoration-two {
+        .zfi-leadership-message-text p {
 
-            width: 75px;
+            font-size:
+                12px;
 
-            height: 75px;
-
-        }
-
-
-        .orb-blue {
-
-            width: 280px;
-
-            height: 280px;
+            line-height:
+                1.72;
 
         }
 
-
-        .orb-green {
-
-            width: 250px;
-
-            height: 250px;
-
-        }
-
-    }
-
-    /* ==========================================
-       LEADERSHIP SLIDER
-    ========================================== */
-
-    .leadership-slider {
-        position: relative;
-        z-index: 2;
-    }
-
-    .leadership-slide {
-        display: none;
-    }
-
-    .leadership-slide.is-active {
-        display: block;
-        animation: leadershipSlideIn 0.65s cubic-bezier(.22,.61,.36,1) both;
-    }
-
-    .leadership-controls {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 18px;
-        margin-top: 42px;
-    }
-
-    .leadership-arrow {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        width: 48px;
-        height: 48px;
-        padding: 0;
-        border: 1px solid rgba(5, 82, 150, 0.18);
-        border-radius: 50%;
-        background: rgba(255, 255, 255, 0.72);
-        color: var(--zfi-blue);
-        box-shadow: 0 10px 28px rgba(22, 50, 79, 0.12);
-        cursor: pointer;
-        backdrop-filter: blur(12px);
-        -webkit-backdrop-filter: blur(12px);
-        transition: transform 0.3s ease, color 0.3s ease,
-                    background-color 0.3s ease, box-shadow 0.3s ease;
-    }
-
-    .leadership-arrow:hover,
-    .leadership-arrow:focus-visible {
-        color: #fff;
-        background-color: var(--zfi-blue);
-        box-shadow: 0 14px 30px rgba(5, 82, 150, 0.25);
-        transform: translateY(-3px);
-        outline: none;
-    }
-
-    .leadership-dots {
-        display: flex;
-        align-items: center;
-        gap: 9px;
-        padding: 10px 14px;
-        border: 1px solid rgba(255, 255, 255, 0.72);
-        border-radius: 999px;
-        background: rgba(255, 255, 255, 0.52);
-        box-shadow: 0 8px 24px rgba(22, 50, 79, 0.08);
-    }
-
-    .leadership-dot {
-        width: 10px;
-        height: 10px;
-        padding: 0;
-        border: 0;
-        border-radius: 999px;
-        background-color: rgba(5, 82, 150, 0.25);
-        cursor: pointer;
-        transition: width 0.3s ease, background-color 0.3s ease;
-    }
-
-    .leadership-dot.is-active {
-        width: 30px;
-        background-color: var(--zfi-green);
-    }
-
-    @keyframes leadershipSlideIn {
-        from {
-            opacity: 0;
-            transform: translateX(32px);
-        }
-        to {
-            opacity: 1;
-            transform: translateX(0);
-        }
-    }
-
-    @media (max-width: 767px) {
-        .leadership-controls {
-            margin-top: 30px;
-        }
-
-        .leadership-arrow {
-            width: 44px;
-            height: 44px;
-        }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-        .leadership-slide.is-active {
-            animation: none;
-        }
-
-        .leadership-arrow,
-        .leadership-dot {
-            transition: none;
-        }
     }
 
 </style>
 
+
+
+<!-- =========================================================
+     LEADERSHIP TAB JAVASCRIPT
+     Manual switching only — no autoplay
+========================================================= -->
+
 <script>
-document.addEventListener('DOMContentLoaded', function () {
-    const slider = document.querySelector('.leadership-slider');
 
-    if (!slider) return;
+    document.addEventListener(
+        'DOMContentLoaded',
+        function () {
 
-    const slides = Array.from(slider.querySelectorAll('.leadership-slide'));
-    const dots = Array.from(slider.querySelectorAll('.leadership-dot'));
-    const previousButton = slider.querySelector('.leadership-prev');
-    const nextButton = slider.querySelector('.leadership-next');
-    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    let currentSlide = 0;
-    let autoPlayTimer;
+            const tabs =
+                document.querySelectorAll(
+                    '.zfi-leadership-tab'
+                );
 
-    function showSlide(index) {
-        currentSlide = (index + slides.length) % slides.length;
 
-        slides.forEach(function (slide, slideIndex) {
-            const active = slideIndex === currentSlide;
-            slide.classList.toggle('is-active', active);
-            slide.setAttribute('aria-hidden', String(!active));
-        });
+            const panels =
+                document.querySelectorAll(
+                    '.zfi-leadership-panel'
+                );
 
-        dots.forEach(function (dot, dotIndex) {
-            const active = dotIndex === currentSlide;
-            dot.classList.toggle('is-active', active);
-            dot.setAttribute('aria-selected', String(active));
-        });
-    }
 
-    function startAutoPlay() {
-        if (reduceMotion) return;
-        window.clearInterval(autoPlayTimer);
-        autoPlayTimer = window.setInterval(function () {
-            showSlide(currentSlide + 1);
-        }, 9000);
-    }
 
-    previousButton.addEventListener('click', function () {
-        showSlide(currentSlide - 1);
-        startAutoPlay();
-    });
+            /* =====================================================
+               ACTIVATE PANEL
+            ====================================================== */
 
-    nextButton.addEventListener('click', function () {
-        showSlide(currentSlide + 1);
-        startAutoPlay();
-    });
+            function activateLeadershipPanel(
+                selectedTab
+            ) {
 
-    dots.forEach(function (dot) {
-        dot.addEventListener('click', function () {
-            showSlide(Number(dot.dataset.goTo));
-            startAutoPlay();
-        });
-    });
+                const targetId =
+                    selectedTab.dataset.leadershipTarget;
 
-    slider.addEventListener('mouseenter', function () {
-        window.clearInterval(autoPlayTimer);
-    });
 
-    slider.addEventListener('mouseleave', startAutoPlay);
-    slider.addEventListener('focusin', function () {
-        window.clearInterval(autoPlayTimer);
-    });
 
-    slider.addEventListener('focusout', startAutoPlay);
+                /* Tabs */
 
-    showSlide(0);
-    startAutoPlay();
-});
+                tabs.forEach(
+                    function (tab) {
+
+                        const isActive =
+                            tab === selectedTab;
+
+
+                        tab.classList.toggle(
+                            'is-active',
+                            isActive
+                        );
+
+
+                        tab.setAttribute(
+                            'aria-selected',
+                            isActive
+                                ? 'true'
+                                : 'false'
+                        );
+
+                    }
+                );
+
+
+
+                /* Panels */
+
+                panels.forEach(
+                    function (panel) {
+
+                        const isActive =
+                            panel.id === targetId;
+
+
+                        panel.classList.toggle(
+                            'is-active',
+                            isActive
+                        );
+
+
+                        panel.hidden =
+                            !isActive;
+
+                    }
+                );
+
+            }
+
+
+
+            /* =====================================================
+               CLICK EVENTS
+            ====================================================== */
+
+            tabs.forEach(
+                function (tab) {
+
+                    tab.addEventListener(
+                        'click',
+                        function () {
+
+                            activateLeadershipPanel(
+                                tab
+                            );
+
+                        }
+                    );
+
+                }
+            );
+
+        }
+    );
+
 </script>

@@ -16,17 +16,53 @@
             Voices of Our Community
           </span>
 
-          <h2>Student &amp; Alumni Stories</h2>
+          <h2>Student Success Stories</h2>
 
           <p>
             Explore the experiences, achievements, and inspiring journeys of
-            ZFI students and alumni from around the world.
+            ZFI students as they grow, lead, and create meaningful impact.
           </p>
 
           <div class="zfi-title-line"></div>
 
         </div>
       </div>
+    </div>
+
+    <!-- Professional story filters -->
+    <div class="zfi-story-tabs" role="tablist" aria-label="Filter student stories">
+      <button
+        type="button"
+        class="zfi-story-tab is-active"
+        data-filter="all"
+        role="tab"
+        aria-selected="true"
+      >
+        <i class="fa fa-th-large"></i>
+        All Stories
+      </button>
+
+      <button
+        type="button"
+        class="zfi-story-tab"
+        data-filter="video"
+        role="tab"
+        aria-selected="false"
+      >
+        <i class="fa fa-video-camera"></i>
+        Video Stories
+      </button>
+
+      <button
+        type="button"
+        class="zfi-story-tab"
+        data-filter="image"
+        role="tab"
+        aria-selected="false"
+      >
+        <i class="fa fa-picture-o"></i>
+        Image Stories
+      </button>
     </div>
 
   </div>
@@ -48,162 +84,74 @@
 
       <div class="zfi-stories-track">
 
-        <!-- Story 1 -->
-        <article
-          class="zfi-story-card"
-          data-instagram-url="https://www.instagram.com/p/Da3bg_slOn-/"
-          tabindex="0"
-          role="button"
-          aria-label="Open student experience story"
-        >
-          <div class="zfi-story-type">
-            <i class="fa fa-instagram"></i>
-            <span>Student Story</span>
-          </div>
+        @forelse ($studentStories as $story)
+          @php
+            // Every card uses the same professional thumbnail.
+            $thumbnail = asset('templates/images/student-stories/female.png');
+            $storyImage = $story->image_url ?: $thumbnail;
+            $externalVideoUrl = $story->video_url;
+            $videoEmbedUrl = $externalVideoUrl;
 
-          <div class="zfi-story-embed">
-            <blockquote
-              class="instagram-media"
-              data-instgrm-permalink="https://www.instagram.com/p/Da3bg_slOn-/"
-              data-instgrm-version="14"
-            ></blockquote>
-          </div>
+            if ($externalVideoUrl) {
+                if (preg_match('~(?:youtube\.com/watch\?v=|youtu\.be/)([^&?/]+)~', $externalVideoUrl, $matches)) {
+                    $videoEmbedUrl = 'https://www.youtube.com/embed/' . $matches[1];
+                } elseif (preg_match('~vimeo\.com/(\d+)~', $externalVideoUrl, $matches)) {
+                    $videoEmbedUrl = 'https://player.vimeo.com/video/' . $matches[1];
+                }
+            }
+          @endphp
 
-          <button
-            type="button"
-            class="zfi-story-overlay"
-            aria-label="Open student experience story"
+          <article
+            class="zfi-story-card"
+            data-media-type="{{ $story->media_type }}"
+            data-image-url="{{ $storyImage }}"
+            data-video-file="{{ $story->video_file_url }}"
+            data-video-url="{{ $videoEmbedUrl }}"
+            data-social-url="{{ $story->social_post_url }}"
+            data-professional-url="{{ $story->professional_url }}"
+            data-title="{{ $story->story_title }}"
+            data-name="{{ $story->name }}"
+            tabindex="0"
+            role="button"
+            aria-label="Open {{ $story->story_title }}"
           >
-            <span class="zfi-story-play">
-              <i class="fa fa-play"></i>
-            </span>
+            <div class="zfi-story-type">
+              <i class="fa {{ $story->media_type === 'video' ? 'fa-video-camera' : 'fa-picture-o' }}"></i>
+              <span>{{ $story->media_type === 'video' ? 'Video Story' : 'Image Story' }}</span>
+            </div>
 
-            <span class="zfi-view-story">View Story</span>
-          </button>
+            <div class="zfi-story-embed zfi-story-thumbnail">
+              <img
+                src="{{ $thumbnail }}"
+                alt="{{ $story->name }} — {{ $story->story_title }}"
+                loading="lazy"
+              >
+            </div>
 
-          <div class="zfi-story-information">
-            <span>Student Experience</span>
-            <strong>ZFI Community</strong>
+            <button
+              type="button"
+              class="zfi-story-overlay"
+              aria-label="Open {{ $story->story_title }}"
+            >
+              <span class="zfi-story-play">
+                <i class="fa {{ $story->media_type === 'video' ? 'fa-play' : 'fa-eye' }}"></i>
+              </span>
+
+              <span class="zfi-view-story">
+                {{ $story->media_type === 'video' ? 'Watch Story' : 'View Story' }}
+              </span>
+            </button>
+
+            <div class="zfi-story-information">
+              <span>{{ $story->story_title }}</span>
+              <strong>{{ $story->name }}</strong>
+            </div>
+          </article>
+        @empty
+          <div class="zfi-no-stories">
+            Student stories will be available soon.
           </div>
-        </article>
-
-        <!-- Story 2 -->
-        <article
-          class="zfi-story-card"
-          data-instagram-url="https://www.instagram.com/reel/DbqrkIDAY5Q/"
-          tabindex="0"
-          role="button"
-          aria-label="Open student journey reel"
-        >
-          <div class="zfi-story-type">
-            <i class="fa fa-instagram"></i>
-            <span>Student Reel</span>
-          </div>
-
-          <div class="zfi-story-embed">
-            <blockquote
-              class="instagram-media"
-              data-instgrm-permalink="https://www.instagram.com/reel/DbqrkIDAY5Q/"
-              data-instgrm-version="14"
-            ></blockquote>
-          </div>
-
-          <button
-            type="button"
-            class="zfi-story-overlay"
-            aria-label="Open student journey reel"
-          >
-            <span class="zfi-story-play">
-              <i class="fa fa-play"></i>
-            </span>
-
-            <span class="zfi-view-story">Watch Reel</span>
-          </button>
-
-          <div class="zfi-story-information">
-            <span>Student Journey</span>
-            <strong>ZFI Community</strong>
-          </div>
-        </article>
-
-        <!-- Story 3 -->
-        <article
-          class="zfi-story-card"
-          data-instagram-url="https://www.instagram.com/reel/DbBb1juiLFT/"
-          tabindex="0"
-          role="button"
-          aria-label="Open student achievement reel"
-        >
-          <div class="zfi-story-type">
-            <i class="fa fa-instagram"></i>
-            <span>Student Reel</span>
-          </div>
-
-          <div class="zfi-story-embed">
-            <blockquote
-              class="instagram-media"
-              data-instgrm-permalink="https://www.instagram.com/reel/DbBb1juiLFT/"
-              data-instgrm-version="14"
-            ></blockquote>
-          </div>
-
-          <button
-            type="button"
-            class="zfi-story-overlay"
-            aria-label="Open student achievement reel"
-          >
-            <span class="zfi-story-play">
-              <i class="fa fa-play"></i>
-            </span>
-
-            <span class="zfi-view-story">Watch Reel</span>
-          </button>
-
-          <div class="zfi-story-information">
-            <span>Student Achievement</span>
-            <strong>ZFI Community</strong>
-          </div>
-        </article>
-
-        <!-- Story 4 -->
-        <article
-          class="zfi-story-card"
-          data-instagram-url="https://www.instagram.com/p/Db3ozdglBtx/"
-          tabindex="0"
-          role="button"
-          aria-label="Open alumni experience story"
-        >
-          <div class="zfi-story-type">
-            <i class="fa fa-instagram"></i>
-            <span>Alumni Story</span>
-          </div>
-
-          <div class="zfi-story-embed">
-            <blockquote
-              class="instagram-media"
-              data-instgrm-permalink="https://www.instagram.com/p/Db3ozdglBtx/"
-              data-instgrm-version="14"
-            ></blockquote>
-          </div>
-
-          <button
-            type="button"
-            class="zfi-story-overlay"
-            aria-label="Open alumni experience story"
-          >
-            <span class="zfi-story-play">
-              <i class="fa fa-play"></i>
-            </span>
-
-            <span class="zfi-view-story">View Story</span>
-          </button>
-
-          <div class="zfi-story-information">
-            <span>Alumni Experience</span>
-            <strong>ZFI Community</strong>
-          </div>
-        </article>
-
+        @endforelse
       </div>
     </div>
 
@@ -224,7 +172,7 @@
 
 
 <!-- =========================================================
-     INSTAGRAM STORY POPUP
+     STUDENT STORY POPUP
 ========================================================== -->
 <div
   class="zfi-story-modal"
@@ -244,8 +192,8 @@
     <div class="zfi-modal-header">
 
       <div class="zfi-modal-title-area">
-        <span class="zfi-modal-instagram-icon">
-          <i class="fa fa-instagram"></i>
+        <span class="zfi-modal-media-icon">
+          <i class="fa fa-graduation-cap"></i>
         </span>
 
         <div>
@@ -276,8 +224,8 @@
       </div>
 
       <div
-        class="zfi-modal-instagram"
-        id="zfi-modal-instagram"
+        class="zfi-modal-media"
+        id="zfi-modal-media"
       ></div>
 
     </div>
@@ -286,7 +234,7 @@
     <div class="zfi-modal-footer">
 
       <p>
-        Follow ZFI to discover more community stories.
+        Discover more student experiences and achievements.
       </p>
 
       <a
@@ -295,8 +243,8 @@
         target="_blank"
         rel="noopener noreferrer"
       >
-        <i class="fa fa-instagram"></i>
-        View on Instagram
+        <i class="fa fa-external-link"></i>
+        View Original
         <i class="fa fa-external-link"></i>
       </a>
 
@@ -304,10 +252,6 @@
 
   </div>
 </div>
-
-
-<!-- Instagram Official Embed Script -->
-<script async src="https://www.instagram.com/embed.js"></script>
 
 
 <style>
@@ -445,6 +389,50 @@
     );
   }
 
+  /* Professional media tabs */
+
+  .zfi-story-tabs {
+    position: relative;
+    z-index: 6;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: -18px auto 28px;
+  }
+
+  .zfi-story-tab {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 19px;
+    border: 1px solid rgba(255, 255, 255, .34);
+    border-radius: 50px;
+    color: rgba(255, 255, 255, .88);
+    font: 600 12px "Poppins", sans-serif;
+    background: rgba(255, 255, 255, .12);
+    cursor: pointer;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    transition: background .25s ease, color .25s ease, transform .25s ease;
+  }
+
+  .zfi-story-tab:hover,
+  .zfi-story-tab:focus-visible,
+  .zfi-story-tab.is-active {
+    border-color: var(--zfi-green);
+    color: var(--zfi-blue);
+    background: var(--zfi-green);
+    outline: none;
+    transform: translateY(-2px);
+  }
+
+  .zfi-story-tab i {
+    font-size: 14px;
+  }
+
   /* Slider */
 
   .zfi-stories-slider {
@@ -529,7 +517,7 @@
     font-size: 17px;
   }
 
-  /* Instagram preview */
+  /* Professional story thumbnail */
 
   .zfi-story-embed {
     width: 100%;
@@ -538,22 +526,67 @@
     background: rgba(255, 255, 255, 0.95);
   }
 
-  .zfi-story-embed .instagram-media {
-    width: 100% !important;
-    min-width: 0 !important;
-    max-width: 100% !important;
-    margin: 0 !important;
-    border: 0 !important;
-    border-radius: 0 !important;
-    box-shadow: none !important;
-  }
-
   .zfi-story-embed iframe {
     display: block !important;
     width: 100% !important;
     min-width: 0 !important;
     max-width: 100% !important;
     border: 0 !important;
+  }
+
+  .zfi-story-embed > img,
+  .zfi-story-embed > video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    object-fit: cover;
+  }
+
+  .zfi-story-thumbnail {
+    position: relative;
+  }
+
+  .zfi-story-thumbnail::after {
+    position: absolute;
+    inset: 0;
+    content: "";
+    background: linear-gradient(180deg, transparent 48%, rgba(5, 45, 80, .32));
+    pointer-events: none;
+  }
+
+  .zfi-story-placeholder {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 18px;
+    padding: 40px;
+    color: #055296;
+    text-align: center;
+    background: linear-gradient(145deg, #f8fbfd, #dfeaf2);
+  }
+
+  .zfi-story-placeholder i {
+    font-size: 65px;
+    color: #82B295;
+  }
+
+  .zfi-story-placeholder span {
+    font: 500 13px/1.7 "Poppins", sans-serif;
+  }
+
+  .zfi-no-stories {
+    width: min(700px, calc(100vw - 40px));
+    padding: 45px;
+    border: 1px solid rgba(255, 255, 255, .3);
+    border-radius: 22px;
+    color: #fff;
+    text-align: center;
+    font: 500 15px "Poppins", sans-serif;
+    background: rgba(255, 255, 255, .12);
   }
 
   /* Clickable overlay */
@@ -807,7 +840,7 @@
     gap: 12px;
   }
 
-  .zfi-modal-instagram-icon {
+  .zfi-modal-media-icon {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -867,24 +900,32 @@
     background-color: #ffffff;
   }
 
-  .zfi-modal-instagram {
+  .zfi-modal-media {
     width: 100%;
     min-height: 400px;
   }
 
-  .zfi-modal-instagram .instagram-media {
+  .zfi-modal-media iframe {
     width: 100% !important;
     min-width: 0 !important;
     max-width: 100% !important;
-    margin: 0 auto !important;
-    border: 0 !important;
-    box-shadow: none !important;
   }
 
-  .zfi-modal-instagram iframe {
+  .zfi-modal-media > img,
+  .zfi-modal-media > video {
+    display: block;
+    width: 100%;
+    max-height: 70vh;
+    margin: 0 auto;
+    object-fit: contain;
+    background: #000;
+  }
+
+  .zfi-modal-media > iframe {
+    display: block;
     width: 100% !important;
-    min-width: 0 !important;
-    max-width: 100% !important;
+    min-height: 520px;
+    border: 0;
   }
 
   /* Loading indicator */
@@ -1132,232 +1173,207 @@
     const track = document.querySelector(".zfi-stories-track");
     const previousButton = document.querySelector(".zfi-previous-story");
     const nextButton = document.querySelector(".zfi-next-story");
-
+    const tabs = document.querySelectorAll(".zfi-story-tab");
     const modal = document.getElementById("zfi-story-modal");
+
+    if (!viewport || !track || !modal) return;
+
     const modalBackdrop = modal.querySelector(".zfi-modal-backdrop");
     const modalClose = modal.querySelector(".zfi-modal-close");
-    const modalContent = document.getElementById("zfi-modal-instagram");
+    const modalContent = document.getElementById("zfi-modal-media");
     const modalLoading = document.getElementById("zfi-modal-loading");
-    const originalLink = document.getElementById(
-      "zfi-original-story-link"
-    );
+    const originalLink = document.getElementById("zfi-original-story-link");
+    const modalTitle = document.getElementById("zfi-modal-title");
+    const modalSubtitle = modal.querySelector(".zfi-modal-title-area p");
+    const sourceCards = Array.from(track.querySelectorAll(".zfi-story-card"))
+      .map(card => card.cloneNode(true));
 
+    let visibleCards = [];
     let lastFocusedElement = null;
     let position = 0;
     let originalTrackWidth = 0;
     let previousTime = performance.now();
     let sliderPaused = false;
     let manualTimer = null;
-    const sliderSpeed = 32;
+    const sliderSpeed = 28;
 
-    if (!viewport || !track) return;
+    function renderStories(filter) {
+      const matches = sourceCards.filter(card =>
+        filter === "all" || card.dataset.mediaType === filter
+      );
 
-    const originalCards = Array.from(
-      track.querySelectorAll(".zfi-story-card")
-    );
+      track.innerHTML = "";
+      position = 0;
+      track.style.transform = "translate3d(0,0,0)";
 
-    /* Duplicate cards for continuous movement */
-    originalCards.forEach(function (card) {
-      const clone = card.cloneNode(true);
+      if (!matches.length) {
+        const empty = document.createElement("div");
+        empty.className = "zfi-no-stories";
+        empty.textContent = "No stories are available in this category.";
+        track.appendChild(empty);
+        visibleCards = [];
+        previousButton.hidden = true;
+        nextButton.hidden = true;
+        return;
+      }
 
-      clone.setAttribute("aria-hidden", "true");
-      clone.removeAttribute("tabindex");
+      visibleCards = matches.map(card => card.cloneNode(true));
+      visibleCards.forEach(card => track.appendChild(card));
+      visibleCards.forEach(card => {
+        const clone = card.cloneNode(true);
+        clone.setAttribute("aria-hidden", "true");
+        clone.removeAttribute("tabindex");
+        track.appendChild(clone);
+      });
 
-      track.appendChild(clone);
-    });
+      previousButton.hidden = false;
+      nextButton.hidden = false;
+      window.requestAnimationFrame(calculateTrackWidth);
+    }
 
     function calculateTrackWidth() {
-      const trackStyle = window.getComputedStyle(track);
-      const gap = parseFloat(trackStyle.columnGap) || 0;
-
-      originalTrackWidth = originalCards.reduce(
-        function (total, card) {
-          return total + card.getBoundingClientRect().width + gap;
-        },
-        0
+      const gap = parseFloat(window.getComputedStyle(track).columnGap) || 0;
+      originalTrackWidth = visibleCards.reduce((total, card) =>
+        total + card.getBoundingClientRect().width + gap, 0
       );
     }
 
-    /* Automatic right-to-left movement */
     function animateSlider(currentTime) {
       const elapsed = Math.min(currentTime - previousTime, 50);
-
       previousTime = currentTime;
 
       if (!sliderPaused && originalTrackWidth > 0) {
         position -= sliderSpeed * (elapsed / 1000);
-
-        if (Math.abs(position) >= originalTrackWidth) {
-          position += originalTrackWidth;
-        }
-
-        track.style.transform =
-          "translate3d(" + position + "px, 0, 0)";
+        if (Math.abs(position) >= originalTrackWidth) position += originalTrackWidth;
+        track.style.transform = "translate3d(" + position + "px,0,0)";
       }
 
       window.requestAnimationFrame(animateSlider);
     }
 
-    /* Arrow navigation */
     function moveSlider(direction) {
       const card = track.querySelector(".zfi-story-card");
-      const trackStyle = window.getComputedStyle(track);
-      const gap = parseFloat(trackStyle.columnGap) || 0;
-      const distance = card.getBoundingClientRect().width + gap;
+      if (!card || !originalTrackWidth) return;
 
+      const gap = parseFloat(window.getComputedStyle(track).columnGap) || 0;
       sliderPaused = true;
-      position += direction * distance;
+      position += direction * (card.getBoundingClientRect().width + gap);
 
-      if (position > 0) {
-        position -= originalTrackWidth;
-      }
+      if (position > 0) position -= originalTrackWidth;
+      if (Math.abs(position) >= originalTrackWidth) position += originalTrackWidth;
 
-      if (Math.abs(position) >= originalTrackWidth) {
-        position += originalTrackWidth;
-      }
-
-      track.style.transition = "transform 0.55s ease";
-      track.style.transform =
-        "translate3d(" + position + "px, 0, 0)";
-
+      track.style.transition = "transform .5s ease";
+      track.style.transform = "translate3d(" + position + "px,0,0)";
       window.clearTimeout(manualTimer);
-
       manualTimer = window.setTimeout(function () {
         track.style.transition = "none";
         sliderPaused = false;
         previousTime = performance.now();
-      }, 1300);
+      }, 900);
     }
 
-    previousButton.addEventListener("click", function () {
-      moveSlider(1);
-    });
+    function openStory(card) {
+      const mediaType = card.dataset.mediaType;
+      const imageUrl = card.dataset.imageUrl || "";
+      const videoFile = card.dataset.videoFile || "";
+      const videoUrl = card.dataset.videoUrl || "";
+      const socialUrl = card.dataset.socialUrl || "";
+      const professionalUrl = card.dataset.professionalUrl || "";
+      const title = card.dataset.title || "Student Story";
+      const name = card.dataset.name || "ZFI Student";
 
-    nextButton.addEventListener("click", function () {
-      moveSlider(-1);
-    });
-
-    viewport.addEventListener("mouseenter", function () {
+      lastFocusedElement = document.activeElement;
       sliderPaused = true;
-    });
+      modalContent.innerHTML = "";
+      modalLoading.classList.remove("is-hidden");
+      modalTitle.textContent = title;
+      modalSubtitle.textContent = name;
 
+      if (mediaType === "video" && videoFile) {
+        const video = document.createElement("video");
+        video.src = videoFile;
+        video.poster = imageUrl;
+        video.controls = true;
+        video.autoplay = true;
+        video.playsInline = true;
+        modalContent.appendChild(video);
+      } else if (mediaType === "video" && videoUrl) {
+        const iframe = document.createElement("iframe");
+        iframe.src = videoUrl;
+        iframe.title = title;
+        iframe.allow = "autoplay; encrypted-media; picture-in-picture";
+        iframe.allowFullscreen = true;
+        modalContent.appendChild(iframe);
+      } else {
+        const image = document.createElement("img");
+        image.src = imageUrl;
+        image.alt = title;
+        modalContent.appendChild(image);
+      }
+
+      const destination = socialUrl || professionalUrl;
+      originalLink.href = destination || "#";
+      originalLink.style.display = destination ? "inline-flex" : "none";
+      originalLink.innerHTML = '<i class="fa fa-external-link"></i> View Related Post';
+
+      modal.classList.add("is-visible");
+      modal.setAttribute("aria-hidden", "false");
+      document.body.classList.add("zfi-modal-open");
+      window.setTimeout(() => modalClose.focus(), 80);
+      window.setTimeout(() => modalLoading.classList.add("is-hidden"), 500);
+    }
+
+    function closeStory() {
+      modal.classList.remove("is-visible");
+      modal.setAttribute("aria-hidden", "true");
+      document.body.classList.remove("zfi-modal-open");
+      modalContent.querySelectorAll("video").forEach(video => video.pause());
+      window.setTimeout(function () {
+        modalContent.innerHTML = "";
+        modalLoading.classList.remove("is-hidden");
+      }, 300);
+      sliderPaused = false;
+      previousTime = performance.now();
+      lastFocusedElement?.focus();
+    }
+
+    tabs.forEach(tab => tab.addEventListener("click", function () {
+      tabs.forEach(item => {
+        item.classList.remove("is-active");
+        item.setAttribute("aria-selected", "false");
+      });
+      this.classList.add("is-active");
+      this.setAttribute("aria-selected", "true");
+      renderStories(this.dataset.filter);
+    }));
+
+    previousButton.addEventListener("click", () => moveSlider(1));
+    nextButton.addEventListener("click", () => moveSlider(-1));
+    viewport.addEventListener("mouseenter", () => sliderPaused = true);
     viewport.addEventListener("mouseleave", function () {
       if (!modal.classList.contains("is-visible")) {
         sliderPaused = false;
         previousTime = performance.now();
       }
     });
-
-    /* Open Instagram popup */
-    function openStory(storyCard) {
-      const storyUrl = storyCard.getAttribute(
-        "data-instagram-url"
-      );
-
-      if (!storyUrl) return;
-
-      lastFocusedElement = document.activeElement;
-      sliderPaused = true;
-
-      modalContent.innerHTML = "";
-      modalLoading.classList.remove("is-hidden");
-      originalLink.href = storyUrl;
-
-      const blockquote = document.createElement("blockquote");
-
-      blockquote.className = "instagram-media";
-      blockquote.setAttribute("data-instgrm-permalink", storyUrl);
-      blockquote.setAttribute("data-instgrm-version", "14");
-
-      modalContent.appendChild(blockquote);
-
-      modal.classList.add("is-visible");
-      modal.setAttribute("aria-hidden", "false");
-      document.body.classList.add("zfi-modal-open");
-
-      window.setTimeout(function () {
-        modalClose.focus();
-      }, 100);
-
-      if (
-        window.instgrm &&
-        window.instgrm.Embeds
-      ) {
-        window.instgrm.Embeds.process();
-      }
-
-      window.setTimeout(function () {
-        modalLoading.classList.add("is-hidden");
-      }, 1200);
-    }
-
-    /* Close popup */
-    function closeStory() {
-      modal.classList.remove("is-visible");
-      modal.setAttribute("aria-hidden", "true");
-      document.body.classList.remove("zfi-modal-open");
-
-      window.setTimeout(function () {
-        modalContent.innerHTML = "";
-        modalLoading.classList.remove("is-hidden");
-      }, 350);
-
-      sliderPaused = false;
-      previousTime = performance.now();
-
-      if (lastFocusedElement) {
-        lastFocusedElement.focus();
-      }
-    }
-
-    /* Handle original and duplicated story cards */
     track.addEventListener("click", function (event) {
-      const storyCard = event.target.closest(".zfi-story-card");
-
-      if (!storyCard) return;
-
-      event.preventDefault();
-      openStory(storyCard);
+      const card = event.target.closest(".zfi-story-card");
+      if (card) { event.preventDefault(); openStory(card); }
     });
-
     track.addEventListener("keydown", function (event) {
-      const storyCard = event.target.closest(".zfi-story-card");
-
-      if (
-        storyCard &&
-        (event.key === "Enter" || event.key === " ")
-      ) {
-        event.preventDefault();
-        openStory(storyCard);
+      const card = event.target.closest(".zfi-story-card");
+      if (card && (event.key === "Enter" || event.key === " ")) {
+        event.preventDefault(); openStory(card);
       }
     });
-
     modalClose.addEventListener("click", closeStory);
     modalBackdrop.addEventListener("click", closeStory);
-
     document.addEventListener("keydown", function (event) {
-      if (
-        event.key === "Escape" &&
-        modal.classList.contains("is-visible")
-      ) {
-        closeStory();
-      }
+      if (event.key === "Escape" && modal.classList.contains("is-visible")) closeStory();
     });
-
     window.addEventListener("resize", calculateTrackWidth);
 
-    calculateTrackWidth();
-
+    renderStories("all");
     window.requestAnimationFrame(animateSlider);
-  });
-
-  /* Process preview embeds */
-  window.addEventListener("load", function () {
-    if (
-      window.instgrm &&
-      window.instgrm.Embeds
-    ) {
-      window.instgrm.Embeds.process();
-    }
   });
 </script>

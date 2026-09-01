@@ -11,7 +11,7 @@
     @include('layouts.home.fact')
     @include('layouts.home.apply')
     @include('layouts.home.partners')
-    @include('layouts.home.stories')
+    {{-- @include('layouts.home.stories') --}}
     @include('layouts.home.bot')
     @include('layouts.home.footer')
 

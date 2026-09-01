@@ -2,644 +2,1712 @@
 
 <title>Our Management | Zakat Foundation Institute</title>
 
+<style>
+    /* =========================================================
+       ZFI MANAGEMENT PAGE
+       Theme:
+       Primary   : #0C4A79
+       Secondary : #82B295
+       Accent    : #9C0E25
+    ========================================================== */
+
+    :root {
+        --zfi-primary: #0C4A79;
+        --zfi-secondary: #82B295;
+        --zfi-accent: #9C0E25;
+
+        --zfi-white: #ffffff;
+        --zfi-light: #f7f9fb;
+        --zfi-dark: #17222b;
+        --zfi-text: #66717c;
+        --zfi-border: #e6ebef;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+
+    /* =========================================================
+       PAGE HEADER
+    ========================================================== */
+
+    .zfi-page-header {
+        position: relative;
+
+        width: 100%;
+        height: 350px;
+        min-height: 350px;
+
+        display: flex;
+        align-items: center;
+
+        overflow: hidden;
+
+        background-image:
+            linear-gradient(
+                90deg,
+                rgba(12, 74, 121, 0.94) 0%,
+                rgba(12, 74, 121, 0.80) 45%,
+                rgba(12, 74, 121, 0.38) 100%
+            ),
+            url("{{ asset('templates/images/banners/about-banner.jpg') }}");
+
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+
+    .zfi-page-header::after {
+        content: "";
+
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+
+        height: 5px;
+
+        background: linear-gradient(
+            90deg,
+            var(--zfi-secondary),
+            var(--zfi-primary),
+            var(--zfi-accent)
+        );
+    }
+
+
+    .zfi-page-header .container {
+        position: relative;
+        z-index: 2;
+    }
+
+
+    .zfi-page-header-content {
+        max-width: 760px;
+    }
+
+
+    .zfi-breadcrumb {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+
+        margin-bottom: 18px;
+        padding: 8px 16px;
+
+        color: var(--zfi-white);
+
+        background: rgba(255, 255, 255, 0.10);
+
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        border-radius: 30px;
+
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+
+        font-size: 13px;
+        font-weight: 500;
+    }
+
+
+    .zfi-breadcrumb a {
+        color: rgba(255, 255, 255, 0.90);
+        text-decoration: none;
+
+        transition: color 0.3s ease;
+    }
+
+
+    .zfi-breadcrumb a:hover {
+        color: var(--zfi-secondary);
+    }
+
+
+    .zfi-breadcrumb .separator {
+        color: var(--zfi-secondary);
+    }
+
+
+    .zfi-page-header h1 {
+        margin-bottom: 15px;
+
+        color: var(--zfi-white);
+
+        font-size: clamp(38px, 5vw, 58px);
+        font-weight: 700;
+        line-height: 1.1;
+    }
+
+
+    .zfi-page-header p {
+        max-width: 680px;
+
+        margin: 0;
+
+        color: rgba(255, 255, 255, 0.88);
+
+        font-size: 17px;
+        line-height: 1.7;
+    }
+
+
+    /* =========================================================
+       COMMON SECTION STYLING
+    ========================================================== */
+
+    .zfi-section {
+        padding: 90px 0;
+    }
+
+
+    .zfi-bg-white {
+        background: var(--zfi-white);
+    }
+
+
+    .zfi-bg-light {
+        background: var(--zfi-light);
+    }
+
+
+    .zfi-section-heading {
+        max-width: 780px;
+
+        margin: 0 auto 50px;
+
+        text-align: center;
+    }
+
+
+    .zfi-section-label {
+        display: inline-block;
+
+        margin-bottom: 14px;
+
+        color: var(--zfi-accent);
+
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+    }
+
+
+    .zfi-section-label::before {
+        content: "";
+
+        display: inline-block;
+
+        width: 28px;
+        height: 2px;
+
+        margin-right: 10px;
+
+        vertical-align: middle;
+
+        background: var(--zfi-secondary);
+    }
+
+
+    .zfi-section-title {
+        margin-bottom: 18px;
+
+        color: var(--zfi-primary);
+
+        font-size: clamp(30px, 4vw, 44px);
+        font-weight: 700;
+        line-height: 1.2;
+    }
+
+
+    .zfi-section-description {
+        margin: 0;
+
+        color: var(--zfi-text);
+
+        font-size: 16px;
+        line-height: 1.85;
+    }
+
+
+    /* =========================================================
+       FEATURED LEADER
+    ========================================================== */
+
+    .zfi-featured-card {
+        position: relative;
+
+        overflow: hidden;
+
+        background: var(--zfi-white);
+
+        border: 1px solid var(--zfi-border);
+        border-radius: 22px;
+
+        box-shadow: 0 18px 45px rgba(12, 74, 121, 0.08);
+    }
+
+
+    .zfi-featured-image-wrapper {
+        position: relative;
+
+        width: 100%;
+        height: 100%;
+        min-height: 540px;
+
+        overflow: hidden;
+
+        background: var(--zfi-light);
+    }
+
+
+    .zfi-featured-image-wrapper::after {
+        content: "";
+
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+
+        height: 5px;
+
+        background: linear-gradient(
+            90deg,
+            var(--zfi-primary),
+            var(--zfi-secondary),
+            var(--zfi-accent)
+        );
+    }
+
+
+    .zfi-featured-image {
+        width: 100%;
+        height: 100%;
+        min-height: 540px;
+
+        display: block;
+
+        object-fit: cover;
+        object-position: center top;
+
+        transition: transform 0.5s ease;
+    }
+
+
+    .zfi-featured-card:hover .zfi-featured-image {
+        transform: scale(1.025);
+    }
+
+
+    .zfi-image-placeholder {
+        width: 100%;
+        min-height: 540px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        color: var(--zfi-secondary);
+        background: #edf3f5;
+
+        font-size: 100px;
+    }
+
+
+    .zfi-featured-badge {
+        position: absolute;
+        left: 25px;
+        bottom: 25px;
+        z-index: 3;
+
+        padding: 9px 16px;
+
+        color: var(--zfi-white);
+        background: var(--zfi-accent);
+
+        border-radius: 30px;
+
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+    }
+
+
+    .zfi-featured-content {
+        padding: 50px 45px;
+    }
+
+
+    .zfi-leader-designation {
+        display: inline-block;
+
+        margin-bottom: 12px;
+
+        color: var(--zfi-accent);
+
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 1.3px;
+        text-transform: uppercase;
+    }
+
+
+    .zfi-featured-content h2 {
+        margin-bottom: 15px;
+
+        color: var(--zfi-primary);
+
+        font-size: clamp(30px, 4vw, 42px);
+        font-weight: 700;
+        line-height: 1.2;
+    }
+
+
+    .zfi-featured-subtitle {
+        margin-bottom: 20px;
+        padding-left: 17px;
+
+        color: var(--zfi-dark);
+
+        border-left: 4px solid var(--zfi-secondary);
+
+        font-size: 16px;
+        font-weight: 500;
+        line-height: 1.7;
+    }
+
+
+    .zfi-featured-bio {
+        color: var(--zfi-text);
+
+        font-size: 15px;
+        line-height: 1.85;
+    }
+
+
+    /* =========================================================
+       FEATURED LEADER INFORMATION
+    ========================================================== */
+
+    .zfi-leader-meta {
+        margin-top: 25px;
+        padding: 20px;
+
+        background: var(--zfi-light);
+
+        border: 1px solid var(--zfi-border);
+        border-radius: 14px;
+    }
+
+
+    .zfi-meta-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+
+        padding: 9px 0;
+
+        color: var(--zfi-text);
+
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+
+    .zfi-meta-item i {
+        width: 22px;
+
+        margin-top: 4px;
+
+        color: var(--zfi-secondary);
+
+        text-align: center;
+    }
+
+
+    .zfi-meta-item strong {
+        color: var(--zfi-primary);
+    }
+
+
+    /* =========================================================
+       SOCIAL LINKS
+    ========================================================== */
+
+    .zfi-social-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 9px;
+
+        margin-top: 22px;
+    }
+
+
+    .zfi-social-links a {
+        width: 38px;
+        height: 38px;
+
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+
+        color: var(--zfi-primary);
+        background: var(--zfi-white);
+
+        border: 1px solid var(--zfi-border);
+        border-radius: 50%;
+
+        text-decoration: none;
+
+        transition: all 0.3s ease;
+    }
+
+
+    .zfi-social-links a:hover {
+        color: var(--zfi-white);
+        background: var(--zfi-primary);
+
+        border-color: var(--zfi-primary);
+
+        transform: translateY(-3px);
+    }
+
+
+    /* =========================================================
+       MANAGEMENT TEAM GRID
+       DESKTOP = 3 CARDS
+       TABLET  = 2 CARDS
+       MOBILE  = 1 CARD
+    ========================================================== */
+
+    .zfi-management-grid .row {
+        align-items: stretch;
+    }
+
+
+    .zfi-management-grid .zfi-team-column {
+        display: flex;
+    }
+
+
+    .zfi-team-card {
+        position: relative;
+
+        width: 100%;
+        height: 100%;
+
+        display: flex;
+        flex-direction: column;
+
+        overflow: hidden;
+
+        background: var(--zfi-white);
+
+        border: 1px solid var(--zfi-border);
+        border-radius: 18px;
+
+        box-shadow: 0 10px 30px rgba(12, 74, 121, 0.06);
+
+        transition:
+            transform 0.3s ease,
+            box-shadow 0.3s ease,
+            border-color 0.3s ease;
+    }
+
+
+    .zfi-team-card:hover {
+        transform: translateY(-7px);
+
+        border-color: rgba(130, 178, 149, 0.65);
+
+        box-shadow: 0 20px 40px rgba(12, 74, 121, 0.11);
+    }
+
+
+    /* =========================================================
+       MANAGEMENT IMAGE
+    ========================================================== */
+
+    .zfi-team-image-wrapper {
+        position: relative;
+
+        width: 100%;
+        height: 320px;
+
+        flex-shrink: 0;
+
+        overflow: hidden;
+
+        background: #edf3f5;
+    }
+
+
+    .zfi-team-image-wrapper::after {
+        content: "";
+
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+
+        height: 4px;
+
+        background: linear-gradient(
+            90deg,
+            var(--zfi-primary),
+            var(--zfi-secondary),
+            var(--zfi-accent)
+        );
+    }
+
+
+    .zfi-team-image {
+        width: 100%;
+        height: 100%;
+
+        display: block;
+
+        object-fit: cover;
+        object-position: center top;
+
+        transition: transform 0.5s ease;
+    }
+
+
+    .zfi-team-card:hover .zfi-team-image {
+        transform: scale(1.04);
+    }
+
+
+    .zfi-team-image-placeholder {
+        width: 100%;
+        height: 320px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        color: var(--zfi-secondary);
+
+        font-size: 70px;
+    }
+
+
+    /* =========================================================
+       MANAGEMENT CONTENT
+    ========================================================== */
+
+    .zfi-team-content {
+        display: flex;
+        flex-direction: column;
+
+        flex: 1;
+
+        padding: 25px 23px;
+    }
+
+
+    .zfi-team-role {
+        display: block;
+
+        margin-bottom: 7px;
+
+        color: var(--zfi-accent);
+
+        font-size: 10px;
+        font-weight: 700;
+        line-height: 1.5;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+    }
+
+
+    .zfi-team-content h3 {
+        margin: 0 0 11px;
+
+        color: var(--zfi-primary);
+
+        font-size: 20px;
+        font-weight: 700;
+        line-height: 1.35;
+    }
+
+
+    .zfi-team-summary {
+        margin-bottom: 0;
+
+        color: var(--zfi-text);
+
+        font-size: 13px;
+        line-height: 1.75;
+    }
+
+
+    /* =========================================================
+       READ FULL PROFILE
+    ========================================================== */
+
+    .zfi-profile-details {
+        width: 100%;
+
+        margin-top: auto;
+        padding-top: 18px;
+
+        border-top: 1px solid var(--zfi-border);
+    }
+
+
+    .zfi-profile-details summary {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 15px;
+
+        color: var(--zfi-primary);
+
+        font-size: 12px;
+        font-weight: 700;
+
+        cursor: pointer;
+        list-style: none;
+    }
+
+
+    .zfi-profile-details summary::-webkit-details-marker {
+        display: none;
+    }
+
+
+    .zfi-profile-details summary i {
+        color: var(--zfi-secondary);
+
+        font-size: 11px;
+
+        transition: transform 0.3s ease;
+    }
+
+
+    .zfi-profile-details[open] summary i {
+        transform: rotate(180deg);
+    }
+
+
+    .zfi-profile-details-content {
+        padding-top: 18px;
+    }
+
+
+    .zfi-profile-details-content p,
+    .zfi-profile-full-bio {
+        margin-bottom: 11px;
+
+        color: var(--zfi-text);
+
+        font-size: 12px;
+        line-height: 1.7;
+    }
+
+
+    .zfi-profile-details-content strong {
+        color: var(--zfi-primary);
+    }
+
+
+    .zfi-profile-details-content a {
+        color: var(--zfi-primary);
+        text-decoration: none;
+
+        word-break: break-word;
+    }
+
+
+    .zfi-profile-details-content a:hover {
+        color: var(--zfi-accent);
+    }
+
+
+    /* =========================================================
+       EMPTY STATE
+    ========================================================== */
+
+    .zfi-empty-state {
+        padding: 60px 25px;
+
+        text-align: center;
+
+        background: var(--zfi-white);
+
+        border: 1px solid var(--zfi-border);
+        border-radius: 18px;
+    }
+
+
+    .zfi-empty-state i {
+        display: block;
+
+        margin-bottom: 20px;
+
+        color: var(--zfi-secondary);
+
+        font-size: 55px;
+    }
+
+
+    .zfi-empty-state h3 {
+        margin-bottom: 10px;
+
+        color: var(--zfi-primary);
+
+        font-size: 24px;
+        font-weight: 700;
+    }
+
+
+    .zfi-empty-state p {
+        margin-bottom: 0;
+
+        color: var(--zfi-text);
+    }
+
+
+    /* =========================================================
+       RESPONSIVE
+    ========================================================== */
+
+    @media (max-width: 1199.98px) {
+
+        .zfi-team-image-wrapper,
+        .zfi-team-image-placeholder {
+            height: 300px;
+        }
+
+
+        .zfi-team-content {
+            padding: 23px 20px;
+        }
+
+
+        .zfi-team-content h3 {
+            font-size: 19px;
+        }
+    }
+
+
+    @media (max-width: 991.98px) {
+
+        .zfi-section {
+            padding: 70px 0;
+        }
+
+
+        .zfi-featured-image-wrapper,
+        .zfi-featured-image,
+        .zfi-image-placeholder {
+            min-height: 470px;
+            height: 470px;
+        }
+
+
+        .zfi-featured-content {
+            padding: 38px 32px;
+        }
+
+
+        .zfi-team-image-wrapper,
+        .zfi-team-image-placeholder {
+            height: 350px;
+        }
+    }
+
+
+    @media (max-width: 767.98px) {
+
+        .zfi-page-header {
+            width: 100%;
+            height: 350px;
+            min-height: 350px;
+        }
+
+
+        .zfi-page-header h1 {
+            font-size: 40px;
+        }
+
+
+        .zfi-page-header p {
+            font-size: 15px;
+        }
+
+
+        .zfi-section {
+            padding: 60px 0;
+        }
+
+
+        .zfi-section-heading {
+            margin-bottom: 35px;
+        }
+
+
+        .zfi-featured-image-wrapper,
+        .zfi-featured-image,
+        .zfi-image-placeholder {
+            min-height: 420px;
+            height: 420px;
+        }
+
+
+        .zfi-team-image-wrapper,
+        .zfi-team-image-placeholder {
+            height: 400px;
+        }
+    }
+
+
+    @media (max-width: 575.98px) {
+
+        .zfi-page-header {
+            height: 350px;
+            min-height: 350px;
+        }
+
+
+        .zfi-page-header h1 {
+            font-size: 35px;
+        }
+
+
+        .zfi-breadcrumb {
+            font-size: 11px;
+        }
+
+
+        .zfi-section-title {
+            font-size: 29px;
+        }
+
+
+        .zfi-featured-card,
+        .zfi-team-card {
+            border-radius: 14px;
+        }
+
+
+        .zfi-featured-image-wrapper,
+        .zfi-featured-image,
+        .zfi-image-placeholder {
+            min-height: 380px;
+            height: 380px;
+        }
+
+
+        .zfi-featured-content {
+            padding: 30px 22px;
+        }
+
+
+        .zfi-team-image-wrapper,
+        .zfi-team-image-placeholder {
+            height: 370px;
+        }
+
+
+        .zfi-team-content {
+            padding: 24px 20px;
+        }
+    }
+
+</style>
+
+
 <body>
 
 @include('layouts.home.header')
 @include('layouts.home.preloader')
 
+
 <main>
 
-    <!-- =====================================================
-         MANAGEMENT PAGE HEADER
-    ====================================================== -->
+    {{-- =========================================================
+         PAGE HEADER
+    ========================================================== --}}
+
     <section
-        class="zfi-management-hero"
+        class="zfi-page-header"
         aria-labelledby="management-page-title"
-        @if ($featuredLeader && $featuredLeader->image)
-            style="
-                background-image:
-                    linear-gradient(
-                        90deg,
-                        rgba(7, 38, 63, .94),
-                        rgba(5, 82, 150, .76) 55%,
-                        rgba(10, 48, 72, .48)
-                    ),
-                    url('{{ asset(
-                        'template/images/teams/' .
-                        $featuredLeader->image
-                    ) }}');
-            "
-        @endif
     >
-        <div
-            class="zfi-management-hero__pattern"
-            aria-hidden="true"
-        ></div>
 
         <div class="container">
 
-            <nav
-                class="zfi-management-breadcrumb"
-                aria-label="Breadcrumb"
-            >
-                <a href="{{ url('/') }}">
-                    Home
-                </a>
+            <div class="zfi-page-header-content">
 
-                <i
-                    class="fa fa-chevron-right"
-                    aria-hidden="true"
-                ></i>
-
-                <span aria-current="page">
-                    Our Management
-                </span>
-            </nav>
-
-            <div class="zfi-management-hero__content">
-
-                <span
-                    class="zfi-management-eyebrow
-                        zfi-management-eyebrow--light"
+                <nav
+                    class="zfi-breadcrumb"
+                    aria-label="Breadcrumb"
                 >
-                    Leadership at ZFI
-                </span>
+
+                    <a href="{{ url('/') }}">
+                        Home
+                    </a>
+
+                    <span class="separator">
+                        /
+                    </span>
+
+                    <strong>
+                        Our Management
+                    </strong>
+
+                </nav>
+
 
                 <h1 id="management-page-title">
                     Our Management
                 </h1>
 
+
                 <p>
-                    Meet the accomplished academic and professional
-                    leaders guiding ZFI's mission, programs, research
-                    and student experience.
+                    Meet the academic and professional leaders guiding
+                    Zakat Foundation Institute through education,
+                    research, institutional development, and service.
                 </p>
 
-                <a
-                    href="#management-team"
-                    class="zfi-management-hero__button"
-                >
-                    Meet Our Leadership
-
-                    <i
-                        class="fa fa-arrow-down"
-                        aria-hidden="true"
-                    ></i>
-                </a>
-
             </div>
+
         </div>
+
     </section>
 
-    <!-- =====================================================
-         INTRODUCTION
-    ====================================================== -->
-    <section
-        class="zfi-management-intro"
-        id="management-team"
-    >
+
+
+    {{-- =========================================================
+         LEADERSHIP INTRODUCTION
+    ========================================================== --}}
+
+    <section class="zfi-section zfi-bg-white">
+
         <div class="container">
 
-            <header class="zfi-management-heading">
+            <div class="zfi-section-heading">
 
-                <span class="zfi-management-eyebrow">
-                    Leadership With Purpose
+                <span class="zfi-section-label">
+                    Leadership at ZFI
                 </span>
 
-                <h2>
-                    Experience That Strengthens Our Mission
+
+                <h2 class="zfi-section-title">
+                    Leadership With Purpose
                 </h2>
 
-                <p>
-                    Our management team brings together expertise in
-                    philosophy, humanitarian action, academic leadership,
-                    research, admissions, student services and
-                    institutional operations.
+
+                <p class="zfi-section-description">
+                    ZFI's leadership brings together academic expertise,
+                    professional experience, and a commitment to strengthening
+                    education and the humanitarian sector. Our management team
+                    supports the Institute's academic direction, student
+                    experience, research, and institutional development.
                 </p>
 
-            </header>
-
-            <div
-                class="zfi-management-values"
-                aria-label="Management strengths"
-            >
-
-                <div>
-                    <i
-                        class="fa fa-university"
-                        aria-hidden="true"
-                    ></i>
-
-                    <span>Academic Excellence</span>
-                </div>
-
-                <div>
-                    <i
-                        class="fa fa-globe"
-                        aria-hidden="true"
-                    ></i>
-
-                    <span>Global Experience</span>
-                </div>
-
-                <div>
-                    <i
-                        class="fa fa-hands-helping"
-                        aria-hidden="true"
-                    ></i>
-
-                    <span>Humanitarian Purpose</span>
-                </div>
-
-                <div>
-                    <i
-                        class="fa fa-lightbulb"
-                        aria-hidden="true"
-                    ></i>
-
-                    <span>Strategic Leadership</span>
-                </div>
-
             </div>
-        </div>
-    </section>
 
-    <!-- =====================================================
-         FEATURED LEADER
-    ====================================================== -->
-    @if ($featuredLeader)
-        <section class="zfi-featured-leader">
-            <div class="container">
 
-                <article class="zfi-featured-leader__card">
 
-                    <!-- Featured leader image -->
-                    <div class="zfi-featured-leader__image">
+            {{-- =================================================
+                 FEATURED LEADER
+            ================================================== --}}
 
-                        @if ($featuredLeader->image)
-                            <img
-                                src="{{ asset(
-                                    'template/images/teams/' .
-                                    $featuredLeader->image
-                                ) }}"
-                                alt="{{ $featuredLeader->name }},
-                                    {{ $featuredLeader->designation }}"
-                            >
-                        @else
-                            <div
-                                class="zfi-management-image-placeholder"
-                            >
-                                <i
-                                    class="fa fa-user"
-                                    aria-hidden="true"
-                                ></i>
+            @if ($featuredLeader)
+
+                <article class="zfi-featured-card">
+
+                    <div class="row no-gutters align-items-stretch">
+
+
+                        {{-- IMAGE --}}
+
+                        <div class="col-lg-5">
+
+                            <div class="zfi-featured-image-wrapper">
+
+                                @if ($featuredLeader->image)
+
+                                    <img
+                                        src="{{ asset('template/images/teams/' . $featuredLeader->image) }}"
+                                        alt="{{ $featuredLeader->name }}"
+                                        class="zfi-featured-image"
+                                    >
+
+                                @else
+
+                                    <div class="zfi-image-placeholder">
+
+                                        <i
+                                            class="fa fa-user"
+                                            aria-hidden="true"
+                                        ></i>
+
+                                    </div>
+
+                                @endif
+
+
+                                <span class="zfi-featured-badge">
+                                    Executive Leadership
+                                </span>
+
                             </div>
-                        @endif
 
-                        <span>
-                            Executive Leadership
-                        </span>
-                    </div>
+                        </div>
 
-                    <!-- Featured leader information -->
-                    <div class="zfi-featured-leader__content">
 
-                        <span class="zfi-management-eyebrow">
-                            {{ $featuredLeader->designation }}
-                        </span>
 
-                        <h2>
-                            {{ $featuredLeader->name }}
-                        </h2>
+                        {{-- CONTENT --}}
 
-                        @if ($featuredLeader->specialization)
-                            <p class="zfi-featured-leader__lead">
-                                {{ $featuredLeader->specialization }}
-                            </p>
-                        @elseif ($featuredLeader->qualification)
-                            <p class="zfi-featured-leader__lead">
-                                {{ $featuredLeader->qualification }}
-                            </p>
-                        @endif
+                        <div class="col-lg-7">
 
-                        @if ($featuredLeader->bio)
-                            <div class="zfi-featured-leader__bio">
-                                {!! nl2br(e($featuredLeader->bio)) !!}
-                            </div>
-                        @endif
+                            <div class="zfi-featured-content">
 
-                        <!-- Expertise -->
-                        @if ($featuredLeader->specialization)
-                            <div
-                                class="zfi-featured-leader__expertise"
-                            >
-                                @foreach (
-                                    explode(
-                                        ',',
-                                        $featuredLeader->specialization
-                                    ) as $expertise
+
+                                @if ($featuredLeader->designation)
+
+                                    <span class="zfi-leader-designation">
+                                        {{ $featuredLeader->designation }}
+                                    </span>
+
+                                @endif
+
+
+                                <h2>
+                                    {{ $featuredLeader->name }}
+                                </h2>
+
+
+
+                                @if ($featuredLeader->specialization)
+
+                                    <div class="zfi-featured-subtitle">
+                                        {{ $featuredLeader->specialization }}
+                                    </div>
+
+                                @elseif ($featuredLeader->qualification)
+
+                                    <div class="zfi-featured-subtitle">
+                                        {{ $featuredLeader->qualification }}
+                                    </div>
+
+                                @endif
+
+
+
+                                @if ($featuredLeader->bio)
+
+                                    <div class="zfi-featured-bio">
+                                        {!! nl2br(e($featuredLeader->bio)) !!}
+                                    </div>
+
+                                @endif
+
+
+
+                                {{-- LEADER INFORMATION --}}
+
+                                @if (
+                                    $featuredLeader->qualification ||
+                                    $featuredLeader->experience ||
+                                    $featuredLeader->department
                                 )
-                                    @if (trim($expertise))
-                                        <span>
-                                            {{ trim($expertise) }}
-                                        </span>
-                                    @endif
-                                @endforeach
-                            </div>
-                        @endif
 
-                        <!-- Additional information -->
-                        @if (
-                            $featuredLeader->qualification ||
-                            $featuredLeader->experience ||
-                            $featuredLeader->department
-                        )
-                            <div class="zfi-leader-information">
+                                    <div class="zfi-leader-meta">
 
-                                @if ($featuredLeader->qualification)
-                                    <div>
-                                        <i class="fa fa-graduation-cap"></i>
 
-                                        <span>
-                                            <strong>Qualification:</strong>
-                                            {{ $featuredLeader->qualification }}
-                                        </span>
+                                        @if ($featuredLeader->qualification)
+
+                                            <div class="zfi-meta-item">
+
+                                                <i
+                                                    class="fa fa-graduation-cap"
+                                                    aria-hidden="true"
+                                                ></i>
+
+                                                <div>
+
+                                                    <strong>
+                                                        Qualification:
+                                                    </strong>
+
+                                                    {{ $featuredLeader->qualification }}
+
+                                                </div>
+
+                                            </div>
+
+                                        @endif
+
+
+
+                                        @if ($featuredLeader->experience)
+
+                                            <div class="zfi-meta-item">
+
+                                                <i
+                                                    class="fa fa-briefcase"
+                                                    aria-hidden="true"
+                                                ></i>
+
+                                                <div>
+
+                                                    <strong>
+                                                        Experience:
+                                                    </strong>
+
+                                                    {{ $featuredLeader->experience }}
+
+                                                    {{ \Illuminate\Support\Str::plural(
+                                                        'year',
+                                                        $featuredLeader->experience
+                                                    ) }}
+
+                                                </div>
+
+                                            </div>
+
+                                        @endif
+
+
+
+                                        @if ($featuredLeader->department)
+
+                                            <div class="zfi-meta-item">
+
+                                                <i
+                                                    class="fa fa-building"
+                                                    aria-hidden="true"
+                                                ></i>
+
+                                                <div>
+
+                                                    <strong>
+                                                        Department:
+                                                    </strong>
+
+                                                    {{ $featuredLeader->department }}
+
+                                                </div>
+
+                                            </div>
+
+                                        @endif
+
                                     </div>
+
                                 @endif
 
-                                @if ($featuredLeader->experience)
-                                    <div>
-                                        <i class="fa fa-briefcase"></i>
 
-                                        <span>
-                                            <strong>Experience:</strong>
 
-                                            {{ $featuredLeader->experience }}
-                                            {{ \Illuminate\Support\Str::plural(
-                                                'year',
-                                                $featuredLeader->experience
-                                            ) }}
-                                        </span>
+                                {{-- SOCIAL LINKS --}}
+
+                                @if (
+                                    $featuredLeader->email ||
+                                    $featuredLeader->phone ||
+                                    $featuredLeader->linkedin_url ||
+                                    $featuredLeader->facebook_url ||
+                                    $featuredLeader->twitter_url ||
+                                    $featuredLeader->website_url
+                                )
+
+                                    <div class="zfi-social-links">
+
+
+                                        @if ($featuredLeader->email)
+
+                                            <a
+                                                href="mailto:{{ $featuredLeader->email }}"
+                                                aria-label="Email {{ $featuredLeader->name }}"
+                                            >
+                                                <i class="fa fa-envelope"></i>
+                                            </a>
+
+                                        @endif
+
+
+
+                                        @if ($featuredLeader->phone)
+
+                                            <a
+                                                href="tel:{{ $featuredLeader->phone }}"
+                                                aria-label="Call {{ $featuredLeader->name }}"
+                                            >
+                                                <i class="fa fa-phone"></i>
+                                            </a>
+
+                                        @endif
+
+
+
+                                        @if ($featuredLeader->linkedin_url)
+
+                                            <a
+                                                href="{{ $featuredLeader->linkedin_url }}"
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                aria-label="LinkedIn"
+                                            >
+                                                <i class="fab fa-linkedin-in"></i>
+                                            </a>
+
+                                        @endif
+
+
+
+                                        @if ($featuredLeader->facebook_url)
+
+                                            <a
+                                                href="{{ $featuredLeader->facebook_url }}"
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                aria-label="Facebook"
+                                            >
+                                                <i class="fab fa-facebook-f"></i>
+                                            </a>
+
+                                        @endif
+
+
+
+                                        @if ($featuredLeader->twitter_url)
+
+                                            <a
+                                                href="{{ $featuredLeader->twitter_url }}"
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                aria-label="X / Twitter"
+                                            >
+                                                <i class="fab fa-twitter"></i>
+                                            </a>
+
+                                        @endif
+
+
+
+                                        @if ($featuredLeader->website_url)
+
+                                            <a
+                                                href="{{ $featuredLeader->website_url }}"
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                aria-label="Website"
+                                            >
+                                                <i class="fa fa-globe"></i>
+                                            </a>
+
+                                        @endif
+
                                     </div>
-                                @endif
 
-                                @if ($featuredLeader->department)
-                                    <div>
-                                        <i class="fa fa-building"></i>
-
-                                        <span>
-                                            <strong>Department:</strong>
-                                            {{ $featuredLeader->department }}
-                                        </span>
-                                    </div>
                                 @endif
 
                             </div>
-                        @endif
 
-                        <!-- Contact and social links -->
-                        @if (
-                            $featuredLeader->email ||
-                            $featuredLeader->phone ||
-                            $featuredLeader->linkedin_url ||
-                            $featuredLeader->facebook_url ||
-                            $featuredLeader->twitter_url ||
-                            $featuredLeader->website_url
-                        )
-                            <div class="zfi-management-socials">
-
-                                @if ($featuredLeader->email)
-                                    <a
-                                        href="mailto:{{ $featuredLeader->email }}"
-                                        aria-label="Email {{ $featuredLeader->name }}"
-                                    >
-                                        <i class="fa fa-envelope"></i>
-                                    </a>
-                                @endif
-
-                                @if ($featuredLeader->phone)
-                                    <a
-                                        href="tel:{{ $featuredLeader->phone }}"
-                                        aria-label="Call {{ $featuredLeader->name }}"
-                                    >
-                                        <i class="fa fa-phone"></i>
-                                    </a>
-                                @endif
-
-                                @if ($featuredLeader->linkedin_url)
-                                    <a
-                                        href="{{ $featuredLeader->linkedin_url }}"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        aria-label="LinkedIn"
-                                    >
-                                        <i class="fab fa-linkedin-in"></i>
-                                    </a>
-                                @endif
-
-                                @if ($featuredLeader->facebook_url)
-                                    <a
-                                        href="{{ $featuredLeader->facebook_url }}"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        aria-label="Facebook"
-                                    >
-                                        <i class="fab fa-facebook-f"></i>
-                                    </a>
-                                @endif
-
-                                @if ($featuredLeader->twitter_url)
-                                    <a
-                                        href="{{ $featuredLeader->twitter_url }}"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        aria-label="Twitter"
-                                    >
-                                        <i class="fab fa-twitter"></i>
-                                    </a>
-                                @endif
-
-                                @if ($featuredLeader->website_url)
-                                    <a
-                                        href="{{ $featuredLeader->website_url }}"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        aria-label="Website"
-                                    >
-                                        <i class="fa fa-globe"></i>
-                                    </a>
-                                @endif
-
-                            </div>
-                        @endif
+                        </div>
 
                     </div>
+
                 </article>
 
-            </div>
-        </section>
-    @endif
+            @endif
 
-    <!-- =====================================================
-         MANAGEMENT PROFILES
-    ====================================================== -->
-    <section class="zfi-management-profiles">
+        </div>
+
+    </section>
+
+
+
+    {{-- =========================================================
+         MANAGEMENT TEAM
+    ========================================================== --}}
+
+    <section class="zfi-section zfi-bg-light">
+
         <div class="container">
 
-            <div class="zfi-management-profiles__heading">
+            <div class="zfi-section-heading">
 
-                <span class="zfi-management-eyebrow">
+                <span class="zfi-section-label">
                     Management Team
                 </span>
 
-                <h2>
-                    Leaders Across Every Area of ZFI
+
+                <h2 class="zfi-section-title">
+                    Meet Our Leadership Team
                 </h2>
 
-                <p>
-                    Select “Read Full Profile” to explore each
-                    leader's complete experience.
+
+                <p class="zfi-section-description">
+                    Meet the professionals responsible for supporting ZFI's
+                    academic programs, administration, research, student
+                    services, and institutional operations.
                 </p>
 
             </div>
 
+
+
             @if ($managementMembers->isNotEmpty())
-                <div class="row g-4">
 
-                    @foreach ($managementMembers as $member)
-                        <div class="col-xl-6">
+                <div class="zfi-management-grid">
 
-                            <article class="zfi-profile-card">
+                    <div class="row">
 
-                                <!-- Member image -->
-                                <div class="zfi-profile-card__image">
 
-                                    @if ($member->image)
-                                        <img
-                                            src="{{ asset(
-                                                'template/images/teams/' .
-                                                $member->image
-                                            ) }}"
-                                            alt="{{ $member->name }},
-                                                {{ $member->designation }}"
-                                            loading="lazy"
-                                        >
-                                    @else
-                                        <div
-                                            class="zfi-management-image-placeholder"
-                                        >
-                                            <i
-                                                class="fa fa-user"
-                                                aria-hidden="true"
-                                            ></i>
-                                        </div>
-                                    @endif
+                        @foreach ($managementMembers as $member)
 
-                                </div>
+                            {{-- =========================================
+                                 3 CARDS DESKTOP
+                                 2 CARDS TABLET
+                                 1 CARD MOBILE
+                            ========================================== --}}
 
-                                <!-- Member content -->
-                                <div class="zfi-profile-card__content">
+                            <div
+                                class="
+                                    col-xl-4
+                                    col-lg-4
+                                    col-md-6
+                                    col-12
+                                    mb-4
+                                    zfi-team-column
+                                "
+                            >
 
-                                    <span class="zfi-profile-card__role">
-                                        {{ $member->designation }}
-                                    </span>
+                                <article class="zfi-team-card">
 
-                                    <h3>
-                                        {{ $member->name }}
-                                    </h3>
 
-                                    @if ($member->specialization)
-                                        <p>
-                                            {{ \Illuminate\Support\Str::limit(
-                                                $member->specialization,
-                                                180
-                                            ) }}
-                                        </p>
-                                    @elseif ($member->bio)
-                                        <p>
-                                            {{ \Illuminate\Support\Str::limit(
-                                                strip_tags($member->bio),
-                                                180
-                                            ) }}
-                                        </p>
-                                    @elseif ($member->qualification)
-                                        <p>
-                                            {{ $member->qualification }}
-                                        </p>
-                                    @endif
+                                    {{-- MEMBER IMAGE --}}
 
-                                    @if (
-                                        $member->bio ||
-                                        $member->qualification ||
-                                        $member->experience ||
-                                        $member->department ||
-                                        $member->email ||
-                                        $member->phone
-                                    )
-                                        <details class="zfi-profile-details">
+                                    <div class="zfi-team-image-wrapper">
 
-                                            <summary>
-                                                Read Full Profile
+                                        @if ($member->image)
+
+                                            <img
+                                                src="{{ asset('template/images/teams/' . $member->image) }}"
+                                                alt="{{ $member->name }}"
+                                                class="zfi-team-image"
+                                                loading="lazy"
+                                            >
+
+                                        @else
+
+                                            <div class="zfi-team-image-placeholder">
 
                                                 <i
-                                                    class="fa fa-chevron-down"
+                                                    class="fa fa-user"
                                                     aria-hidden="true"
                                                 ></i>
-                                            </summary>
-
-                                            <div>
-
-                                                @if ($member->bio)
-                                                    <div
-                                                        class="zfi-profile-full-bio"
-                                                    >
-                                                        {!! nl2br(
-                                                            e($member->bio)
-                                                        ) !!}
-                                                    </div>
-                                                @endif
-
-                                                @if ($member->qualification)
-                                                    <p>
-                                                        <strong>
-                                                            Qualification:
-                                                        </strong>
-
-                                                        {{ $member->qualification }}
-                                                    </p>
-                                                @endif
-
-                                                @if ($member->experience)
-                                                    <p>
-                                                        <strong>
-                                                            Experience:
-                                                        </strong>
-
-                                                        {{ $member->experience }}
-                                                        {{ \Illuminate\Support\Str::plural(
-                                                            'year',
-                                                            $member->experience
-                                                        ) }}
-                                                    </p>
-                                                @endif
-
-                                                @if ($member->department)
-                                                    <p>
-                                                        <strong>
-                                                            Department:
-                                                        </strong>
-
-                                                        {{ $member->department }}
-                                                    </p>
-                                                @endif
-
-                                                @if ($member->email)
-                                                    <p>
-                                                        <strong>Email:</strong>
-
-                                                        <a
-                                                            href="mailto:{{ $member->email }}"
-                                                        >
-                                                            {{ $member->email }}
-                                                        </a>
-                                                    </p>
-                                                @endif
-
-                                                @if ($member->phone)
-                                                    <p>
-                                                        <strong>Phone:</strong>
-
-                                                        <a
-                                                            href="tel:{{ $member->phone }}"
-                                                        >
-                                                            {{ $member->phone }}
-                                                        </a>
-                                                    </p>
-                                                @endif
-
-                                                <!-- Member social links -->
-                                                @if (
-                                                    $member->linkedin_url ||
-                                                    $member->facebook_url ||
-                                                    $member->twitter_url ||
-                                                    $member->website_url
-                                                )
-                                                    <div
-                                                        class="zfi-management-socials"
-                                                    >
-
-                                                        @if ($member->linkedin_url)
-                                                            <a
-                                                                href="{{ $member->linkedin_url }}"
-                                                                target="_blank"
-                                                                rel="noopener noreferrer"
-                                                                aria-label="LinkedIn"
-                                                            >
-                                                                <i
-                                                                    class="fab
-                                                                        fa-linkedin-in"
-                                                                ></i>
-                                                            </a>
-                                                        @endif
-
-                                                        @if ($member->facebook_url)
-                                                            <a
-                                                                href="{{ $member->facebook_url }}"
-                                                                target="_blank"
-                                                                rel="noopener noreferrer"
-                                                                aria-label="Facebook"
-                                                            >
-                                                                <i
-                                                                    class="fab
-                                                                        fa-facebook-f"
-                                                                ></i>
-                                                            </a>
-                                                        @endif
-
-                                                        @if ($member->twitter_url)
-                                                            <a
-                                                                href="{{ $member->twitter_url }}"
-                                                                target="_blank"
-                                                                rel="noopener noreferrer"
-                                                                aria-label="Twitter"
-                                                            >
-                                                                <i
-                                                                    class="fab
-                                                                        fa-twitter"
-                                                                ></i>
-                                                            </a>
-                                                        @endif
-
-                                                        @if ($member->website_url)
-                                                            <a
-                                                                href="{{ $member->website_url }}"
-                                                                target="_blank"
-                                                                rel="noopener noreferrer"
-                                                                aria-label="Website"
-                                                            >
-                                                                <i
-                                                                    class="fa
-                                                                        fa-globe"
-                                                                ></i>
-                                                            </a>
-                                                        @endif
-
-                                                    </div>
-                                                @endif
 
                                             </div>
-                                        </details>
-                                    @endif
 
-                                </div>
-                            </article>
+                                        @endif
 
-                        </div>
-                    @endforeach
+                                    </div>
+
+
+
+                                    {{-- MEMBER CONTENT --}}
+
+                                    <div class="zfi-team-content">
+
+
+                                        @if ($member->designation)
+
+                                            <span class="zfi-team-role">
+                                                {{ $member->designation }}
+                                            </span>
+
+                                        @endif
+
+
+                                        <h3>
+                                            {{ $member->name }}
+                                        </h3>
+
+
+
+                                        {{-- SHORT PROFILE --}}
+
+                                        @if ($member->specialization)
+
+                                            <p class="zfi-team-summary">
+
+                                                {{ \Illuminate\Support\Str::limit(
+                                                    $member->specialization,
+                                                    120
+                                                ) }}
+
+                                            </p>
+
+                                        @elseif ($member->bio)
+
+                                            <p class="zfi-team-summary">
+
+                                                {{ \Illuminate\Support\Str::limit(
+                                                    strip_tags($member->bio),
+                                                    120
+                                                ) }}
+
+                                            </p>
+
+                                        @elseif ($member->qualification)
+
+                                            <p class="zfi-team-summary">
+                                                {{ $member->qualification }}
+                                            </p>
+
+                                        @endif
+
+
+
+                                        {{-- FULL PROFILE --}}
+
+                                        @if (
+                                            $member->bio ||
+                                            $member->qualification ||
+                                            $member->experience ||
+                                            $member->department ||
+                                            $member->email ||
+                                            $member->phone ||
+                                            $member->linkedin_url ||
+                                            $member->facebook_url ||
+                                            $member->twitter_url ||
+                                            $member->website_url
+                                        )
+
+                                            <details class="zfi-profile-details">
+
+                                                <summary>
+
+                                                    <span>
+                                                        Read Full Profile
+                                                    </span>
+
+                                                    <i
+                                                        class="fa fa-chevron-down"
+                                                        aria-hidden="true"
+                                                    ></i>
+
+                                                </summary>
+
+
+                                                <div class="zfi-profile-details-content">
+
+
+
+                                                    @if ($member->bio)
+
+                                                        <div class="zfi-profile-full-bio">
+
+                                                            {!! nl2br(e($member->bio)) !!}
+
+                                                        </div>
+
+                                                    @endif
+
+
+
+                                                    @if ($member->qualification)
+
+                                                        <p>
+
+                                                            <strong>
+                                                                Qualification:
+                                                            </strong>
+
+                                                            {{ $member->qualification }}
+
+                                                        </p>
+
+                                                    @endif
+
+
+
+                                                    @if ($member->experience)
+
+                                                        <p>
+
+                                                            <strong>
+                                                                Experience:
+                                                            </strong>
+
+                                                            {{ $member->experience }}
+
+                                                            {{ \Illuminate\Support\Str::plural(
+                                                                'year',
+                                                                $member->experience
+                                                            ) }}
+
+                                                        </p>
+
+                                                    @endif
+
+
+
+                                                    @if ($member->department)
+
+                                                        <p>
+
+                                                            <strong>
+                                                                Department:
+                                                            </strong>
+
+                                                            {{ $member->department }}
+
+                                                        </p>
+
+                                                    @endif
+
+
+
+                                                    @if ($member->email)
+
+                                                        <p>
+
+                                                            <strong>
+                                                                Email:
+                                                            </strong>
+
+                                                            <a
+                                                                href="mailto:{{ $member->email }}"
+                                                            >
+                                                                {{ $member->email }}
+                                                            </a>
+
+                                                        </p>
+
+                                                    @endif
+
+
+
+                                                    @if ($member->phone)
+
+                                                        <p>
+
+                                                            <strong>
+                                                                Phone:
+                                                            </strong>
+
+                                                            <a
+                                                                href="tel:{{ $member->phone }}"
+                                                            >
+                                                                {{ $member->phone }}
+                                                            </a>
+
+                                                        </p>
+
+                                                    @endif
+
+
+
+                                                    {{-- SOCIAL LINKS --}}
+
+                                                    @if (
+                                                        $member->linkedin_url ||
+                                                        $member->facebook_url ||
+                                                        $member->twitter_url ||
+                                                        $member->website_url
+                                                    )
+
+                                                        <div class="zfi-social-links">
+
+
+                                                            @if ($member->linkedin_url)
+
+                                                                <a
+                                                                    href="{{ $member->linkedin_url }}"
+                                                                    target="_blank"
+                                                                    rel="noopener noreferrer"
+                                                                    aria-label="LinkedIn"
+                                                                >
+                                                                    <i class="fab fa-linkedin-in"></i>
+                                                                </a>
+
+                                                            @endif
+
+
+
+                                                            @if ($member->facebook_url)
+
+                                                                <a
+                                                                    href="{{ $member->facebook_url }}"
+                                                                    target="_blank"
+                                                                    rel="noopener noreferrer"
+                                                                    aria-label="Facebook"
+                                                                >
+                                                                    <i class="fab fa-facebook-f"></i>
+                                                                </a>
+
+                                                            @endif
+
+
+
+                                                            @if ($member->twitter_url)
+
+                                                                <a
+                                                                    href="{{ $member->twitter_url }}"
+                                                                    target="_blank"
+                                                                    rel="noopener noreferrer"
+                                                                    aria-label="X / Twitter"
+                                                                >
+                                                                    <i class="fab fa-twitter"></i>
+                                                                </a>
+
+                                                            @endif
+
+
+
+                                                            @if ($member->website_url)
+
+                                                                <a
+                                                                    href="{{ $member->website_url }}"
+                                                                    target="_blank"
+                                                                    rel="noopener noreferrer"
+                                                                    aria-label="Website"
+                                                                >
+                                                                    <i class="fa fa-globe"></i>
+                                                                </a>
+
+                                                            @endif
+
+                                                        </div>
+
+                                                    @endif
+
+                                                </div>
+
+                                            </details>
+
+                                        @endif
+
+                                    </div>
+
+                                </article>
+
+                            </div>
+
+                        @endforeach
+
+                    </div>
 
                 </div>
+
+
             @elseif (!$featuredLeader)
-                <div class="zfi-management-empty">
+
+                {{-- =================================================
+                     EMPTY STATE
+                ================================================== --}}
+
+                <div class="zfi-empty-state">
 
                     <i
                         class="fa fa-users"
@@ -651,713 +1719,23 @@
                     </h3>
 
                     <p>
-                        Our management team information will be
-                        available soon.
+                        Our management team information will be available soon.
                     </p>
 
                 </div>
+
             @endif
 
         </div>
-    </section>
 
-    <!-- =====================================================
-         CLOSING CTA
-    ====================================================== -->
-    <section class="zfi-management-cta">
-        <div class="container">
-
-            <div class="zfi-management-cta__card">
-
-                <div>
-                    <span
-                        class="zfi-management-eyebrow
-                            zfi-management-eyebrow--light"
-                    >
-                        Discover ZFI
-                    </span>
-
-                    <h2>
-                        Leadership Dedicated to Education and Service
-                    </h2>
-
-                    <p>
-                        Explore the programs and opportunities our
-                        management team helps make possible.
-                    </p>
-                </div>
-
-                <a href="{{ url('/programs') }}">
-                    Explore Our Programs
-
-                    <i
-                        class="fa fa-arrow-right"
-                        aria-hidden="true"
-                    ></i>
-                </a>
-
-            </div>
-        </div>
     </section>
 
 </main>
 
+
 @include('layouts.home.bot')
 @include('layouts.home.footer')
 @include('layouts.home.script')
-
-<style>
-    :root {
-        --zfi-management-blue: #055296;
-        --zfi-management-navy: #10344f;
-        --zfi-management-green: #82b295;
-        --zfi-management-text: #566b7b;
-        --zfi-management-light: #f5f8fa;
-        --zfi-management-border: #e2eaf0;
-    }
-
-    html {
-        scroll-behavior: smooth;
-    }
-
-    /* Hero */
-
-    .zfi-management-hero {
-        position: relative;
-        display: flex;
-        align-items: center;
-        width: 100%;
-        min-height: 350px;
-        overflow: hidden;
-        padding: 50px 0 35px;
-        background-color: var(--zfi-management-navy);
-        background-image:
-            linear-gradient(
-                90deg,
-                rgba(7, 38, 63, .94),
-                rgba(5, 82, 150, .76) 55%,
-                rgba(10, 48, 72, .48)
-            );
-        background-position: center 25%;
-        background-repeat: no-repeat;
-        background-size: cover;
-    }
-
-    .zfi-management-hero__pattern {
-        position: absolute;
-        inset: 0;
-        background-image:
-            linear-gradient(
-                rgba(255,255,255,.035) 1px,
-                transparent 1px
-            ),
-            linear-gradient(
-                90deg,
-                rgba(255,255,255,.035) 1px,
-                transparent 1px
-            );
-        background-size: 48px 48px;
-        opacity: .45;
-        pointer-events: none;
-    }
-
-    .zfi-management-hero .container {
-        position: relative;
-        z-index: 1;
-    }
-
-    .zfi-management-breadcrumb {
-        display: flex;
-        align-items: center;
-        gap: 10px;
-        margin-bottom: 22px;
-        color: rgba(255,255,255,.62);
-        font: 500 11px/1.4 "Poppins", sans-serif;
-    }
-
-    .zfi-management-breadcrumb a {
-        color: rgba(255,255,255,.82);
-        text-decoration: none;
-    }
-
-    .zfi-management-breadcrumb i {
-        font-size: 7px;
-    }
-
-    .zfi-management-hero__content {
-        max-width: 690px;
-    }
-
-    .zfi-management-eyebrow {
-        display: inline-block;
-        margin-bottom: 9px;
-        color: var(--zfi-management-green);
-        font: 700 10px/1.4 "Poppins", sans-serif;
-        letter-spacing: 1.8px;
-        text-transform: uppercase;
-    }
-
-    .zfi-management-eyebrow--light {
-        color: #b6dcc5;
-    }
-
-    .zfi-management-hero h1 {
-        margin: 0 0 10px;
-        color: #fff;
-        font: 700 clamp(38px, 5vw, 54px)/1.1
-            "Poppins", sans-serif;
-        letter-spacing: -1.4px;
-    }
-
-    .zfi-management-hero__content > p {
-        max-width: 610px;
-        margin: 0 0 17px;
-        color: rgba(255,255,255,.76);
-        font: 400 13px/1.65 "Poppins", sans-serif;
-    }
-
-    .zfi-management-hero__button,
-    .zfi-management-cta a {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        gap: 10px;
-        padding: 11px 17px;
-        border-radius: 8px;
-        background: var(--zfi-management-green);
-        color: var(--zfi-management-navy) !important;
-        font: 700 10px/1.4 "Poppins", sans-serif;
-        text-decoration: none !important;
-        transition:
-            transform .3s ease,
-            background-color .3s ease;
-    }
-
-    .zfi-management-hero__button:hover,
-    .zfi-management-cta a:hover {
-        background: #fff;
-        transform: translateY(-3px);
-    }
-
-    /* Introduction */
-
-    .zfi-management-intro {
-        padding: 72px 0 35px;
-        background: #fff;
-    }
-
-    .zfi-management-heading,
-    .zfi-management-profiles__heading {
-        max-width: 750px;
-        margin: 0 auto 32px;
-        text-align: center;
-    }
-
-    .zfi-management-heading h2,
-    .zfi-management-profiles__heading h2,
-    .zfi-featured-leader__content h2 {
-        margin: 0 0 12px;
-        color: var(--zfi-management-navy);
-        font: 700 clamp(28px, 3.7vw, 40px)/1.25
-            "Poppins", sans-serif;
-        letter-spacing: -.8px;
-    }
-
-    .zfi-management-heading p,
-    .zfi-management-profiles__heading p {
-        margin: 0;
-        color: var(--zfi-management-text);
-        font: 400 13.5px/1.75 "Poppins", sans-serif;
-    }
-
-    .zfi-management-values {
-        display: grid;
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-        gap: 12px;
-        max-width: 920px;
-        margin: 0 auto;
-    }
-
-    .zfi-management-values div {
-        display: flex;
-        align-items: center;
-        gap: 10px;
-        padding: 13px 15px;
-        border: 1px solid var(--zfi-management-border);
-        border-radius: 11px;
-        background: var(--zfi-management-light);
-        color: var(--zfi-management-navy);
-        font: 600 10.5px/1.4 "Poppins", sans-serif;
-        transition:
-            transform .3s ease,
-            border-color .3s ease,
-            box-shadow .3s ease;
-    }
-
-    .zfi-management-values div:hover {
-        border-color: rgba(130,178,149,.55);
-        transform: translateY(-4px);
-        box-shadow: 0 13px 28px rgba(16,52,79,.08);
-    }
-
-    .zfi-management-values i {
-        color: var(--zfi-management-green);
-    }
-
-    /* Featured leader */
-
-    .zfi-featured-leader {
-        padding: 45px 0 80px;
-        background: #fff;
-    }
-
-    .zfi-featured-leader__card {
-        display: grid;
-        grid-template-columns:
-            minmax(320px, .82fr)
-            minmax(0, 1.18fr);
-        min-height: 570px;
-        overflow: hidden;
-        border: 1px solid var(--zfi-management-border);
-        border-radius: 24px;
-        background: var(--zfi-management-light);
-        box-shadow: 0 25px 65px rgba(16,52,79,.13);
-    }
-
-    .zfi-featured-leader__image {
-        position: relative;
-        min-height: 570px;
-        overflow: hidden;
-        background: var(--zfi-management-navy);
-    }
-
-    .zfi-featured-leader__image::after {
-        position: absolute;
-        inset: 0;
-        background:
-            linear-gradient(
-                to top,
-                rgba(8,40,63,.7),
-                transparent 55%
-            );
-        content: "";
-    }
-
-    .zfi-featured-leader__image img {
-        width: 100%;
-        height: 100%;
-        min-height: 570px;
-        object-fit: cover;
-        object-position: center top;
-        transition: transform .7s ease;
-    }
-
-    .zfi-featured-leader__card:hover
-    .zfi-featured-leader__image img {
-        transform: scale(1.035);
-    }
-
-    .zfi-featured-leader__image > span {
-        position: absolute;
-        bottom: 25px;
-        left: 25px;
-        z-index: 2;
-        padding: 8px 13px;
-        border: 1px solid rgba(255,255,255,.24);
-        border-radius: 999px;
-        background: rgba(5,82,150,.55);
-        color: #fff;
-        font: 700 9px/1.4 "Poppins", sans-serif;
-        letter-spacing: 1px;
-        text-transform: uppercase;
-    }
-
-    .zfi-featured-leader__content {
-        padding: 48px;
-    }
-
-    .zfi-featured-leader__lead {
-        padding-left: 15px;
-        border-left: 3px solid var(--zfi-management-green);
-        color: var(--zfi-management-navy);
-        font: 500 14px/1.75 "Poppins", sans-serif;
-    }
-
-    .zfi-featured-leader__bio {
-        margin-top: 15px;
-        color: var(--zfi-management-text);
-        font: 400 12.5px/1.8 "Poppins", sans-serif;
-    }
-
-    .zfi-featured-leader__expertise {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 7px;
-        margin: 20px 0;
-    }
-
-    .zfi-featured-leader__expertise span {
-        padding: 7px 10px;
-        border: 1px solid rgba(5,82,150,.1);
-        border-radius: 999px;
-        background: #fff;
-        color: var(--zfi-management-blue);
-        font: 600 8.5px/1.3 "Poppins", sans-serif;
-    }
-
-    .zfi-leader-information {
-        display: grid;
-        gap: 10px;
-        margin-top: 20px;
-        padding: 18px;
-        border: 1px solid var(--zfi-management-border);
-        border-radius: 12px;
-        background: #fff;
-    }
-
-    .zfi-leader-information div {
-        display: flex;
-        align-items: flex-start;
-        gap: 10px;
-        color: var(--zfi-management-text);
-        font: 400 11px/1.6 "Poppins", sans-serif;
-    }
-
-    .zfi-leader-information i {
-        margin-top: 3px;
-        color: var(--zfi-management-green);
-    }
-
-    /* Profile grid */
-
-    .zfi-management-profiles {
-        padding: 82px 0;
-        background:
-            radial-gradient(
-                circle at 8% 15%,
-                rgba(130,178,149,.13),
-                transparent 25%
-            ),
-            var(--zfi-management-light);
-    }
-
-    .zfi-profile-card {
-        display: grid;
-        grid-template-columns: 190px minmax(0, 1fr);
-        height: 100%;
-        min-height: 330px;
-        overflow: hidden;
-        border: 1px solid var(--zfi-management-border);
-        border-radius: 18px;
-        background: #fff;
-        box-shadow: 0 14px 38px rgba(16,52,79,.08);
-        transition:
-            transform .35s ease,
-            box-shadow .35s ease,
-            border-color .35s ease;
-    }
-
-    .zfi-profile-card:hover {
-        border-color: rgba(130,178,149,.55);
-        transform: translateY(-6px);
-        box-shadow: 0 24px 52px rgba(16,52,79,.13);
-    }
-
-    .zfi-profile-card__image {
-        position: relative;
-        min-height: 330px;
-        overflow: hidden;
-        background: #eaf0f4;
-    }
-
-    .zfi-profile-card__image::after {
-        position: absolute;
-        right: 0;
-        bottom: 0;
-        left: 0;
-        height: 5px;
-        background:
-            linear-gradient(
-                90deg,
-                var(--zfi-management-blue),
-                var(--zfi-management-green)
-            );
-        content: "";
-    }
-
-    .zfi-profile-card__image img {
-        width: 100%;
-        height: 100%;
-        min-height: 330px;
-        object-fit: cover;
-        object-position: center top;
-        transition: transform .6s ease;
-    }
-
-    .zfi-profile-card:hover
-    .zfi-profile-card__image img {
-        transform: scale(1.04);
-    }
-
-    .zfi-management-image-placeholder {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        width: 100%;
-        height: 100%;
-        min-height: inherit;
-        color: #8ca0ad;
-        background: #eaf0f4;
-        font-size: 80px;
-    }
-
-    .zfi-featured-leader__image
-    .zfi-management-image-placeholder {
-        color: rgba(255,255,255,.65);
-        background: var(--zfi-management-navy);
-        font-size: 120px;
-    }
-
-    .zfi-profile-card__content {
-        align-self: center;
-        padding: 25px;
-    }
-
-    .zfi-profile-card__role {
-        display: block;
-        margin-bottom: 6px;
-        color: var(--zfi-management-green);
-        font: 700 8.5px/1.4 "Poppins", sans-serif;
-        letter-spacing: 1px;
-        text-transform: uppercase;
-    }
-
-    .zfi-profile-card h3 {
-        margin: 0 0 9px;
-        color: var(--zfi-management-navy);
-        font: 700 19px/1.35 "Poppins", sans-serif;
-    }
-
-    .zfi-profile-card__content > p,
-    .zfi-profile-details p,
-    .zfi-profile-full-bio {
-        margin: 0 0 10px;
-        color: var(--zfi-management-text);
-        font: 400 10.5px/1.7 "Poppins", sans-serif;
-    }
-
-    .zfi-profile-details {
-        margin-top: 13px;
-        border-top: 1px solid var(--zfi-management-border);
-    }
-
-    .zfi-profile-details summary {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 10px;
-        padding: 13px 0 0;
-        color: var(--zfi-management-blue);
-        font: 700 9px/1.4 "Poppins", sans-serif;
-        cursor: pointer;
-        list-style: none;
-    }
-
-    .zfi-profile-details summary::-webkit-details-marker {
-        display: none;
-    }
-
-    .zfi-profile-details summary i {
-        transition: transform .3s ease;
-    }
-
-    .zfi-profile-details[open] summary i {
-        transform: rotate(180deg);
-    }
-
-    .zfi-profile-details > div {
-        padding-top: 14px;
-    }
-
-    .zfi-profile-details a {
-        color: var(--zfi-management-blue);
-        text-decoration: none;
-    }
-
-    /* Social links */
-
-    .zfi-management-socials {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 8px;
-        margin-top: 18px;
-    }
-
-    .zfi-management-socials a {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        width: 35px;
-        height: 35px;
-        border: 1px solid var(--zfi-management-border);
-        border-radius: 50%;
-        background: #fff;
-        color: var(--zfi-management-blue);
-        text-decoration: none;
-        transition:
-            color .25s ease,
-            background-color .25s ease,
-            transform .25s ease;
-    }
-
-    .zfi-management-socials a:hover {
-        color: #fff;
-        background: var(--zfi-management-blue);
-        transform: translateY(-3px);
-    }
-
-    /* Empty state */
-
-    .zfi-management-empty {
-        padding: 55px 20px;
-        text-align: center;
-    }
-
-    .zfi-management-empty > i {
-        color: var(--zfi-management-green);
-        font-size: 60px;
-    }
-
-    .zfi-management-empty h3 {
-        margin: 18px 0 8px;
-        color: var(--zfi-management-navy);
-        font-family: "Poppins", sans-serif;
-        font-weight: 700;
-    }
-
-    .zfi-management-empty p {
-        color: var(--zfi-management-text);
-        font-family: "Poppins", sans-serif;
-    }
-
-    /* CTA */
-
-    .zfi-management-cta {
-        padding: 70px 0;
-        background: #fff;
-    }
-
-    .zfi-management-cta__card {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 35px;
-        padding: 42px;
-        border-radius: 22px;
-        background:
-            linear-gradient(
-                135deg,
-                var(--zfi-management-navy),
-                var(--zfi-management-blue)
-            );
-        box-shadow: 0 25px 60px rgba(16,52,79,.18);
-    }
-
-    .zfi-management-cta h2 {
-        margin: 0 0 8px;
-        color: #fff;
-        font: 700 clamp(24px, 3vw, 35px)/1.3
-            "Poppins", sans-serif;
-    }
-
-    .zfi-management-cta p {
-        margin: 0;
-        color: rgba(255,255,255,.72);
-        font: 400 12px/1.7 "Poppins", sans-serif;
-    }
-
-    .zfi-management-cta a {
-        flex-shrink: 0;
-    }
-
-    /* Responsive */
-
-    @media (max-width: 991.98px) {
-        .zfi-management-values {
-            grid-template-columns: repeat(2, 1fr);
-        }
-
-        .zfi-featured-leader__card {
-            grid-template-columns: 1fr;
-        }
-
-        .zfi-featured-leader__image,
-        .zfi-featured-leader__image img {
-            min-height: 450px;
-        }
-
-        .zfi-management-cta__card {
-            align-items: flex-start;
-            flex-direction: column;
-        }
-    }
-
-    @media (max-width: 767.98px) {
-        .zfi-management-hero {
-            min-height: 390px;
-            padding: 75px 0 45px;
-        }
-
-        .zfi-management-intro,
-        .zfi-management-profiles,
-        .zfi-management-cta {
-            padding: 55px 0;
-        }
-
-        .zfi-featured-leader {
-            padding: 30px 0 55px;
-        }
-
-        .zfi-featured-leader__content {
-            padding: 28px 22px;
-        }
-
-        .zfi-profile-card {
-            grid-template-columns: 1fr;
-        }
-
-        .zfi-profile-card__image,
-        .zfi-profile-card__image img {
-            min-height: 370px;
-            height: 370px;
-        }
-    }
-
-    @media (max-width: 575.98px) {
-        .zfi-management-values {
-            grid-template-columns: 1fr;
-        }
-
-        .zfi-featured-leader__card {
-            border-radius: 16px;
-        }
-
-        .zfi-featured-leader__image,
-        .zfi-featured-leader__image img {
-            min-height: 360px;
-        }
-
-        .zfi-profile-card__image,
-        .zfi-profile-card__image img {
-            min-height: 330px;
-            height: 330px;
-        }
-
-        .zfi-management-cta__card {
-            padding: 28px 22px;
-        }
-    }
-</style>
 
 </body>
 </html>
