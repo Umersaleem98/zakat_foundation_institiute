@@ -147,19 +147,6 @@
                         <div class="zfi-leadership-message-card">
 
 
-                            <!-- QUOTE -->
-
-                            <div class="zfi-message-quote-icon">
-
-                                <i
-                                    class="fa fa-quote-left"
-                                    aria-hidden="true"
-                                ></i>
-
-                            </div>
-
-
-
                             <!-- MESSAGE TEXT -->
 
                             <div class="zfi-leadership-message-text">
@@ -262,7 +249,7 @@
                         <div class="zfi-leader-image-card">
 
                             <img
-                                src="{{ asset('templates/assets/images/team/Dr. İbrahim Özdemir.jpg') }}"
+                                src="{{ asset('templates/assets/images/team/Dr.İbrahimÖzdemir.jpg') }}"
                                 alt="Dr. İbrahim Özdemir - Executive Director"
                                 class="zfi-leader-image"
                             >
@@ -300,14 +287,7 @@
 
                             <!-- QUOTE -->
 
-                            <div class="zfi-message-quote-icon">
-
-                                <i
-                                    class="fa fa-quote-left"
-                                    aria-hidden="true"
-                                ></i>
-
-                            </div>
+                           
 
 
 
@@ -324,9 +304,8 @@
 
                                 <p>
                                     I assume the role of
-                                    <strong>Executive Director</strong>
-                                    at the
-                                    <strong>Zakat Foundation Institute</strong>,
+                                    Executive Director
+                                    at thestrong>Zakat Foundation Institute,
                                     returning to a place I initially knew
                                     years ago as a volunteer.
                                 </p>
@@ -334,8 +313,7 @@
 
                                 <p>
                                     This confirms my strong conviction,
-                                    developed over
-                                    <strong>thirty years</strong>
+                                    developed overstrong>thirty years
                                     of teaching philosophy and environmental
                                     ethics, that knowledge must ultimately
                                     serve humanity. Without this focus,
@@ -345,9 +323,8 @@
 
 
                                 <p>
-                                    <strong>
+                                   
                                         Zakat Foundation of America
-                                    </strong>
                                     exemplifies this commitment by helping
                                     individuals fulfill their Zakat
                                     obligations while addressing urgent
@@ -360,21 +337,18 @@
 
                                 <p>
                                     As an
-                                    <strong>
                                         eco-philosopher and activist,
-                                    </strong>
                                     I have spent much of my career working
                                     at the intersection of environmental
                                     responsibility, ethics, and humanitarian
                                     service, including contributions to the
                                     Islamic Declaration on Global Climate
                                     Change and
-                                    <strong>
+                                    
                                         <em>
                                             Al-Mizan: A Covenant for the Earth.
                                         </em>
-                                    </strong>
-                                </p>
+                                    </p>
 
 
                                 <p>
@@ -400,7 +374,7 @@
 
                                 <p>
                                     Guided by the leadership of
-                                    <strong>Mr. Halil Demir</strong>
+                                    Mr. Halil Demir
                                     and supported by the wider Zakat
                                     Foundation of America community,
                                     I am honored to contribute to the
@@ -455,14 +429,14 @@
 
         --zfi-primary: #0C4A79;
         --zfi-secondary: #82B295;
-        --zfi-accent: #9C0E25;
+        --zfi-accent: #82B295;
 
         --zfi-white: #ffffff;
         --zfi-light: #f7f9fb;
         --zfi-soft-green: #f5faf7;
 
         --zfi-dark: #17222b;
-        --zfi-text: #66717c;
+        --zfi-text: #303840;
         --zfi-border: #e6ebef;
 
 
@@ -585,9 +559,9 @@
         color:
             var(--zfi-text);
 
-        font-size: 14px;
+        font-size: 16px;
 
-        line-height: 1.8;
+        line-height: 1.85;
 
     }
 
@@ -638,7 +612,7 @@
 
         font-family: inherit;
 
-        font-size: 10px;
+        font-size: 12px;
 
         font-weight: 700;
 
@@ -703,7 +677,7 @@
 
         border-radius: 6px;
 
-        font-size: 8px;
+        font-size: 10px;
 
         font-weight: 700;
 
@@ -878,7 +852,7 @@
         color:
             var(--zfi-secondary);
 
-        font-size: 9px;
+        font-size: 10px;
 
         font-weight: 700;
 
@@ -912,7 +886,7 @@
         color:
             rgba(255, 255, 255, 0.74);
 
-        font-size: 11px;
+        font-size: 13px;
 
     }
 
@@ -990,7 +964,13 @@
 
         flex: 1;
 
-        max-height: 405px;
+        color: var(--zfi-text);
+
+        font-size: 15px;
+
+        line-height: 1.9;
+
+        max-height: 440px;
 
         overflow-y: auto;
 
@@ -1028,14 +1008,18 @@
 
     .zfi-leadership-message-text p {
 
-        margin: 0 0 14px;
+        margin: 0 0 18px;
 
         color:
             var(--zfi-text);
 
-        font-size: 12.5px;
+        font-size: 15px;
 
-        line-height: 1.78;
+        font-weight: 400;
+
+        line-height: 1.9;
+
+        letter-spacing: 0.01em;
 
     }
 
@@ -1051,7 +1035,7 @@
     .zfi-leadership-message-text strong {
 
         color:
-            var(--zfi-dark);
+            #111820;
 
         font-weight: 700;
 
@@ -1074,11 +1058,11 @@
         border-left:
             4px solid var(--zfi-secondary);
 
-        font-size: 15px !important;
+        font-size: 17px !important;
 
         font-weight: 600;
 
-        line-height: 1.7 !important;
+        line-height: 1.75 !important;
 
     }
 
@@ -1129,9 +1113,11 @@
         color:
             var(--zfi-text);
 
-        font-size: 10px;
+        font-size: 13px;
 
-        line-height: 1.65;
+        font-weight: 500;
+
+        line-height: 1.75;
 
     }
 
@@ -1241,7 +1227,7 @@
         .zfi-message-intro {
 
             font-size:
-                14px !important;
+                15.5px !important;
 
         }
 
@@ -1265,7 +1251,7 @@
         .zfi-leadership-heading p {
 
             font-size:
-                12px;
+                14px;
 
         }
 
@@ -1345,10 +1331,10 @@
         .zfi-leadership-message-text p {
 
             font-size:
-                12px;
+                14.5px;
 
             line-height:
-                1.72;
+                1.85;
 
         }
 

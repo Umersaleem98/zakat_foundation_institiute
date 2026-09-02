@@ -14,7 +14,7 @@
     :root {
         --zfi-primary: #0C4A79;
         --zfi-secondary: #82B295;
-        --zfi-accent: #9C0E25;
+        --zfi-accent: #82B295;
         --zfi-white: #ffffff;
         --zfi-light: #f7f9fb;
         --zfi-dark: #17222b;
@@ -39,15 +39,13 @@
         overflow: hidden;
 
         background-image:
-            linear-gradient(
-                90deg,
-                rgba(12, 74, 121, 0.90) 0%,
-                rgba(12, 74, 121, 0.72) 45%,
-                rgba(12, 74, 121, 0.35) 100%
-            ),
-            url("{{ asset('templates/images/banners/about-us-1-scaled (1).jpeg') }}");
+            linear-gradient(90deg,
+                rgba(12, 74, 121, 0.571) 0%,
+                rgba(12, 74, 121, 0.82) 48%,
+                rgba(12, 74, 121, 0.40) 100%),
+            url("{{ asset('templates/images/banners/aboutus.jpeg') }}");
 
-        background-position: center;
+        background-position: right center;
         background-size: cover;
         background-repeat: no-repeat;
     }
@@ -59,12 +57,10 @@
         right: 0;
         bottom: 0;
         height: 5px;
-        background: linear-gradient(
-            90deg,
-            var(--zfi-secondary),
-            var(--zfi-primary),
-            var(--zfi-accent)
-        );
+        background: linear-gradient(90deg,
+                var(--zfi-secondary),
+                var(--zfi-primary),
+                var(--zfi-accent));
     }
 
     .zfi-page-header .container {
@@ -799,142 +795,139 @@
 
 <body>
 
-@include('layouts.home.header')
-@include('layouts.home.preloader')
+    @include('layouts.home.header')
+    @include('layouts.home.preloader')
 
 
-{{-- =========================================================
+    {{-- =========================================================
      PAGE HEADER
 ========================================================= --}}
 
-<section class="zfi-page-header">
+    <section class="zfi-page-header">
 
-    <div class="container">
+        <div class="container">
 
-        <div class="zfi-page-header-content">
+            <div class="zfi-page-header-content">
 
-            <div class="zfi-breadcrumb">
+                <div class="zfi-breadcrumb">
 
-                <span>Home</span>
+                    <span>Home</span>
 
-                <span class="separator">/</span>
+                    <span class="separator">/</span>
 
-                <strong>Who We Are</strong>
+                    <strong>Who We Are</strong>
+
+                </div>
+
+                <h1>
+                    Who We Are
+                </h1>
+
+                <p>
+                    Advancing Muslim philanthropy and humanitarian leadership
+                    through specialized education, professional development,
+                    research, and meaningful collaboration.
+                </p>
 
             </div>
 
-            <h1>
-                Who We Are
-            </h1>
-
-            <p>
-                Advancing Muslim philanthropy and humanitarian leadership
-                through specialized education, professional development,
-                research, and meaningful collaboration.
-            </p>
-
         </div>
 
-    </div>
-
-</section>
+    </section>
 
 
-{{-- =========================================================
+    {{-- =========================================================
      ABOUT ZFI
 ========================================================= --}}
 
-<section class="zfi-section zfi-section-white">
+    <section class="zfi-section zfi-section-white">
 
-    <div class="container">
+        <div class="container">
 
-        <div class="row align-items-center">
+            <div class="row align-items-center">
 
-            {{-- IMAGE --}}
-            <div class="col-lg-6">
+                {{-- IMAGE --}}
+                <div class="col-lg-6">
 
-                <div class="zfi-about-image-wrapper">
+                    <div class="zfi-about-image-wrapper">
 
-                    <div class="zfi-about-image-shape"></div>
+                        <div class="zfi-about-image-shape"></div>
 
-                    <img
-                        src="https://www.zfinstitutes.com/wp-content/uploads/2026/08/Through-education-leadership-development-and-collaboration-Zakat-Foundation-Institute-is-help-819x1024.jpg"
-                        alt="About Zakat Foundation Institute"
-                        class="zfi-about-image"
-                    >
+                        <img src="https://www.zfinstitutes.com/wp-content/uploads/2026/08/Through-education-leadership-development-and-collaboration-Zakat-Foundation-Institute-is-help-819x1024.jpg"
+                            alt="About Zakat Foundation Institute" class="zfi-about-image">
 
-                    <div class="zfi-founded-box">
+                        <div class="zfi-founded-box">
 
-                        <span>2020</span>
+                            <span>2020</span>
 
-                        <p>
-                            Founded to advance professional education
-                            within Muslim philanthropy.
-                        </p>
+                            <p>
+                                Founded to advance professional education
+                                within Muslim philanthropy.
+                            </p>
+
+                        </div>
 
                     </div>
 
                 </div>
 
-            </div>
+
+                {{-- CONTENT --}}
+                <div class="col-lg-6 pl-lg-5">
 
 
-            {{-- CONTENT --}}
-            <div class="col-lg-6 pl-lg-5">
 
-                <span class="zfi-section-label">
-                    About ZFI
-                </span>
+                    <h2 class="zfi-section-title">
+                        About Zakat Foundation Institute
+                    </h2>
 
-                <h2 class="zfi-section-title">
-                    About Zakat Foundation Institute
-                </h2>
+                    <p class="zfi-section-text">
+                        Zakat Foundation Institute is dedicated to transforming
+                        the landscape of the social good sector through specialized
+                        education, professional development, and empowerment.
+                    </p>
 
-                <p class="zfi-section-text">
-                    Zakat Foundation Institute is dedicated to transforming
-                    the landscape of the social good sector through specialized
-                    education, professional development, and empowerment.
-                </p>
+                    <p class="zfi-section-text">
+                        Founded by the
+                        <strong style="color: #0C4A79;">
+                            Zakat Foundation of America in 2020
+                        </strong>,
+                        ZFI provides a distinctive and hands-on educational
+                        experience for professionals committed to serving Muslim
+                        charitable, humanitarian, and development organizations.
+                    </p>
 
-                <p class="zfi-section-text">
-                    Founded by the
-                    <strong style="color: #0C4A79;">
-                        Zakat Foundation of America in 2020
-                    </strong>,
-                    ZFI provides a distinctive and hands-on educational
-                    experience for professionals committed to serving Muslim
-                    charitable, humanitarian, and development organizations.
-                </p>
-
-                <p class="zfi-section-text">
-                    Through education, leadership development, and collaboration,
-                    ZFI helps professionals develop the knowledge and practical
-                    capabilities required to strengthen charitable institutions
-                    and respond effectively to increasingly complex humanitarian
-                    challenges.
-                </p>
+                    <p class="zfi-section-text">
+                        Through education, leadership development, and collaboration,
+                        ZFI helps professionals develop the knowledge and practical
+                        capabilities required to strengthen charitable institutions
+                        and respond effectively to increasingly complex humanitarian
+                        challenges.
+                    </p>
 
 
-                <div class="zfi-accreditation-box">
+                    <div class="zfi-accreditation-box">
 
-                    <div class="d-flex align-items-start">
+                        <div class="d-flex align-items-start">
 
-                        <div class="zfi-accreditation-icon">
-                            ✓
-                        </div>
+                            <div class="zfi-accreditation-icon">
+                                ✓
+                            </div>
 
-                        <div>
+                            <div>
 
-                            <h5>
-                                Accredited Education
-                            </h5>
+                                <h5>
+                                    Accredited Education
+                                </h5>
 
-                            <p>
-                                ZFI is accredited by the Indiana Board for
-                                Proprietary Education, reflecting our commitment
-                                to academic quality and excellence across our
-                                specialized programs.
-                            </p>
+                                <p>
+                                    ZFI is accredited by the Indiana Board for
+                                    Proprietary Education, reflecting our commitment
+                                    to academic quality and excellence across our
+                                    specialized programs.
+                                </p>
+
+                            </div>
 
                         </div>
 
@@ -946,61 +939,32 @@
 
         </div>
 
-    </div>
-
-</section>
+    </section>
 
 
-{{-- =========================================================
+    {{-- =========================================================
      OUR PURPOSE
 ========================================================= --}}
 
-<section class="zfi-section zfi-section-light">
+    <section class="zfi-section zfi-section-light">
 
-    <div class="container">
+        <div class="container">
 
-        <div class="row">
+            <div class="row">
 
-            <div class="col-lg-8 mx-auto text-center mb-5">
-
-                <span class="zfi-section-label">
-                    Education With Purpose
-                </span>
-
-                <h2 class="zfi-section-title">
-                    Building Stronger Leaders for a Stronger Humanitarian Sector
-                </h2>
-
-                <p class="zfi-section-text mb-0">
-                    ZFI connects academic excellence with practical experience,
-                    helping professionals develop the knowledge, perspective,
-                    and leadership capabilities needed to create meaningful
-                    and sustainable impact.
-                </p>
-
-            </div>
-
-        </div>
+                <div class="col-lg-8 mx-auto text-center mb-5">
 
 
-        <div class="row">
 
-            <div class="col-lg-4 col-md-6 mb-4">
+                    <h2 class="zfi-section-title">
+                        Building Stronger Leaders for a Stronger Humanitarian Sector
+                    </h2>
 
-                <div class="zfi-purpose-card">
-
-                    <div class="zfi-purpose-icon">
-                        <i class="fa fa-graduation-cap"></i>
-                    </div>
-
-                    <h4>
-                        Specialized Education
-                    </h4>
-
-                    <p>
-                        Providing advanced learning in humanitarian,
-                        development, philanthropy, and charitable-sector
-                        leadership for professionals committed to social good.
+                    <p class="zfi-section-text mb-0">
+                        ZFI connects academic excellence with practical experience,
+                        helping professionals develop the knowledge, perspective,
+                        and leadership capabilities needed to create meaningful
+                        and sustainable impact.
                     </p>
 
                 </div>
@@ -1008,325 +972,349 @@
             </div>
 
 
-            <div class="col-lg-4 col-md-6 mb-4">
+            <div class="row">
 
-                <div class="zfi-purpose-card">
+                <div class="col-lg-4 col-md-6 mb-4">
 
-                    <div class="zfi-purpose-icon">
-                        <i class="fa fa-users"></i>
-                    </div>
+                    <div class="zfi-purpose-card">
 
-                    <h4>
-                        Leadership Development
-                    </h4>
-
-                    <p>
-                        Strengthening strategic thinking, organizational
-                        leadership, professional competence, and institutional
-                        capacity among emerging and established leaders.
-                    </p>
-
-                </div>
-
-            </div>
-
-
-            <div class="col-lg-4 col-md-6 mb-4">
-
-                <div class="zfi-purpose-card">
-
-                    <div class="zfi-purpose-icon">
-                        <i class="fa fa-globe"></i>
-                    </div>
-
-                    <h4>
-                        Global Impact
-                    </h4>
-
-                    <p>
-                        Preparing professionals and institutions to respond
-                        more effectively to humanitarian challenges and create
-                        positive impact across communities worldwide.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-{{-- =========================================================
-     FELLOWSHIP & ACADEMIC PARTNERSHIP
-========================================================= --}}
-
-<section class="zfi-section zfi-section-white">
-
-    <div class="container">
-
-        <div class="row align-items-center">
-
-            <div class="col-lg-6 mb-5 mb-lg-0">
-
-                <span class="zfi-section-label">
-                    Graduate Fellowships
-                </span>
-
-                <h2 class="zfi-section-title">
-                    Developing the Next Generation of Philanthropic Leaders
-                </h2>
-
-                <p class="zfi-section-text">
-                    ZFI awards a number of graduate fellowships annually,
-                    fully funded by the Zakat Foundation of America, to
-                    professionals who have demonstrated a strong commitment
-                    to established Muslim charitable organizations.
-                </p>
-
-                <p class="zfi-section-text">
-                    These fellowships combine academic learning with professional
-                    development, helping participants strengthen their capacity
-                    to lead organizations and communities with knowledge,
-                    integrity, and purpose.
-                </p>
-
-
-                <ul class="zfi-feature-list">
-
-                    <li>
-                        Fully funded graduate fellowship opportunities.
-                    </li>
-
-                    <li>
-                        Professionally focused academic coursework.
-                    </li>
-
-                    <li>
-                        Practical learning connected with humanitarian work.
-                    </li>
-
-                    <li>
-                        Opportunities for continued graduate education.
-                    </li>
-
-                </ul>
-
-            </div>
-
-
-            <div class="col-lg-5 offset-lg-1">
-
-                <div class="zfi-partnership-card">
-
-                    <span class="zfi-partnership-badge">
-                        Academic Partnership
-                    </span>
-
-                    <h3>
-                        Indiana University Lilly Family School of Philanthropy
-                    </h3>
-
-                    <p class="zfi-section-text">
-                        ZFI partners with the Indiana University Lilly Family
-                        School of Philanthropy to provide specialized coursework
-                        and academic opportunities for professionals dedicated
-                        to serving the Muslim charitable sector.
-                    </p>
-
-
-                    <div class="zfi-pathway-item">
-
-                        <div class="zfi-pathway-icon">
-                            01
+                        <div class="zfi-purpose-icon">
+                            <i class="fa fa-graduation-cap"></i>
                         </div>
 
-                        <div>
+                        <h4>
+                            Specialized Education
+                        </h4>
 
-                            <h5>
-                                Specialized Coursework
-                            </h5>
-
-                            <p>
-                                Professionally focused education in philanthropy,
-                                humanitarian service, and institutional development.
-                            </p>
-
-                        </div>
-
-                    </div>
-
-
-                    <div class="zfi-pathway-item">
-
-                        <div class="zfi-pathway-icon">
-                            02
-                        </div>
-
-                        <div>
-
-                            <h5>
-                                Graduate Pathway
-                            </h5>
-
-                            <p>
-                                Successful fellowship participants may have
-                                opportunities to continue advanced graduate
-                                study in philanthropic studies.
-                            </p>
-
-                        </div>
-
-                    </div>
-
-
-                    <div class="zfi-pathway-item">
-
-                        <div class="zfi-pathway-icon">
-                            03
-                        </div>
-
-                        <div>
-
-                            <h5>
-                                Academic Excellence
-                            </h5>
-
-                            <p>
-                                Learning connected with one of the world's
-                                leading academic institutions dedicated to
-                                philanthropy.
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-{{-- =========================================================
-     LEARNING EXPERIENCE
-========================================================= --}}
-
-<section class="zfi-section zfi-section-light">
-
-    <div class="container">
-
-        <div class="zfi-learning-wrapper">
-
-            <div class="zfi-learning-content">
-
-                <div class="row align-items-center">
-
-                    <div class="col-lg-5 mb-5 mb-lg-0">
-
-                        <span
-                            class="zfi-section-label"
-                            style="color: #82B295;"
-                        >
-                            The ZFI Experience
-                        </span>
-
-                        <h2 class="zfi-learning-title mb-4">
-                            Flexible Learning.
-                            Practical Experience.
-                            Global Perspective.
-                        </h2>
-
-                        <p class="zfi-learning-description mb-0">
-                            Since welcoming its first cohort in Fall 2020,
-                            ZFI has brought together fellows from the United
-                            States and abroad. Coursework is primarily delivered
-                            online, complemented by selected in-person seminars
-                            and practical internship experiences.
+                        <p>
+                            Providing advanced learning in humanitarian,
+                            development, philanthropy, and charitable-sector
+                            leadership for professionals committed to social good.
                         </p>
 
                     </div>
 
+                </div>
 
-                    <div class="col-lg-6 offset-lg-1">
 
-                        <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
 
-                            <div class="col-md-6 mb-4">
+                    <div class="zfi-purpose-card">
 
-                                <div class="zfi-learning-card">
+                        <div class="zfi-purpose-icon">
+                            <i class="fa fa-users"></i>
+                        </div>
 
-                                    <h5>
-                                        Online Learning
-                                    </h5>
+                        <h4>
+                            Leadership Development
+                        </h4>
 
-                                    <p>
-                                        Accessible academic delivery designed
-                                        around the needs of working professionals.
-                                    </p>
+                        <p>
+                            Strengthening strategic thinking, organizational
+                            leadership, professional competence, and institutional
+                            capacity among emerging and established leaders.
+                        </p>
 
-                                </div>
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-4 col-md-6 mb-4">
+
+                    <div class="zfi-purpose-card">
+
+                        <div class="zfi-purpose-icon">
+                            <i class="fa fa-globe"></i>
+                        </div>
+
+                        <h4>
+                            Global Impact
+                        </h4>
+
+                        <p>
+                            Preparing professionals and institutions to respond
+                            more effectively to humanitarian challenges and create
+                            positive impact across communities worldwide.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    {{-- =========================================================
+     FELLOWSHIP & ACADEMIC PARTNERSHIP
+========================================================= --}}
+
+    <section class="zfi-section zfi-section-white">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-lg-6 mb-5 mb-lg-0">
+
+                    <span class="zfi-section-label">
+                        Graduate Fellowships
+                    </span>
+
+                    <h2 class="zfi-section-title">
+                        Developing the Next Generation of Philanthropic Leaders
+                    </h2>
+
+                    <p class="zfi-section-text">
+                        ZFI awards a number of graduate fellowships annually,
+                        fully funded by the Zakat Foundation of America, to
+                        professionals who have demonstrated a strong commitment
+                        to established Muslim charitable organizations.
+                    </p>
+
+                    <p class="zfi-section-text">
+                        These fellowships combine academic learning with professional
+                        development, helping participants strengthen their capacity
+                        to lead organizations and communities with knowledge,
+                        integrity, and purpose.
+                    </p>
+
+
+                    <ul class="zfi-feature-list">
+
+                        <li>
+                            Fully funded graduate fellowship opportunities.
+                        </li>
+
+                        <li>
+                            Professionally focused academic coursework.
+                        </li>
+
+                        <li>
+                            Practical learning connected with humanitarian work.
+                        </li>
+
+                        <li>
+                            Opportunities for continued graduate education.
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <div class="col-lg-5 offset-lg-1">
+
+                    <div class="zfi-partnership-card">
+
+                        <span class="zfi-partnership-badge">
+                            Academic Partnership
+                        </span>
+
+                        <h3>
+                            Indiana University Lilly Family School of Philanthropy
+                        </h3>
+
+                        <p class="zfi-section-text">
+                            ZFI partners with the Indiana University Lilly Family
+                            School of Philanthropy to provide specialized coursework
+                            and academic opportunities for professionals dedicated
+                            to serving the Muslim charitable sector.
+                        </p>
+
+
+                        <div class="zfi-pathway-item">
+
+                            <div class="zfi-pathway-icon">
+                                01
+                            </div>
+
+                            <div>
+
+                                <h5>
+                                    Specialized Coursework
+                                </h5>
+
+                                <p>
+                                    Professionally focused education in philanthropy,
+                                    humanitarian service, and institutional development.
+                                </p>
 
                             </div>
 
+                        </div>
 
-                            <div class="col-md-6 mb-4">
 
-                                <div class="zfi-learning-card">
+                        <div class="zfi-pathway-item">
 
-                                    <h5>
-                                        In-Person Seminars
-                                    </h5>
+                            <div class="zfi-pathway-icon">
+                                02
+                            </div>
 
-                                    <p>
-                                        Selected opportunities for direct
-                                        academic engagement and collaboration.
-                                    </p>
+                            <div>
 
-                                </div>
+                                <h5>
+                                    Graduate Pathway
+                                </h5>
+
+                                <p>
+                                    Successful fellowship participants may have
+                                    opportunities to continue advanced graduate
+                                    study in philanthropic studies.
+                                </p>
 
                             </div>
 
+                        </div>
 
-                            <div class="col-md-6 mb-4">
 
-                                <div class="zfi-learning-card">
+                        <div class="zfi-pathway-item">
 
-                                    <h5>
-                                        Practical Internships
-                                    </h5>
+                            <div class="zfi-pathway-icon">
+                                03
+                            </div>
 
-                                    <p>
-                                        Professional experiences connecting
-                                        academic learning with practical work.
-                                    </p>
+                            <div>
 
-                                </div>
+                                <h5>
+                                    Academic Excellence
+                                </h5>
+
+                                <p>
+                                    Learning connected with one of the world's
+                                    leading academic institutions dedicated to
+                                    philanthropy.
+                                </p>
 
                             </div>
 
+                        </div>
 
-                            <div class="col-md-6 mb-4">
+                    </div>
 
-                                <div class="zfi-learning-card">
+                </div>
 
-                                    <h5>
-                                        Global Community
-                                    </h5>
+            </div>
 
-                                    <p>
-                                        Bringing together professionals and
-                                        fellows from diverse communities
-                                        around the world.
-                                    </p>
+        </div>
+
+    </section>
+
+
+    {{-- =========================================================
+     LEARNING EXPERIENCE
+========================================================= --}}
+
+    <section class="zfi-section zfi-section-light">
+
+        <div class="container">
+
+            <div class="zfi-learning-wrapper">
+
+                <div class="zfi-learning-content">
+
+                    <div class="row align-items-center">
+
+                        <div class="col-lg-5 mb-5 mb-lg-0">
+
+                            <span class="zfi-section-label" style="color: #82B295;">
+                                The ZFI Experience
+                            </span>
+
+                            <h2 class="zfi-learning-title mb-4">
+                                Flexible Learning.
+                                Practical Experience.
+                                Global Perspective.
+                            </h2>
+
+                            <p class="zfi-learning-description mb-0">
+                                Since welcoming its first cohort in Fall 2020,
+                                ZFI has brought together fellows from the United
+                                States and abroad. Coursework is primarily delivered
+                                online, complemented by selected in-person seminars
+                                and practical internship experiences.
+                            </p>
+
+                        </div>
+
+
+                        <div class="col-lg-6 offset-lg-1">
+
+                            <div class="row">
+
+                                <div class="col-md-6 mb-4">
+
+                                    <div class="zfi-learning-card">
+
+                                        <h5>
+                                            Online Learning
+                                        </h5>
+
+                                        <p>
+                                            Accessible academic delivery designed
+                                            around the needs of working professionals.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="col-md-6 mb-4">
+
+                                    <div class="zfi-learning-card">
+
+                                        <h5>
+                                            In-Person Seminars
+                                        </h5>
+
+                                        <p>
+                                            Selected opportunities for direct
+                                            academic engagement and collaboration.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="col-md-6 mb-4">
+
+                                    <div class="zfi-learning-card">
+
+                                        <h5>
+                                            Practical Internships
+                                        </h5>
+
+                                        <p>
+                                            Professional experiences connecting
+                                            academic learning with practical work.
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="col-md-6 mb-4">
+
+                                    <div class="zfi-learning-card">
+
+                                        <h5>
+                                            Global Community
+                                        </h5>
+
+                                        <p>
+                                            Bringing together professionals and
+                                            fellows from diverse communities
+                                            around the world.
+                                        </p>
+
+                                    </div>
 
                                 </div>
 
@@ -1342,182 +1330,122 @@
 
         </div>
 
-    </div>
-
-</section>
+    </section>
 
 
-{{-- =========================================================
+    {{-- =========================================================
      AT A GLANCE
 ========================================================= --}}
 
-<section class="zfi-section zfi-section-white">
+    <section class="zfi-section zfi-section-white">
 
-    <div class="container">
+        <div class="container">
 
-        <div class="row">
+            <div class="row">
 
-            <div class="col-lg-8 mx-auto text-center mb-5">
-
-                <span class="zfi-section-label">
-                    ZFI At a Glance
-                </span>
-
-                <h2 class="zfi-section-title">
-                    Education Designed for Meaningful Impact
-                </h2>
-
-                <p class="zfi-section-text">
-                    Our academic approach combines professional education,
-                    global perspectives, practical learning, and a strong
-                    commitment to advancing Muslim charitable leadership.
-                </p>
-
-            </div>
-
-        </div>
-
-
-        <div class="row">
-
-            <div class="col-lg-3 col-md-6 mb-4">
-
-                <div class="zfi-fact-card">
-
-                    <span class="zfi-fact-value">
-                        2020
-                    </span>
-
-                    <strong>
-                        Founded
-                    </strong>
-
-                    <small>
-                        Established by Zakat Foundation of America
-                    </small>
-
-                </div>
-
-            </div>
-
-
-            <div class="col-lg-3 col-md-6 mb-4">
-
-                <div class="zfi-fact-card">
-
-                    <span
-                        class="zfi-fact-value"
-                        style="color: #82B295;"
-                    >
-                        ✓
-                    </span>
-
-                    <strong>
-                        Accredited
-                    </strong>
-
-                    <small>
-                        Indiana Board for Proprietary Education
-                    </small>
-
-                </div>
-
-            </div>
-
-
-            <div class="col-lg-3 col-md-6 mb-4">
-
-                <div class="zfi-fact-card">
-
-                    <span class="zfi-fact-value">
-                        Global
-                    </span>
-
-                    <strong>
-                        Learning Community
-                    </strong>
-
-                    <small>
-                        Fellows from the United States and abroad
-                    </small>
-
-                </div>
-
-            </div>
-
-
-            <div class="col-lg-3 col-md-6 mb-4">
-
-                <div class="zfi-fact-card">
-
-                    <span
-                        class="zfi-fact-value"
-                        style="color: #82B295;"
-                    >
-                        Hybrid
-                    </span>
-
-                    <strong>
-                        Learning Model
-                    </strong>
-
-                    <small>
-                        Online learning, seminars, and practical experience
-                    </small>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-{{-- =========================================================
-     FINAL COMMITMENT
-========================================================= --}}
-
-<section class="zfi-section zfi-section-light">
-
-    <div class="container">
-
-        <div class="row">
-
-            <div class="col-lg-10 mx-auto">
-
-                <div class="zfi-final-box">
+                <div class="col-lg-8 mx-auto text-center mb-5">
 
                     <span class="zfi-section-label">
-                        Our Commitment
+                        ZFI At a Glance
                     </span>
 
                     <h2 class="zfi-section-title">
-                        Where Education Meets Purpose
+                        Education Designed for Meaningful Impact
                     </h2>
 
-                    <p
-                        class="zfi-section-text mx-auto mb-4"
-                        style="max-width: 850px;"
-                    >
-                        Zakat Foundation Institute prepares thoughtful,
-                        capable, and professionally trained leaders who can
-                        strengthen Muslim charitable organizations and contribute
-                        meaningfully to the global humanitarian sector.
+                    <p class="zfi-section-text">
+                        Our academic approach combines professional education,
+                        global perspectives, practical learning, and a strong
+                        commitment to advancing Muslim charitable leadership.
                     </p>
 
-                    <p
-                        class="zfi-section-text mx-auto mb-0"
-                        style="max-width: 850px;"
-                    >
-                        Through education, professional development,
-                        collaboration, and applied learning, ZFI is helping
-                        build stronger institutions and professionals equipped
-                        to serve communities with knowledge, integrity,
-                        and lasting impact.
-                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="row">
+
+                <div class="col-lg-3 col-md-6 mb-4">
+
+                    <div class="zfi-fact-card">
+
+                        <span class="zfi-fact-value">
+                            2020
+                        </span>
+
+                        <strong>
+                            Founded
+                        </strong>
+
+                        <small>
+                            Established by Zakat Foundation of America
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-6 mb-4">
+
+                    <div class="zfi-fact-card">
+
+                        <span class="zfi-fact-value" style="color: #82B295;">
+                            ✓
+                        </span>
+
+                        <strong>
+                            Accredited
+                        </strong>
+
+                        <small>
+                            Indiana Board for Proprietary Education
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-6 mb-4">
+
+                    <div class="zfi-fact-card">
+
+                        <span class="zfi-fact-value">
+                            Global
+                        </span>
+
+                        <strong>
+                            Learning Community
+                        </strong>
+
+                        <small>
+                            Fellows from the United States and abroad
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-6 mb-4">
+
+                    <div class="zfi-fact-card">
+
+                        <span class="zfi-fact-value" style="color: #82B295;">
+                            Async
+                        </span>
+
+                        <strong>
+                            Learning Model
+                        </strong>
+
+                        <small>
+                            Online learning, seminars, and practical experience
+                        </small>
+
+                    </div>
 
                 </div>
 
@@ -1525,13 +1453,59 @@
 
         </div>
 
-    </div>
-
-</section>
+    </section>
 
 
-@include('layouts.home.bot')
-@include('layouts.home.footer')
-@include('layouts.home.script')
+    {{-- =========================================================
+     FINAL COMMITMENT
+========================================================= --}}
+
+    <section class="zfi-section zfi-section-light">
+
+        <div class="container">
+
+            <div class="row">
+
+                <div class="col-lg-10 mx-auto">
+
+                    <div class="zfi-final-box">
+
+                        <span class="zfi-section-label">
+                            Our Commitment
+                        </span>
+
+                        <h2 class="zfi-section-title">
+                            Where Education Meets Purpose
+                        </h2>
+
+                        <p class="zfi-section-text mx-auto mb-4" style="max-width: 850px;">
+                            Zakat Foundation Institute prepares thoughtful,
+                            capable, and professionally trained leaders who can
+                            strengthen Muslim charitable organizations and contribute
+                            meaningfully to the global humanitarian sector.
+                        </p>
+
+                        <p class="zfi-section-text mx-auto mb-0" style="max-width: 850px;">
+                            Through education, professional development,
+                            collaboration, and applied learning, ZFI is helping
+                            build stronger institutions and professionals equipped
+                            to serve communities with knowledge, integrity,
+                            and lasting impact.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    @include('layouts.home.bot')
+    @include('layouts.home.footer')
+    @include('layouts.home.script')
 
 </body>

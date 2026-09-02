@@ -16,7 +16,7 @@
     :root {
         --zfi-primary: #0C4A79;
         --zfi-secondary: #82B295;
-        --zfi-accent: #9C0E25;
+        --zfi-accent: #82B295;
 
         --zfi-white: #ffffff;
         --zfi-light: #f7f9fb;
@@ -59,13 +59,13 @@
         background-image:
             linear-gradient(
                 90deg,
-                rgba(12, 74, 121, 0.95) 0%,
+                rgba(12, 74, 121, 0.571) 0%,
                 rgba(12, 74, 121, 0.82) 48%,
                 rgba(12, 74, 121, 0.40) 100%
             ),
-            url("{{ asset('templates/images/banners/Banner-7.jpg-scaled.jpeg') }}");
+            url("{{ asset('templates/images/banners/fellowship.jpeg') }}");
 
-        background-position: center;
+        background-position: right center;
         background-size: cover;
         background-repeat: no-repeat;
     }
@@ -1269,6 +1269,438 @@
 
     }
 
+
+
+    /* =========================================================
+       READABILITY & LAYOUT ENHANCEMENTS
+       Matches the Graduate Certificate, M.A. and Doctorate pages
+    ========================================================== */
+
+    :root {
+        --zfi-text: #566572;
+        --zfi-muted: #74818c;
+        --zfi-border: #e4e9ed;
+        --zfi-shadow: 0 14px 38px rgba(12, 74, 121, 0.07);
+        --zfi-shadow-hover: 0 20px 45px rgba(12, 74, 121, 0.11);
+    }
+
+    body {
+        color: var(--zfi-text);
+        background: var(--zfi-white);
+    }
+
+    .zfi-breadcrumb {
+        margin-bottom: 20px;
+        padding: 9px 17px;
+        font-size: 13px;
+        line-height: 1.4;
+    }
+
+    .zfi-page-header h1 {
+        margin-bottom: 17px;
+        line-height: 1.13;
+        letter-spacing: -0.4px;
+    }
+
+    .zfi-page-header p {
+        color: rgba(255, 255, 255, 0.90);
+        font-size: 17px;
+        line-height: 1.8;
+    }
+
+    .zfi-program-nav-wrapper {
+        top: 76px;
+        box-shadow: 0 6px 18px rgba(12, 74, 121, 0.06);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+    }
+
+    .zfi-program-nav {
+        gap: 7px;
+        padding: 12px 0;
+    }
+
+    .zfi-program-nav a {
+        min-height: 40px;
+        padding: 9px 15px;
+        font-size: 13px;
+        line-height: 1.3;
+    }
+
+    .zfi-section {
+        padding: 88px 0;
+        scroll-margin-top: 145px;
+    }
+
+    .zfi-section-heading {
+        margin-bottom: 48px;
+    }
+
+    .zfi-section-label {
+        font-size: 13px;
+        line-height: 1.4;
+        letter-spacing: 1.2px;
+    }
+
+    .zfi-section-title {
+        font-size: clamp(31px, 4vw, 43px);
+        line-height: 1.24;
+        letter-spacing: -0.25px;
+    }
+
+    .zfi-section-description {
+        max-width: 770px;
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 16px;
+        line-height: 1.85;
+    }
+
+    .zfi-button {
+        min-height: 47px;
+        padding: 12px 20px;
+        font-size: 13px;
+        line-height: 1.3;
+    }
+
+    .zfi-button-primary:hover {
+        box-shadow: 0 10px 24px rgba(156, 14, 37, 0.15);
+    }
+
+    .zfi-intro-content {
+        max-width: 760px;
+    }
+
+    .zfi-intro-content p {
+        margin-bottom: 20px;
+        font-size: 16px;
+        line-height: 1.9;
+    }
+
+    .zfi-callout-card {
+        position: sticky;
+        top: 155px;
+        padding: 37px 33px;
+        border-radius: 19px;
+    }
+
+    .zfi-callout-label {
+        margin-bottom: 16px;
+        font-size: 12px;
+    }
+
+    .zfi-callout-card h3 {
+        margin-bottom: 17px;
+        font-size: 27px;
+        line-height: 1.35;
+    }
+
+    .zfi-callout-card p {
+        color: rgba(255, 255, 255, 0.85);
+        font-size: 14px;
+        line-height: 1.85;
+    }
+
+    .zfi-callout-actions {
+        gap: 11px;
+        margin-top: 24px;
+    }
+
+    .zfi-partner-card,
+    .zfi-feature-card {
+        padding: 27px 23px;
+    }
+
+    .zfi-partner-card:hover,
+    .zfi-feature-card:hover {
+        box-shadow: var(--zfi-shadow-hover);
+    }
+
+    .zfi-partner-code,
+    .zfi-feature-number {
+        width: 44px;
+        height: 44px;
+        font-size: 12px;
+    }
+
+    .zfi-partner-card h3,
+    .zfi-feature-card h3 {
+        margin-bottom: 10px;
+        font-size: 19px;
+        line-height: 1.45;
+    }
+
+    .zfi-partner-card p,
+    .zfi-feature-card p {
+        font-size: 14px;
+        line-height: 1.78;
+    }
+
+    .zfi-path-tabs {
+        gap: 10px;
+        margin-bottom: 32px;
+    }
+
+    .zfi-path-tab {
+        min-height: 46px;
+        padding: 11px 21px;
+        font-size: 13px;
+    }
+
+    .zfi-path-tab.is-active {
+        box-shadow: 0 8px 20px rgba(12, 74, 121, 0.14);
+    }
+
+    .zfi-info-card {
+        padding: 31px 28px;
+        border-radius: 16px;
+    }
+
+    .zfi-info-card h3 {
+        margin-bottom: 14px;
+        font-size: 23px;
+        line-height: 1.35;
+    }
+
+    .zfi-info-card p {
+        margin-bottom: 16px;
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .zfi-credentials {
+        margin-top: 20px;
+    }
+
+    .zfi-credential {
+        margin-bottom: 11px;
+        padding: 15px 17px;
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .zfi-checklist {
+        margin-top: 19px;
+    }
+
+    .zfi-checklist li {
+        padding: 14px 16px 14px 48px;
+        border: 1px solid #edf1f3;
+        font-size: 14px;
+        line-height: 1.75;
+    }
+
+    .zfi-checklist li::before {
+        width: 23px;
+        height: 23px;
+        font-size: 11px;
+    }
+
+    .zfi-table-card {
+        border-radius: 16px;
+    }
+
+    .zfi-table {
+        min-width: 900px;
+    }
+
+    .zfi-table th {
+        padding: 17px 18px;
+        font-size: 13px;
+        line-height: 1.5;
+        letter-spacing: 0.25px;
+    }
+
+    .zfi-table td {
+        padding: 18px;
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .zfi-table-summary {
+        gap: 12px;
+        padding: 18px 20px;
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .zfi-important-note {
+        margin-top: 20px;
+        padding: 18px 20px;
+        font-size: 13px;
+        line-height: 1.75;
+    }
+
+    .zfi-faq-item {
+        margin-bottom: 14px;
+    }
+
+    .zfi-faq-item summary {
+        padding: 21px 65px 21px 23px;
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .zfi-faq-item summary::after {
+        top: 16px;
+        right: 19px;
+        width: 34px;
+        height: 34px;
+        font-size: 20px;
+    }
+
+    .zfi-faq-answer {
+        padding: 0 23px 22px;
+        font-size: 14px;
+        line-height: 1.85;
+    }
+
+    .zfi-final-application {
+        padding: 70px 0 90px;
+    }
+
+    .zfi-final-box {
+        gap: 32px;
+        padding: 40px 42px;
+        border-radius: 18px;
+    }
+
+    .zfi-final-box h2 {
+        margin-bottom: 10px;
+        font-size: clamp(27px, 3vw, 35px);
+        line-height: 1.3;
+    }
+
+    .zfi-final-box p {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    @media (max-width: 991.98px) {
+        .zfi-section {
+            padding: 72px 0;
+            scroll-margin-top: 140px;
+        }
+
+        .zfi-callout-card {
+            position: relative;
+            top: auto;
+            margin-top: 35px;
+        }
+    }
+
+    @media (max-width: 767.98px) {
+        .zfi-page-header h1 {
+            font-size: 35px;
+            line-height: 1.18;
+        }
+
+        .zfi-page-header p {
+            font-size: 15px;
+            line-height: 1.75;
+        }
+
+        .zfi-breadcrumb {
+            font-size: 11px;
+        }
+
+        .zfi-program-nav {
+            padding: 10px 0;
+        }
+
+        .zfi-program-nav a {
+            padding: 8px 12px;
+            font-size: 12px;
+        }
+
+        .zfi-section {
+            padding: 62px 0;
+        }
+
+        .zfi-section-heading {
+            margin-bottom: 37px;
+        }
+
+        .zfi-section-description,
+        .zfi-intro-content p {
+            font-size: 15px;
+        }
+
+        .zfi-info-card {
+            padding: 27px 23px;
+        }
+
+        .zfi-callout-card {
+            padding: 30px 25px;
+        }
+
+        .zfi-path-tabs {
+            flex-direction: column;
+        }
+
+        .zfi-path-tab {
+            width: 100%;
+        }
+
+        .zfi-table th {
+            font-size: 12px;
+        }
+
+        .zfi-table td {
+            font-size: 13px;
+        }
+
+        .zfi-final-application {
+            padding: 55px 0 70px;
+        }
+
+        .zfi-final-box {
+            padding: 31px 25px;
+        }
+    }
+
+    @media (max-width: 575.98px) {
+        .zfi-page-header h1 {
+            font-size: 29px;
+        }
+
+        .zfi-program-nav-wrapper {
+            top: 70px;
+        }
+
+        .zfi-section {
+            scroll-margin-top: 130px;
+        }
+
+        .zfi-section-label {
+            font-size: 11px;
+        }
+
+        .zfi-section-title {
+            font-size: 29px;
+        }
+
+        .zfi-partner-card,
+        .zfi-feature-card,
+        .zfi-info-card,
+        .zfi-table-card {
+            border-radius: 13px;
+        }
+
+        .zfi-checklist li {
+            font-size: 13px;
+        }
+
+        .zfi-callout-actions {
+            flex-direction: column;
+        }
+
+        .zfi-callout-actions .zfi-button,
+        .zfi-final-box .zfi-button {
+            width: 100%;
+        }
+    }
+
 </style>
 
 
@@ -1522,10 +1954,7 @@
 
             <div class="zfi-section-heading">
 
-                <span class="zfi-section-label">
-                    Collaborative Network
-                </span>
-
+               
 
                 <h2 class="zfi-section-title">
                     Partners Advancing Muslim Philanthropy
@@ -1664,9 +2093,7 @@
 
             <div class="zfi-section-heading">
 
-                <span class="zfi-section-label">
-                    Fellowship Experience
-                </span>
+              
 
 
                 <h2 class="zfi-section-title">
@@ -1806,10 +2233,7 @@
 
             <div class="zfi-section-heading">
 
-                <span class="zfi-section-label">
-                    Academic Routes
-                </span>
-
+            
 
                 <h2 class="zfi-section-title">
                     Fellowship Pathways
@@ -2461,9 +2885,7 @@
 
             <div class="zfi-section-heading">
 
-                <span class="zfi-section-label">
-                    Eligibility & Continuation
-                </span>
+              
 
 
                 <h2 class="zfi-section-title">
@@ -2602,10 +3024,7 @@
 
             <div class="zfi-section-heading">
 
-                <span class="zfi-section-label">
-                    Helpful Information
-                </span>
-
+             
 
                 <h2 class="zfi-section-title">
                     Frequently Asked Questions

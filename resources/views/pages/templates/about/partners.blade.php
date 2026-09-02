@@ -16,7 +16,7 @@
     :root {
         --zfi-primary: #0C4A79;
         --zfi-secondary: #82B295;
-        --zfi-accent: #9C0E25;
+        --zfi-accent: #82B295;
 
         --zfi-white: #ffffff;
         --zfi-light: #f7f9fb;
@@ -50,13 +50,13 @@
         background-image:
             linear-gradient(
                 90deg,
-                rgba(12, 74, 121, 0.94) 0%,
-                rgba(12, 74, 121, 0.80) 45%,
-                rgba(12, 74, 121, 0.38) 100%
+                rgba(12, 74, 121, 0.571) 0%,
+                rgba(12, 74, 121, 0.82) 48%,
+                rgba(12, 74, 121, 0.40) 100%
             ),
-            url("{{ asset('templates/images/banners/about-banner.jpg') }}");
+            url("{{ asset('templates/images/banners/our-partners.jpeg') }}");
 
-        background-position: center;
+        background-position: right center;
         background-size: cover;
         background-repeat: no-repeat;
     }
@@ -982,9 +982,7 @@
 
             <div class="zfi-partners-intro-content">
 
-                <span class="zfi-section-label">
-                    Strategic Collaboration
-                </span>
+              
 
 
                 <h2 class="zfi-section-title">
@@ -1044,7 +1042,7 @@
                                     aria-hidden="true"
                                 ></i>
 
-                                Prime Funding Sponsor
+                                 Funding Sponsor
 
                             </span>
 
@@ -1405,7 +1403,7 @@
                             <div class="zfi-partner-content">
 
                                 <span class="zfi-card-partner-type">
-                                    Funding Sponsor
+                                    Educational Partner
                                 </span>
 
 
