@@ -83,4 +83,11 @@ class AboutController extends Controller
             'pages.templates.about.partners'
         );
     }
+    
+    public function OurCommitment()
+    {
+        return view(
+            'pages.templates.about.ourcommitment'
+        );
+    }
 }

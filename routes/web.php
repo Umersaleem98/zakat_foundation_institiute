@@ -49,6 +49,11 @@ Route::get('/partners', [
     'Partners',
 ])->name('partners');
 
+Route::get('/our-ommitment', [
+    AboutController::class,
+    'OurCommitment',
+])->name('our.ommitment');
+
 /*
 |--------------------------------------------------------------------------
 | Resource Routes

@@ -3,10 +3,7 @@
      Remove these CDN lines only if AOS is already loaded globally
 ========================================================= -->
 
-<link
-    rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css"
->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
 
 
 <!-- =========================================================
@@ -14,10 +11,7 @@
      READABLE + PROFESSIONAL + AOS ANIMATION
 ========================================================= -->
 
-<section
-    class="zfi-home-partners"
-    id="our-partners"
->
+<section class="zfi-home-partners" id="our-partners">
 
     <div class="container">
 
@@ -26,15 +20,9 @@
              SECTION HEADING
         ====================================================== -->
 
-        <div
-            class="zfi-home-partners-heading"
-            data-aos="fade-up"
-            data-aos-duration="700"
-        >
+        <div class="zfi-home-partners-heading" data-aos="fade-up" data-aos-duration="700">
 
-            <span class="zfi-home-section-label">
-                Building Impact Together
-            </span>
+
 
 
             <h2>
@@ -58,11 +46,7 @@
              ZAKAT FOUNDATION OF AMERICA
         ====================================================== -->
 
-        <article
-            class="zfi-home-prime-partner"
-            data-aos="fade-up"
-            data-aos-duration="800"
-        >
+        <article class="zfi-home-prime-partner" data-aos="fade-up" data-aos-duration="800">
 
             <div class="row align-items-stretch">
 
@@ -73,26 +57,15 @@
 
                 <div class="col-lg-5">
 
-                    <div
-                        class="zfi-home-prime-logo"
-                        data-aos="fade-right"
-                        data-aos-duration="750"
-                        data-aos-delay="100"
-                    >
+                    <div class="zfi-home-prime-logo" data-aos="fade-right" data-aos-duration="750" data-aos-delay="100">
 
-                        <img
-                            src="https://www.zfinstitutes.com/wp-content/uploads/2026/01/zfi_usa.jpg"
-                            alt="Zakat Foundation of America"
-                            loading="lazy"
-                        >
+                        <img src="https://www.zfinstitutes.com/wp-content/uploads/2026/01/zfi_usa.jpg"
+                            alt="Zakat Foundation of America" loading="lazy">
 
 
                         <span class="zfi-home-prime-badge">
 
-                            <i
-                                class="fa fa-star"
-                                aria-hidden="true"
-                            ></i>
+                            <i class="fa fa-star" aria-hidden="true"></i>
 
                             Funding Sponsor
 
@@ -110,12 +83,8 @@
 
                 <div class="col-lg-7">
 
-                    <div
-                        class="zfi-home-prime-content"
-                        data-aos="fade-left"
-                        data-aos-duration="750"
-                        data-aos-delay="150"
-                    >
+                    <div class="zfi-home-prime-content" data-aos="fade-left" data-aos-duration="750"
+                        data-aos-delay="150">
 
                         <span class="zfi-home-partner-type">
                             Our Foundational Humanitarian Partner
@@ -162,7 +131,7 @@
                              PARTNERSHIP FOCUS
                         ================================================== -->
 
-                       
+
 
 
 
@@ -170,19 +139,12 @@
                              CTA
                         ========================================== -->
 
-                        <a
-                            href="https://www.zakat.org/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="zfi-home-primary-button"
-                        >
+                        <a href="https://www.zakat.org/" target="_blank" rel="noopener noreferrer"
+                            class="zfi-home-primary-button">
 
                             Visit Zakat Foundation of America
 
-                            <i
-                                class="fa fa-arrow-right"
-                                aria-hidden="true"
-                            ></i>
+                            <i class="fa fa-arrow-right" aria-hidden="true"></i>
 
                         </a>
 
@@ -200,28 +162,21 @@
              PARTNER NETWORK HEADING
         ====================================================== -->
 
-        <div
-            class="zfi-home-network-heading"
-            data-aos="fade-up"
-            data-aos-duration="700"
-        >
-
-            <span class="zfi-home-section-label">
-                Our Collaborative Network
-            </span>
+        <div class="zfi-home-network-heading" data-aos="fade-up" data-aos-duration="700">
 
 
-            <h3>
+
+            <h3>Our Collaborative Network
                 Partners Advancing Our Shared Vision
             </h3>
 
 
-            <p>
+            {{-- <p>
                 Meet the organizations working alongside ZFI to
                 expand educational opportunity, strengthen institutions,
                 support professional development, and create sustainable
                 social impact.
-            </p>
+            </p> --}}
 
         </div>
 
@@ -243,8 +198,7 @@
                  LILLY FAMILY SCHOOL
             ================================================== -->
 
-            <div
-                class="
+            <div class="
                     col-xl-4
                     col-lg-4
                     col-md-6
@@ -252,10 +206,7 @@
                     mb-4
                     zfi-home-partner-column
                 "
-                data-aos="fade-up"
-                data-aos-duration="700"
-                data-aos-delay="0"
-            >
+                data-aos="fade-up" data-aos-duration="700" data-aos-delay="0">
 
                 <article class="zfi-home-partner-card">
 
@@ -266,11 +217,8 @@
 
                     <div class="zfi-home-partner-logo">
 
-                        <img
-                            src="https://www.zfinstitutes.com/wp-content/uploads/2026/01/lilly_family.jpg"
-                            alt="Lilly Family School of Philanthropy"
-                            loading="lazy"
-                        >
+                        <img src="https://www.zfinstitutes.com/wp-content/uploads/2026/01/lilly_family.jpg"
+                            alt="Lilly Family School of Philanthropy" loading="lazy">
 
                     </div>
 
@@ -306,7 +254,7 @@
                              PARTNER FOCUS
                         ====================================== -->
 
-                      
+
 
 
 
@@ -314,19 +262,12 @@
                              LINK
                         ====================================== -->
 
-                        <a
-                            href="https://philanthropy.indianapolis.iu.edu/index.html"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="zfi-home-partner-link"
-                        >
+                        <a href="https://philanthropy.indianapolis.iu.edu/index.html" target="_blank"
+                            rel="noopener noreferrer" class="zfi-home-partner-link">
 
                             Visit Partner
 
-                            <i
-                                class="fa fa-arrow-right"
-                                aria-hidden="true"
-                            ></i>
+                            <i class="fa fa-arrow-right" aria-hidden="true"></i>
 
                         </a>
 
@@ -343,8 +284,7 @@
                  NAMA FOUNDATION
             ================================================== -->
 
-            <div
-                class="
+            <div class="
                     col-xl-4
                     col-lg-4
                     col-md-6
@@ -352,10 +292,7 @@
                     mb-4
                     zfi-home-partner-column
                 "
-                data-aos="fade-up"
-                data-aos-duration="700"
-                data-aos-delay="120"
-            >
+                data-aos="fade-up" data-aos-duration="700" data-aos-delay="120">
 
                 <article class="zfi-home-partner-card">
 
@@ -366,11 +303,8 @@
 
                     <div class="zfi-home-partner-logo">
 
-                        <img
-                            src="https://www.zfinstitutes.com/wp-content/uploads/2026/08/logo-2.png"
-                            alt="NAMA Foundation"
-                            loading="lazy"
-                        >
+                        <img src="https://www.zfinstitutes.com/wp-content/uploads/2026/08/logo-2.png"
+                            alt="NAMA Foundation" loading="lazy">
 
                     </div>
 
@@ -406,7 +340,7 @@
                              PARTNER FOCUS
                         ====================================== -->
 
-                      
+
 
 
 
@@ -414,19 +348,12 @@
                              LINK
                         ====================================== -->
 
-                        <a
-                            href="https://namafoundation.com/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="zfi-home-partner-link"
-                        >
+                        <a href="https://namafoundation.com/" target="_blank" rel="noopener noreferrer"
+                            class="zfi-home-partner-link">
 
                             Visit Partner
 
-                            <i
-                                class="fa fa-arrow-right"
-                                aria-hidden="true"
-                            ></i>
+                            <i class="fa fa-arrow-right" aria-hidden="true"></i>
 
                         </a>
 
@@ -443,8 +370,7 @@
                  AFRICA EDUCATION & DEVELOPMENT TRUST
             ================================================== -->
 
-            <div
-                class="
+            <div class="
                     col-xl-4
                     col-lg-4
                     col-md-6
@@ -452,10 +378,7 @@
                     mb-4
                     zfi-home-partner-column
                 "
-                data-aos="fade-up"
-                data-aos-duration="700"
-                data-aos-delay="240"
-            >
+                data-aos="fade-up" data-aos-duration="700" data-aos-delay="240">
 
                 <article class="zfi-home-partner-card">
 
@@ -466,11 +389,8 @@
 
                     <div class="zfi-home-partner-logo">
 
-                        <img
-                            src="https://www.zfinstitutes.com/wp-content/uploads/2026/08/logo.png"
-                            alt="Africa Education and Development Trust"
-                            loading="lazy"
-                        >
+                        <img src="https://www.zfinstitutes.com/wp-content/uploads/2026/08/logo.png"
+                            alt="Africa Education and Development Trust" loading="lazy">
 
                     </div>
 
@@ -506,7 +426,7 @@
                              PARTNER FOCUS
                         ====================================== -->
 
-                       
+
 
 
 
@@ -514,21 +434,15 @@
                              LINK
                         ====================================== -->
 
-                        <a
-                            href="#"
-                            class="zfi-home-partner-link"
+                        <a href="#" class="zfi-home-partner-link"
                             aria-label="
                                 Learn more about Africa Education
                                 and Development Trust
-                            "
-                        >
+                            ">
 
                             Learn More
 
-                            <i
-                                class="fa fa-arrow-right"
-                                aria-hidden="true"
-                            ></i>
+                            <i class="fa fa-arrow-right" aria-hidden="true"></i>
 
                         </a>
 
@@ -551,7 +465,6 @@
 ========================================================= -->
 
 <style>
-
     /* =========================================================
        ZFI THEME
     ========================================================== */
@@ -601,12 +514,10 @@
         height: 4px;
 
         background:
-            linear-gradient(
-                90deg,
+            linear-gradient(90deg,
                 var(--zfi-secondary),
                 var(--zfi-primary),
-                var(--zfi-accent)
-            );
+                var(--zfi-accent));
     }
 
 
@@ -636,8 +547,7 @@
     }
 
 
-    .zfi-home-partners
-    .container {
+    .zfi-home-partners .container {
 
         position: relative;
 
@@ -709,11 +619,9 @@
             var(--zfi-primary);
 
         font-size:
-            clamp(
-                32px,
+            clamp(32px,
                 4vw,
-                44px
-            );
+                44px);
 
         font-weight: 700;
 
@@ -764,8 +672,7 @@
         border-radius: 20px;
 
         box-shadow:
-            0 18px 45px
-            rgba(12, 74, 121, 0.08);
+            0 18px 45px rgba(12, 74, 121, 0.08);
     }
 
 
@@ -782,12 +689,10 @@
         height: 4px;
 
         background:
-            linear-gradient(
-                90deg,
+            linear-gradient(90deg,
                 var(--zfi-primary),
                 var(--zfi-secondary),
-                var(--zfi-accent)
-            );
+                var(--zfi-accent));
     }
 
 
@@ -813,11 +718,9 @@
         padding: 45px;
 
         background:
-            linear-gradient(
-                145deg,
+            linear-gradient(145deg,
                 #ffffff 0%,
-                #f8fafb 100%
-            );
+                #f8fafb 100%);
 
         border-right:
             1px solid var(--zfi-border);
@@ -842,8 +745,7 @@
 
     @media (hover: hover) and (pointer: fine) {
 
-        .zfi-home-prime-partner:hover
-        .zfi-home-prime-logo img {
+        .zfi-home-prime-partner:hover .zfi-home-prime-logo img {
 
             transform:
                 scale(1.035);
@@ -943,11 +845,9 @@
             var(--zfi-primary);
 
         font-size:
-            clamp(
-                29px,
+            clamp(29px,
                 3vw,
-                37px
-            );
+                37px);
 
         font-weight: 700;
 
@@ -971,8 +871,7 @@
             var(--zfi-dark);
 
         border-left:
-            4px solid
-            var(--zfi-secondary);
+            4px solid var(--zfi-secondary);
 
         font-size: 16px;
 
@@ -987,8 +886,7 @@
        PRIME BODY TEXT
     ========================================================== */
 
-    .zfi-home-prime-content
-    > p {
+    .zfi-home-prime-content>p {
 
         max-width: 690px;
 
@@ -1040,8 +938,7 @@
             var(--zfi-soft-green);
 
         border:
-            1px solid
-            rgba(130, 178, 149, 0.30);
+            1px solid rgba(130, 178, 149, 0.30);
 
         border-radius: 30px;
 
@@ -1128,8 +1025,7 @@
             translateY(-2px);
 
         box-shadow:
-            0 10px 24px
-            rgba(156, 14, 37, 0.16);
+            0 10px 24px rgba(156, 14, 37, 0.16);
     }
 
 
@@ -1165,8 +1061,7 @@
     }
 
 
-    .zfi-home-network-heading
-    .zfi-home-section-label {
+    .zfi-home-network-heading .zfi-home-section-label {
 
         margin-bottom: 9px;
     }
@@ -1181,11 +1076,9 @@
             var(--zfi-primary);
 
         font-size:
-            clamp(
-                27px,
+            clamp(27px,
                 3vw,
-                33px
-            );
+                33px);
 
         font-weight: 700;
 
@@ -1253,8 +1146,7 @@
         border-radius: 17px;
 
         box-shadow:
-            0 9px 28px
-            rgba(12, 74, 121, 0.05);
+            0 9px 28px rgba(12, 74, 121, 0.05);
 
         transition:
             transform 0.35s ease,
@@ -1274,8 +1166,7 @@
                 rgba(130, 178, 149, 0.65);
 
             box-shadow:
-                0 18px 40px
-                rgba(12, 74, 121, 0.10);
+                0 18px 40px rgba(12, 74, 121, 0.10);
         }
 
     }
@@ -1304,11 +1195,9 @@
         overflow: hidden;
 
         background:
-            linear-gradient(
-                145deg,
+            linear-gradient(145deg,
                 #ffffff,
-                #fbfcfd
-            );
+                #fbfcfd);
 
         border-bottom:
             1px solid var(--zfi-border);
@@ -1328,12 +1217,10 @@
         height: 4px;
 
         background:
-            linear-gradient(
-                90deg,
+            linear-gradient(90deg,
                 var(--zfi-primary),
                 var(--zfi-secondary),
-                var(--zfi-accent)
-            );
+                var(--zfi-accent));
     }
 
 
@@ -1353,8 +1240,7 @@
 
     @media (hover: hover) and (pointer: fine) {
 
-        .zfi-home-partner-card:hover
-        .zfi-home-partner-logo img {
+        .zfi-home-partner-card:hover .zfi-home-partner-logo img {
 
             transform:
                 scale(1.04);
@@ -1418,8 +1304,7 @@
     }
 
 
-    .zfi-home-partner-content
-    > p {
+    .zfi-home-partner-content>p {
 
         margin: 0;
 
@@ -1467,8 +1352,7 @@
             var(--zfi-soft-green);
 
         border:
-            1px solid
-            rgba(130, 178, 149, 0.28);
+            1px solid rgba(130, 178, 149, 0.28);
 
         border-radius: 30px;
 
@@ -1657,8 +1541,7 @@
         }
 
 
-        .zfi-home-prime-content
-        > p {
+        .zfi-home-prime-content>p {
 
             font-size:
                 14.5px;
@@ -1686,8 +1569,7 @@
         }
 
 
-        .zfi-home-partner-content
-        > p {
+        .zfi-home-partner-content>p {
 
             font-size:
                 14px;
@@ -1828,7 +1710,6 @@
         }
 
     }
-
 </style>
 
 
@@ -1837,16 +1718,13 @@
      AOS JAVASCRIPT
 ========================================================= -->
 
-<script
-    src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"
-></script>
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
 
 
 <script>
-
     document.addEventListener(
         'DOMContentLoaded',
-        function () {
+        function() {
 
             if (
                 typeof AOS ===
@@ -1929,7 +1807,7 @@
 
             window.addEventListener(
                 'load',
-                function () {
+                function() {
 
                     AOS.refresh();
 
@@ -1938,5 +1816,4 @@
 
         }
     );
-
 </script>

@@ -1878,6 +1878,13 @@
                                     </a>
 
                                 </li>
+                                <li>
+
+                                    <a href="{{ route('our.ommitment') }}">
+                                        Our Commitments
+                                    </a>
+
+                                </li>
 
 
                                 <li>

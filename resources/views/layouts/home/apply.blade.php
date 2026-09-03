@@ -1,88 +1,70 @@
 <!-- =========================================================
-     ZFI ACADEMIC PATHWAYS SECTION
-     CLEAN FULL-WIDTH PROFESSIONAL DESIGN
+     ZFI ACADEMIC PROGRAMS
+     CLEAN PREMIUM PROGRAM CARD DESIGN
 ========================================================= -->
 
-<section
-    class="zfi-academic-pathways-section"
-    id="apply"
->
+<section class="zfi-programs-section" id="apply">
 
     <div class="container">
-
 
         <!-- =====================================================
              SECTION HEADING
         ====================================================== -->
 
-        <div class="zfi-pathways-heading">
+        <div class="zfi-programs-heading">
 
-            <span class="zfi-pathways-label">
-                STUDY AT ZFI
-            </span>
-
+          
 
             <h2>
-                Shape Your Future in Humanitarian Leadership
+                Shape Your Future in
+                <span>Humanitarian Leadership</span>
             </h2>
 
-
-            <p>
-                Explore graduate and professional academic pathways
-                designed to develop principled leaders in humanitarian
-                service, philanthropy, nonprofit leadership, research,
-                and social impact.
-            </p>
+          
 
         </div>
 
 
-
         <!-- =====================================================
-             ACADEMIC PATHWAYS MAIN AREA
+             PROGRAM INTRO BAR
         ====================================================== -->
 
-        <div class="zfi-pathways-container">
+        <div class="zfi-programs-intro">
 
+            <div class="zfi-programs-intro-icon">
+                <i class="fa fa-graduation-cap"></i>
+            </div>
 
-            <!-- =================================================
-                 PATHWAYS HEADER
-            ================================================== -->
+            <div class="zfi-programs-intro-content">
 
-            <div class="zfi-pathways-topbar">
+                <span>
+                    Choose Your Academic Pathway
+                </span>
 
-                <div class="zfi-pathways-topbar-content">
+                <h3>
+                    Programs Designed for Purpose-Driven Leaders
+                </h3>
 
-                    <span class="zfi-program-pathways-label">
-                        ACADEMIC PATHWAYS
-                    </span>
-
-
-                    <h3>
-                        Choose Your Program
-                    </h3>
-
-
-                    <p>
-                        Select the academic pathway that best aligns
-                        with your professional experience, academic
-                        goals, and leadership ambitions.
-                    </p>
-
-                </div>
-
-
-                <div
-                    class="zfi-pathways-topbar-icon"
-                    aria-hidden="true"
-                >
-
-                    <i class="fa fa-graduation-cap"></i>
-
-                </div>
+                <p>
+                    Compare our academic pathways and choose the
+                    program that best aligns with your professional
+                    experience, academic goals, and leadership ambitions.
+                </p>
 
             </div>
 
+            <div class="zfi-programs-intro-mark">
+                ZFI
+            </div>
+
+        </div>
+
+
+        <!-- =====================================================
+             PROGRAM CARDS
+        ====================================================== -->
+
+        <div class="zfi-programs-grid">
 
 
             <!-- =================================================
@@ -90,101 +72,82 @@
                  GRADUATE CERTIFICATE
             ================================================== -->
 
-            <article class="zfi-academic-program">
+            <article class="zfi-program-card">
 
+                <!-- TOP -->
 
-                <!-- PROGRAM NUMBER -->
+                <div class="zfi-program-card-top">
 
-                <div class="zfi-academic-program-index">
+                    <div class="zfi-program-icon">
+                        <i class="fa fa-certificate"></i>
+                    </div>
 
-                    <span>
-                        01
-                    </span>
+                    <div class="zfi-program-number">
+
+                        <small>
+                            PATHWAY
+                        </small>
+
+                        <span>
+                            01
+                        </span>
+
+                    </div>
 
                 </div>
 
 
+                <!-- CONTENT -->
 
-                <!-- PROGRAM MAIN CONTENT -->
+                <div class="zfi-program-card-content">
 
-                <div class="zfi-academic-program-main">
-
-
-                    <span class="zfi-academic-program-level">
+                    <span class="zfi-program-level">
                         Graduate Pathway
                     </span>
-
 
                     <h3>
                         Graduate Certificate
                     </h3>
 
-
-                    <p class="zfi-academic-program-description">
+                    <p class="zfi-program-description">
                         Build essential knowledge and practical skills
                         for effective work in humanitarian leadership,
                         philanthropy, nonprofit organizations, and the
                         wider social-good sector.
                     </p>
 
-
-
-                    <!-- PROGRAM META -->
-
-                    <div class="zfi-academic-program-meta">
-
-
-
-                    </div>
-
-
-
-                    <!-- PROGRAM HIGHLIGHT -->
-
-                    <div class="zfi-academic-program-highlight">
-
-                        <span class="zfi-academic-highlight-icon">
-
-                            <i
-                                class="fa fa-check"
-                                aria-hidden="true"
-                            ></i>
-
-                        </span>
-
-
-                        <p>
-                            A focused pathway for professionals seeking
-                            career-ready humanitarian expertise and a
-                            strong academic foundation.
-                        </p>
-
-                    </div>
-
                 </div>
 
 
+                <!-- FOOTER -->
 
-                <!-- PROGRAM ACTION -->
+                <div class="zfi-program-card-footer">
 
-                <div class="zfi-academic-program-action">
+                    <div class="zfi-program-path">
+
+                        <i class="fa fa-book-open"></i>
+
+                        <span>
+                            Graduate Academic Pathway
+                        </span>
+
+                    </div>
+
 
                     <a
                         href="https://www.zfinstitutes.com/program-graduate-certificate/"
                         target="_blank"
                         rel="noopener noreferrer"
-                        class="zfi-academic-program-link"
+                        class="zfi-program-button"
                     >
 
                         <span>
                             Explore Program
                         </span>
 
-
-                        <i
-                            class="fa fa-arrow-right"
-                            aria-hidden="true"
-                        ></i>
+                        <span class="zfi-button-arrow">
+                            <i class="fa fa-arrow-right"></i>
+                        </span>
 
                     </a>
 
@@ -199,100 +162,93 @@
                  MASTER OF ARTS
             ================================================== -->
 
-            <article class="zfi-academic-program">
+            <article class="zfi-program-card zfi-program-card-featured">
 
+                <!-- FEATURED BADGE -->
 
-                <!-- PROGRAM NUMBER -->
+                <div class="zfi-featured-badge">
 
-                <div
-                    class="
-                        zfi-academic-program-index
-                        zfi-academic-program-index-green
-                    "
-                >
+                    <i class="fa fa-star"></i>
 
-                    <span>
-                        02
-                    </span>
+                    Advanced Pathway
 
                 </div>
 
 
+                <!-- TOP -->
 
-                <!-- PROGRAM MAIN CONTENT -->
+                <div class="zfi-program-card-top">
 
-                <div class="zfi-academic-program-main">
+                    <div class="zfi-program-icon">
+                        <i class="fa fa-university"></i>
+                    </div>
 
+                    <div class="zfi-program-number">
 
-                    <span class="zfi-academic-program-level">
-                        Advanced Graduate Pathway
-                    </span>
+                        <small>
+                            PATHWAY
+                        </small>
 
-
-                    <h3>
-                        Master of Arts
-                    </h3>
-
-
-                    <p class="zfi-academic-program-description">
-                        Develop advanced academic and professional
-                        expertise for leadership roles across
-                        humanitarian organizations, philanthropy,
-                        nonprofits, and the broader social-impact sector.
-                    </p>
-
-
-
-                   
-
-
-
-                    <!-- PROGRAM HIGHLIGHT -->
-
-                    <div class="zfi-academic-program-highlight">
-
-                        <span class="zfi-academic-highlight-icon">
-
-                            <i
-                                class="fa fa-check"
-                                aria-hidden="true"
-                            ></i>
-
+                        <span>
+                            02
                         </span>
-
-
-                        <p>
-                            Designed for professionals seeking greater
-                            responsibility, strategic capability, and
-                            advanced humanitarian leadership knowledge.
-                        </p>
 
                     </div>
 
                 </div>
 
 
+                <!-- CONTENT -->
 
-                <!-- PROGRAM ACTION -->
+                <div class="zfi-program-card-content">
 
-                <div class="zfi-academic-program-action">
+                    <span class="zfi-program-level">
+                        Advanced Graduate Pathway
+                    </span>
+
+                    <h3>
+                        Master of Arts
+                    </h3>
+
+                    <p class="zfi-program-description">
+                        Develop advanced academic and professional
+                        expertise for leadership roles across
+                        humanitarian organizations, philanthropy,
+                        nonprofits, and the broader social-impact sector.
+                    </p>
+
+                </div>
+
+
+                <!-- FOOTER -->
+
+                <div class="zfi-program-card-footer">
+
+                    <div class="zfi-program-path">
+
+                        <i class="fa fa-chart-line"></i>
+
+                        <span>
+                            Advanced Graduate Pathway
+                        </span>
+
+                    </div>
+
 
                     <a
                         href="https://www.zfinstitutes.com/programs-masters-of-arts/"
                         target="_blank"
                         rel="noopener noreferrer"
-                        class="zfi-academic-program-link"
+                        class="zfi-program-button"
                     >
 
                         <span>
                             Explore Program
                         </span>
 
-
-                        <i
-                            class="fa fa-arrow-right"
-                            aria-hidden="true"
-                        ></i>
+                        <span class="zfi-button-arrow">
+                            <i class="fa fa-arrow-right"></i>
+                        </span>
 
                     </a>
 
@@ -307,99 +263,83 @@
                  PROFESSIONAL DOCTORATE
             ================================================== -->
 
-            <article class="zfi-academic-program">
+            <article class="zfi-program-card">
 
+                <!-- TOP -->
 
-                <!-- PROGRAM NUMBER -->
+                <div class="zfi-program-card-top">
 
-                <div
-                    class="
-                        zfi-academic-program-index
-                        zfi-academic-program-index-accent
-                    "
-                >
+                    <div class="zfi-program-icon">
+                        <i class="fa fa-user-graduate"></i>
+                    </div>
 
-                    <span>
-                        03
-                    </span>
+                    <div class="zfi-program-number">
 
-                </div>
+                        <small>
+                            PATHWAY
+                        </small>
 
-
-
-                <!-- PROGRAM MAIN CONTENT -->
-
-                <div class="zfi-academic-program-main">
-
-
-                    <span class="zfi-academic-program-level">
-                        Doctoral Pathway
-                    </span>
-
-
-                    <h3>
-                        Professional Doctorate in
-                        Humanitarian Leadership
-                    </h3>
-
-
-                    <p class="zfi-academic-program-description">
-                        Advance your professional practice through
-                        rigorous research, strategic thinking,
-                        evidence-informed leadership, and applied
-                        approaches to complex humanitarian challenges.
-                    </p>
-
-
-
-
-                    <!-- PROGRAM HIGHLIGHT -->
-
-                    <div class="zfi-academic-program-highlight">
-
-                        <span class="zfi-academic-highlight-icon">
-
-                            <i
-                                class="fa fa-check"
-                                aria-hidden="true"
-                            ></i>
-
+                        <span>
+                            03
                         </span>
-
-
-                        <p>
-                            An advanced professional doctorate connecting
-                            research with real-world leadership,
-                            institutional development, and humanitarian
-                            practice.
-                        </p>
 
                     </div>
 
                 </div>
 
 
+                <!-- CONTENT -->
 
-                <!-- PROGRAM ACTION -->
+                <div class="zfi-program-card-content">
 
-                <div class="zfi-academic-program-action">
+                    <span class="zfi-program-level">
+                        Doctoral Pathway
+                    </span>
+
+                    <h3>
+                        Professional Doctorate in
+                        Humanitarian Leadership
+                    </h3>
+
+                    <p class="zfi-program-description">
+                        Advance your professional practice through
+                        rigorous research, strategic thinking,
+                        evidence-informed leadership, and applied
+                        approaches to complex humanitarian challenges.
+                    </p>
+
+                </div>
+
+
+                <!-- FOOTER -->
+
+                <div class="zfi-program-card-footer">
+
+                    <div class="zfi-program-path">
+
+                        <i class="fa fa-microscope"></i>
+
+                        <span>
+                            Professional Doctoral Pathway
+                        </span>
+
+                    </div>
+
 
                     <a
                         href="https://www.zfinstitutes.com/program-phd/"
                         target="_blank"
                         rel="noopener noreferrer"
-                        class="zfi-academic-program-link"
+                        class="zfi-program-button"
                     >
 
                         <span>
                             Explore Program
                         </span>
 
-
-                        <i
-                            class="fa fa-arrow-right"
-                            aria-hidden="true"
-                        ></i>
+                        <span class="zfi-button-arrow">
+                            <i class="fa fa-arrow-right"></i>
+                        </span>
 
                     </a>
 
@@ -409,1053 +349,1377 @@
 
         </div>
 
+
+        <!-- =====================================================
+             BOTTOM MESSAGE
+        ====================================================== -->
+
+        
+
     </div>
 
 </section>
 
 
 
-<!-- =========================================================
-     ACADEMIC PATHWAYS CSS
-========================================================= -->
-
 <style>
 
-    /* =========================================================
-       SECTION THEME
-    ========================================================== */
+/* ==========================================================
+   THEME
+========================================================== */
 
-    .zfi-academic-pathways-section {
+.zfi-programs-section {
 
-        --zfi-primary: #0C4A79;
-        --zfi-secondary: #82B295;
-        --zfi-accent: #82B295;
+    --zfi-primary: #0C4A79;
+    --zfi-secondary: #82B295;
+    --zfi-accent: #9C0E25;
 
-        --zfi-white: #ffffff;
-        --zfi-light: #f7f9fb;
-        --zfi-soft-green: #f5faf7;
+    --zfi-white: #ffffff;
+    --zfi-bg: #f7f9fb;
+    --zfi-dark: #17222b;
+    --zfi-text: #52616c;
+    --zfi-muted: #7a8790;
+    --zfi-border: #e2e9ed;
+    --zfi-green-light: #f3f8f5;
 
-        --zfi-dark: #17222b;
-        --zfi-text: #4f5d68;
-        --zfi-muted: #75818b;
-        --zfi-border: #e3e9ed;
+    position: relative;
+
+    overflow: hidden;
+
+    padding: 100px 0;
+
+    background:
+        radial-gradient(
+            circle at 5% 8%,
+            rgba(130, 178, 149, .11),
+            transparent 23%
+        ),
+        radial-gradient(
+            circle at 96% 90%,
+            rgba(12, 74, 121, .06),
+            transparent 25%
+        ),
+        var(--zfi-bg);
+}
 
 
-        position: relative;
+/* ==========================================================
+   TOP BRAND LINE
+========================================================== */
 
-        padding: 90px 0;
+.zfi-programs-section::before {
 
-        overflow: hidden;
+    position: absolute;
 
-        background:
-            var(--zfi-light);
+    top: 0;
+    left: 0;
+    right: 0;
+
+    height: 4px;
+
+    background:
+        linear-gradient(
+            90deg,
+            var(--zfi-secondary),
+            var(--zfi-primary),
+            var(--zfi-accent)
+        );
+
+    content: "";
+}
+
+
+/* ==========================================================
+   BACKGROUND DECORATION
+========================================================== */
+
+.zfi-programs-section::after {
+
+    position: absolute;
+
+    top: 110px;
+    right: -160px;
+
+    width: 380px;
+    height: 380px;
+
+    border:
+        1px solid
+        rgba(12, 74, 121, .06);
+
+    border-radius: 50%;
+
+    content: "";
+
+    pointer-events: none;
+}
+
+
+.zfi-programs-section .container {
+
+    position: relative;
+
+    z-index: 2;
+}
+
+
+/* ==========================================================
+   SECTION HEADING
+========================================================== */
+
+.zfi-programs-heading {
+
+    max-width: 850px;
+
+    margin:
+        0 auto 52px;
+
+    text-align: center;
+}
+
+
+.zfi-programs-eyebrow {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 15px;
+
+    color:
+        var(--zfi-secondary);
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+
+    text-transform: uppercase;
+}
+
+
+.zfi-programs-eyebrow span {
+
+    display: block;
+
+    width: 27px;
+    height: 2px;
+
+    background:
+        var(--zfi-secondary);
+}
+
+
+.zfi-programs-heading h2 {
+
+    margin:
+        0 0 18px;
+
+    color:
+        var(--zfi-primary);
+
+    font-size:
+        clamp(
+            34px,
+            4vw,
+            48px
+        );
+
+    font-weight: 750;
+
+    line-height: 1.15;
+
+    letter-spacing: -.02em;
+}
+
+
+.zfi-programs-heading h2 span {
+
+    color:
+        var(--zfi-secondary);
+}
+
+
+.zfi-programs-heading p {
+
+    max-width: 735px;
+
+    margin:
+        0 auto;
+
+    color:
+        var(--zfi-text);
+
+    font-size: 16px;
+
+    line-height: 1.85;
+}
+
+
+/* ==========================================================
+   PROGRAM INTRO
+========================================================== */
+
+.zfi-programs-intro {
+
+    position: relative;
+
+    display: grid;
+
+    grid-template-columns:
+        72px
+        minmax(0, 1fr)
+        auto;
+
+    gap: 23px;
+
+    align-items: center;
+
+    max-width: 1200px;
+
+    margin:
+        0 auto 32px;
+
+    padding:
+        27px 30px;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            120deg,
+            #0C4A79,
+            #123f61
+        );
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 16px 38px
+        rgba(12, 74, 121, .13);
+}
+
+
+.zfi-programs-intro::after {
+
+    position: absolute;
+
+    right: -60px;
+    bottom: -90px;
+
+    width: 210px;
+    height: 210px;
+
+    border:
+        1px solid
+        rgba(255, 255, 255, .07);
+
+    border-radius: 50%;
+
+    content: "";
+}
+
+
+.zfi-programs-intro-icon {
+
+    position: relative;
+
+    z-index: 2;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 62px;
+    height: 62px;
+
+    color:
+        var(--zfi-primary);
+
+    background:
+        var(--zfi-secondary);
+
+    border-radius: 15px;
+
+    font-size: 22px;
+}
+
+
+.zfi-programs-intro-content {
+
+    position: relative;
+
+    z-index: 2;
+}
+
+
+.zfi-programs-intro-content > span {
+
+    display: block;
+
+    margin-bottom: 5px;
+
+    color:
+        var(--zfi-secondary);
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.2px;
+
+    text-transform: uppercase;
+}
+
+
+.zfi-programs-intro h3 {
+
+    margin:
+        0 0 6px;
+
+    color:
+        #ffffff;
+
+    font-size: 23px;
+
+    font-weight: 700;
+}
+
+
+.zfi-programs-intro p {
+
+    max-width: 760px;
+
+    margin: 0;
+
+    color:
+        rgba(255, 255, 255, .76);
+
+    font-size: 13.5px;
+
+    line-height: 1.7;
+}
+
+
+.zfi-programs-intro-mark {
+
+    position: relative;
+
+    z-index: 2;
+
+    color:
+        rgba(255, 255, 255, .09);
+
+    font-size: 45px;
+
+    font-weight: 900;
+
+    letter-spacing: -3px;
+}
+
+
+/* ==========================================================
+   PROGRAM GRID
+========================================================== */
+
+.zfi-programs-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            3,
+            minmax(0, 1fr)
+        );
+
+    gap: 24px;
+
+    align-items: stretch;
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+}
+
+
+/* ==========================================================
+   PROGRAM CARD
+========================================================== */
+
+.zfi-program-card {
+
+    position: relative;
+
+    display: flex;
+
+    flex-direction: column;
+
+    min-width: 0;
+    min-height: 430px;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            145deg,
+            #ffffff 0%,
+            #ffffff 60%,
+            #f9fbfa 100%
+        );
+
+    border:
+        1px solid
+        var(--zfi-border);
+
+    border-radius: 22px;
+
+    box-shadow:
+        0 15px 42px
+        rgba(21, 45, 61, .07);
+
+    transition:
+        transform .4s ease,
+        border-color .4s ease,
+        box-shadow .4s ease;
+}
+
+
+/* top accent */
+
+.zfi-program-card::before {
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 4px;
+
+    background:
+        linear-gradient(
+            90deg,
+            var(--zfi-primary),
+            var(--zfi-secondary)
+        );
+
+    content: "";
+}
+
+
+/* decorative circle */
+
+.zfi-program-card::after {
+
+    position: absolute;
+
+    top: -75px;
+    right: -75px;
+
+    width: 180px;
+    height: 180px;
+
+    border:
+        1px solid
+        rgba(130, 178, 149, .12);
+
+    border-radius: 50%;
+
+    content: "";
+
+    pointer-events: none;
+
+    transition:
+        transform .5s ease,
+        border-color .5s ease;
+}
+
+
+.zfi-program-card:hover {
+
+    transform:
+        translateY(-9px);
+
+    border-color:
+        rgba(130, 178, 149, .68);
+
+    box-shadow:
+        0 27px 65px
+        rgba(12, 74, 121, .13);
+}
+
+
+.zfi-program-card:hover::after {
+
+    transform:
+        scale(1.12);
+
+    border-color:
+        rgba(130, 178, 149, .22);
+}
+
+
+/* ==========================================================
+   FEATURED CARD
+========================================================== */
+
+.zfi-program-card-featured {
+
+    border-color:
+        rgba(130, 178, 149, .55);
+
+    box-shadow:
+        0 19px 52px
+        rgba(12, 74, 121, .10);
+}
+
+
+.zfi-program-card-featured::before {
+
+    height: 5px;
+
+    background:
+        var(--zfi-secondary);
+}
+
+
+/* ==========================================================
+   FEATURED BADGE
+========================================================== */
+
+.zfi-featured-badge {
+
+    position: absolute;
+
+    top: 18px;
+    right: 18px;
+
+    z-index: 4;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    padding:
+        7px 10px;
+
+    color:
+        var(--zfi-primary);
+
+    background:
+        #edf6f0;
+
+    border:
+        1px solid
+        rgba(130, 178, 149, .35);
+
+    border-radius: 30px;
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+    letter-spacing: .5px;
+
+    text-transform: uppercase;
+}
+
+
+/* ==========================================================
+   CARD TOP
+========================================================== */
+
+.zfi-program-card-top {
+
+    position: relative;
+
+    z-index: 2;
+
+    display: flex;
+
+    align-items: flex-start;
+
+    justify-content:
+        space-between;
+
+    gap: 20px;
+
+    padding:
+        32px 29px 0;
+}
+
+
+/* ==========================================================
+   PROGRAM ICON
+========================================================== */
+
+.zfi-program-icon {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 60px;
+    height: 60px;
+
+    flex:
+        0 0 60px;
+
+    color:
+        var(--zfi-primary);
+
+    background:
+        linear-gradient(
+            145deg,
+            #f1f8f4,
+            #ffffff
+        );
+
+    border:
+        1px solid
+        rgba(130, 178, 149, .32);
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 8px 20px
+        rgba(12, 74, 121, .05);
+
+    font-size: 21px;
+
+    transition:
+        color .35s ease,
+        background .35s ease,
+        transform .35s ease,
+        box-shadow .35s ease;
+}
+
+
+.zfi-program-card:hover
+.zfi-program-icon {
+
+    transform:
+        translateY(-4px);
+
+    color:
+        #ffffff;
+
+    background:
+        var(--zfi-primary);
+
+    box-shadow:
+        0 12px 26px
+        rgba(12, 74, 121, .17);
+}
+
+
+/* ==========================================================
+   PROGRAM NUMBER
+========================================================== */
+
+.zfi-program-number {
+
+    position: relative;
+
+    z-index: 2;
+
+    text-align: right;
+}
+
+
+.zfi-program-number small {
+
+    display: block;
+
+    margin-bottom: 1px;
+
+    color:
+        var(--zfi-muted);
+
+    font-size: 8px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+}
+
+
+.zfi-program-number span {
+
+    display: block;
+
+    color:
+        rgba(12, 74, 121, .11);
+
+    font-size: 39px;
+
+    font-weight: 900;
+
+    line-height: 1;
+}
+
+
+/* ==========================================================
+   CARD CONTENT
+========================================================== */
+
+.zfi-program-card-content {
+
+    position: relative;
+
+    z-index: 2;
+
+    display: flex;
+
+    flex-direction: column;
+
+    flex: 1;
+
+    padding:
+        27px 29px 30px;
+}
+
+
+.zfi-program-level {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    margin-bottom: 10px;
+
+    color:
+        var(--zfi-secondary);
+
+    font-size: 9.5px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+}
+
+
+.zfi-program-level::before {
+
+    width: 18px;
+    height: 2px;
+
+    background:
+        var(--zfi-secondary);
+
+    content: "";
+}
+
+
+/* ==========================================================
+   PROGRAM TITLE
+========================================================== */
+
+.zfi-program-card h3 {
+
+    margin:
+        0 0 18px;
+
+    color:
+        var(--zfi-primary);
+
+    font-size: 24px;
+
+    font-weight: 750;
+
+    line-height: 1.32;
+
+    letter-spacing: -.015em;
+}
+
+
+/* ==========================================================
+   DESCRIPTION
+========================================================== */
+
+.zfi-program-description {
+
+    margin: 0;
+
+    color:
+        var(--zfi-text);
+
+    font-size: 14px;
+
+    line-height: 1.85;
+}
+
+
+/* ==========================================================
+   FOOTER
+========================================================== */
+
+.zfi-program-card-footer {
+
+    position: relative;
+
+    z-index: 2;
+
+    margin-top: auto;
+
+    padding:
+        20px 29px 27px;
+
+    border-top:
+        1px solid
+        var(--zfi-border);
+
+    background:
+        rgba(248, 250, 250, .72);
+}
+
+
+/* ==========================================================
+   PATHWAY TEXT
+========================================================== */
+
+.zfi-program-path {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    margin-bottom: 16px;
+
+    color:
+        var(--zfi-muted);
+
+    font-size: 10px;
+
+    font-weight: 700;
+}
+
+
+.zfi-program-path i {
+
+    color:
+        var(--zfi-secondary);
+
+    font-size: 11px;
+}
+
+
+/* ==========================================================
+   BUTTON
+========================================================== */
+
+.zfi-program-button {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content:
+        space-between;
+
+    gap: 12px;
+
+    min-height: 50px;
+
+    padding:
+        8px 8px 8px 17px;
+
+    color:
+        var(--zfi-primary) !important;
+
+    background:
+        #ffffff;
+
+    border:
+        1px solid
+        rgba(12, 74, 121, .22);
+
+    border-radius: 11px;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    text-decoration: none !important;
+
+    transition:
+        color .3s ease,
+        background .3s ease,
+        border-color .3s ease,
+        transform .3s ease,
+        box-shadow .3s ease;
+}
+
+
+.zfi-button-arrow {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 35px;
+    height: 35px;
+
+    flex-shrink: 0;
+
+    color:
+        #ffffff;
+
+    background:
+        var(--zfi-primary);
+
+    border-radius: 9px;
+
+    font-size: 9px;
+
+    transition:
+        transform .3s ease,
+        background .3s ease;
+}
+
+
+.zfi-program-button:hover {
+
+    transform:
+        translateY(-2px);
+
+    color:
+        #ffffff !important;
+
+    background:
+        var(--zfi-primary);
+
+    border-color:
+        var(--zfi-primary);
+
+    box-shadow:
+        0 10px 22px
+        rgba(12, 74, 121, .12);
+}
+
+
+.zfi-program-button:hover
+.zfi-button-arrow {
+
+    transform:
+        translateX(3px);
+
+    background:
+        var(--zfi-secondary);
+}
+
+
+/* ==========================================================
+   BOTTOM MESSAGE
+========================================================== */
+
+.zfi-programs-bottom {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    max-width: 760px;
+
+    margin:
+        35px auto 0;
+
+    padding:
+        18px 23px;
+
+    background:
+        rgba(255, 255, 255, .80);
+
+    border:
+        1px solid
+        var(--zfi-border);
+
+    border-radius: 13px;
+
+    box-shadow:
+        0 10px 28px
+        rgba(12, 74, 121, .04);
+
+    text-align: left;
+}
+
+
+.zfi-programs-bottom-icon {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 43px;
+    height: 43px;
+
+    flex:
+        0 0 43px;
+
+    color:
+        #ffffff;
+
+    background:
+        var(--zfi-secondary);
+
+    border-radius: 10px;
+}
+
+
+.zfi-programs-bottom span {
+
+    display: block;
+
+    margin-bottom: 2px;
+
+    color:
+        var(--zfi-secondary);
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+}
+
+
+.zfi-programs-bottom h4 {
+
+    margin: 0;
+
+    color:
+        var(--zfi-primary);
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    line-height: 1.5;
+}
+
+
+/* ==========================================================
+   MEDIUM DESKTOP
+========================================================== */
+
+@media (max-width: 1199.98px) {
+
+    .zfi-programs-grid {
+
+        gap: 18px;
     }
 
 
-    /* =========================================================
-       TOP BRAND LINE
-    ========================================================== */
-
-    .zfi-academic-pathways-section::before {
-
-        content: "";
-
-        position: absolute;
-
-        top: 0;
-        left: 0;
-        right: 0;
-
-        height: 4px;
-
-        background:
-            linear-gradient(
-                90deg,
-                var(--zfi-secondary),
-                var(--zfi-primary),
-                var(--zfi-accent)
-            );
-    }
-
-
-    /* =========================================================
-       DECORATIVE BACKGROUND
-    ========================================================== */
-
-    .zfi-academic-pathways-section::after {
-
-        content: "";
-
-        position: absolute;
-
-        top: 90px;
-        right: -140px;
-
-        width: 360px;
-        height: 360px;
-
-        border-radius: 50%;
-
-        background:
-            rgba(130, 178, 149, 0.07);
-
-        pointer-events: none;
-    }
-
-
-    .zfi-academic-pathways-section
-    .container {
-
-        position: relative;
-
-        z-index: 2;
-    }
-
-
-    /* =========================================================
-       SECTION HEADING
-    ========================================================== */
-
-    .zfi-pathways-heading {
-
-        max-width: 820px;
-
-        margin:
-            0 auto 50px;
-
-        text-align: center;
-    }
-
-
-    .zfi-pathways-label {
-
-        display: inline-block;
-
-        margin-bottom: 13px;
-
-        color:
-            var(--zfi-accent);
-
-        font-size: 12px;
-
-        font-weight: 700;
-
-        letter-spacing: 1.5px;
-
-        text-transform: uppercase;
-    }
-
-
-    .zfi-pathways-label::before {
-
-        content: "";
-
-        display: inline-block;
-
-        width: 28px;
-        height: 2px;
-
-        margin-right: 10px;
-
-        vertical-align: middle;
-
-        background:
-            var(--zfi-secondary);
-    }
-
-
-    .zfi-pathways-heading h2 {
-
-        margin:
-            0 0 17px;
-
-        color:
-            var(--zfi-primary);
-
-        font-size:
-            clamp(
-                32px,
-                4vw,
-                44px
-            );
-
-        font-weight: 700;
-
-        line-height: 1.22;
-    }
-
-
-    .zfi-pathways-heading p {
-
-        max-width: 720px;
-
-        margin:
-            0 auto;
-
-        color:
-            var(--zfi-text);
-
-        font-size: 16px;
-
-        line-height: 1.85;
-    }
-
-
-    /* =========================================================
-       MAIN CONTAINER
-    ========================================================== */
-
-    .zfi-pathways-container {
-
-        max-width: 1120px;
-
-        margin:
-            0 auto;
-
-        overflow: hidden;
-
-        background:
-            var(--zfi-white);
-
-        border:
-            1px solid var(--zfi-border);
-
-        border-radius: 18px;
-
-        box-shadow:
-            0 18px 48px
-            rgba(12, 74, 121, 0.07);
-    }
-
-
-    /* =========================================================
-       TOPBAR
-    ========================================================== */
-
-    .zfi-pathways-topbar {
-
-        display: flex;
-
-        align-items: center;
-
-        justify-content:
-            space-between;
-
-        gap: 35px;
+    .zfi-program-card-top {
 
         padding:
-            30px 34px;
-
-        background:
-            var(--zfi-primary);
-
-        border-bottom:
-            4px solid
-            var(--zfi-secondary);
+            28px 23px 0;
     }
 
 
-    .zfi-pathways-topbar-content {
+    .zfi-program-card-content {
 
-        max-width: 760px;
+        padding:
+            24px 23px 27px;
     }
 
 
-    .zfi-program-pathways-label {
+    .zfi-program-card-footer {
 
-        display: block;
-
-        margin-bottom: 6px;
-
-        color:
-            var(--zfi-secondary);
-
-        font-size: 11px;
-
-        font-weight: 700;
-
-        letter-spacing: 1.3px;
-
-        text-transform: uppercase;
+        padding:
+            18px 23px 23px;
     }
 
 
-    .zfi-pathways-topbar h3 {
-
-        margin:
-            0 0 8px;
-
-        color:
-            var(--zfi-white);
-
-        font-size: 27px;
-
-        font-weight: 700;
-
-        line-height: 1.3;
-    }
-
-
-    .zfi-pathways-topbar p {
-
-        max-width: 670px;
-
-        margin: 0;
-
-        color:
-            rgba(
-                255,
-                255,
-                255,
-                0.82
-            );
-
-        font-size: 14px;
-
-        line-height: 1.75;
-    }
-
-
-    /* =========================================================
-       TOPBAR ICON
-    ========================================================== */
-
-    .zfi-pathways-topbar-icon {
-
-        width: 58px;
-        height: 58px;
-
-        flex:
-            0 0 58px;
-
-        display: flex;
-
-        align-items: center;
-
-        justify-content: center;
-
-        color:
-            var(--zfi-primary);
-
-        background:
-            var(--zfi-secondary);
-
-        border-radius: 12px;
+    .zfi-program-card h3 {
 
         font-size: 21px;
     }
 
+}
 
-    /* =========================================================
-       PROGRAM ROW
-    ========================================================== */
 
-    .zfi-academic-program {
+/* ==========================================================
+   TABLET
+========================================================== */
 
-        position: relative;
+@media (max-width: 991.98px) {
 
-        display: grid;
-
-        grid-template-columns:
-            72px
-            minmax(0, 1fr)
-            185px;
-
-        gap: 27px;
-
-        align-items: center;
+    .zfi-programs-section {
 
         padding:
-            33px 34px;
-
-        background:
-            var(--zfi-white);
-
-        border-bottom:
-            1px solid var(--zfi-border);
-
-        transition:
-            background-color 0.3s ease;
+            80px 0;
     }
 
 
-    .zfi-academic-program:last-child {
-
-        border-bottom: 0;
-    }
-
-
-    .zfi-academic-program:hover {
-
-        background:
-            #fbfcfd;
-    }
-
-
-    /* =========================================================
-       PROGRAM NUMBER
-    ========================================================== */
-
-    .zfi-academic-program-index {
-
-        align-self: flex-start;
-
-        width: 58px;
-        height: 58px;
-
-        display: flex;
-
-        align-items: center;
-
-        justify-content: center;
-
-        color:
-            var(--zfi-white);
-
-        background:
-            var(--zfi-primary);
-
-        border-radius: 12px;
-
-        font-size: 14px;
-
-        font-weight: 700;
-
-        box-shadow:
-            0 8px 20px
-            rgba(12, 74, 121, 0.12);
-    }
-
-
-    .zfi-academic-program-index-green {
-
-        color:
-            var(--zfi-primary);
-
-        background:
-            var(--zfi-secondary);
-    }
-
-
-    .zfi-academic-program-index-accent {
-
-        background:
-            var(--zfi-accent);
-    }
-
-
-    /* =========================================================
-       PROGRAM CONTENT
-    ========================================================== */
-
-    .zfi-academic-program-main {
-
-        min-width: 0;
-    }
-
-
-    .zfi-academic-program-level {
-
-        display: block;
-
-        margin-bottom: 5px;
-
-        color:
-            var(--zfi-accent);
-
-        font-size: 10px;
-
-        font-weight: 700;
-
-        letter-spacing: 1px;
-
-        text-transform: uppercase;
-    }
-
-
-    .zfi-academic-program-main h3 {
-
-        margin:
-            0 0 11px;
-
-        color:
-            var(--zfi-primary);
-
-        font-size: 24px;
-
-        font-weight: 700;
-
-        line-height: 1.35;
-    }
-
-
-    .zfi-academic-program-description {
-
-        max-width: 760px;
-
-        margin: 0;
-
-        color:
-            var(--zfi-dark);
-
-        font-size: 14.5px;
-
-        line-height: 1.82;
-    }
-
-
-    /* =========================================================
-       PROGRAM META
-    ========================================================== */
-
-    .zfi-academic-program-meta {
-
-        display: grid;
+    .zfi-programs-grid {
 
         grid-template-columns:
             repeat(
                 2,
                 minmax(0, 1fr)
             );
-
-        gap: 12px;
-
-        max-width: 700px;
-
-        margin-top: 20px;
     }
 
 
-    .zfi-academic-meta-item {
+    .zfi-program-card:last-child {
 
-        display: grid;
-
-        grid-template-columns:
-            36px
-            minmax(0, 1fr);
-
-        align-items: center;
-
-        gap: 10px;
-
-        padding:
-            12px 14px;
-
-        background:
-            var(--zfi-light);
-
-        border:
-            1px solid var(--zfi-border);
-
-        border-radius: 9px;
-    }
-
-
-    .zfi-academic-meta-icon {
-
-        width: 34px;
-        height: 34px;
-
-        display: flex;
-
-        align-items: center;
-
-        justify-content: center;
-
-        color:
-            var(--zfi-primary);
-
-        background:
-            var(--zfi-white);
-
-        border:
-            1px solid var(--zfi-border);
-
-        border-radius: 7px;
-
-        font-size: 10px;
-    }
-
-
-    .zfi-academic-meta-item small {
-
-        display: block;
-
-        margin-bottom: 2px;
-
-        color:
-            var(--zfi-accent);
-
-        font-size: 9px;
-
-        font-weight: 700;
-
-        letter-spacing: 0.6px;
-
-        text-transform: uppercase;
-    }
-
-
-    .zfi-academic-meta-item strong {
-
-        display: block;
-
-        color:
-            var(--zfi-dark);
-
-        font-size: 12px;
-
-        font-weight: 700;
-
-        line-height: 1.5;
-    }
-
-
-    /* =========================================================
-       PROGRAM HIGHLIGHT
-    ========================================================== */
-
-    .zfi-academic-program-highlight {
-
-        display: flex;
-
-        align-items: flex-start;
-
-        gap: 10px;
-
-        max-width: 700px;
-
-        margin-top: 14px;
-
-        padding:
-            12px 14px;
-
-        background:
-            var(--zfi-soft-green);
-
-        border-left:
-            3px solid
-            var(--zfi-secondary);
-
-        border-radius:
-            0 8px 8px 0;
-    }
-
-
-    .zfi-academic-highlight-icon {
-
-        width: 22px;
-        height: 22px;
-
-        flex:
-            0 0 22px;
-
-        display: flex;
-
-        align-items: center;
-
-        justify-content: center;
-
-        margin-top: 1px;
-
-        color:
-            var(--zfi-white);
-
-        background:
-            var(--zfi-secondary);
-
-        border-radius: 50%;
-
-        font-size: 8px;
-    }
-
-
-    .zfi-academic-program-highlight p {
-
-        margin: 0;
-
-        color:
-            var(--zfi-dark);
-
-        font-size: 12.5px;
-
-        line-height: 1.7;
-    }
-
-
-    /* =========================================================
-       ACTION COLUMN
-    ========================================================== */
-
-    .zfi-academic-program-action {
-
-        align-self: stretch;
-
-        display: flex;
-
-        align-items: center;
-
-        justify-content:
-            flex-end;
-
-        padding-left: 23px;
-
-        border-left:
-            1px solid var(--zfi-border);
-    }
-
-
-    /* =========================================================
-       PROGRAM CTA
-    ========================================================== */
-
-    .zfi-academic-program-link {
+        grid-column:
+            1 / -1;
 
         width: 100%;
 
-        min-height: 46px;
+        max-width: 570px;
 
-        display: inline-flex;
+        margin:
+            0 auto;
+    }
 
-        align-items: center;
+}
 
-        justify-content: center;
 
-        gap: 9px;
+/* ==========================================================
+   MOBILE
+========================================================== */
+
+@media (max-width: 767.98px) {
+
+    .zfi-programs-section {
 
         padding:
-            11px 15px;
-
-        color:
-            var(--zfi-primary) !important;
-
-        background:
-            var(--zfi-white);
-
-        border:
-            1px solid var(--zfi-primary);
-
-        border-radius: 8px;
-
-        font-size: 11px;
-
-        font-weight: 700;
-
-        line-height: 1.4;
-
-        text-align: center;
-
-        text-decoration: none !important;
-
-        transition:
-            color 0.3s ease,
-            background-color 0.3s ease,
-            transform 0.3s ease;
+            65px 0;
     }
 
 
-    .zfi-academic-program-link i {
+    .zfi-programs-heading {
 
-        font-size: 9px;
-
-        transition:
-            transform 0.3s ease;
+        margin-bottom:
+            38px;
     }
 
 
-    .zfi-academic-program-link:hover {
+    .zfi-programs-heading h2 {
 
-        color:
-            var(--zfi-white) !important;
-
-        background:
-            var(--zfi-primary);
-
-        transform:
-            translateY(-2px);
+        font-size:
+            32px;
     }
 
 
-    .zfi-academic-program-link:hover i {
+    .zfi-programs-heading p {
 
-        transform:
-            translateX(4px);
+        font-size:
+            14.5px;
+
+        line-height:
+            1.75;
     }
 
 
-    /* =========================================================
-       TABLET
-    ========================================================== */
+    /* INTRO */
 
-    @media (max-width: 991.98px) {
+    .zfi-programs-intro {
 
-        .zfi-academic-pathways-section {
+        grid-template-columns:
+            54px
+            minmax(0, 1fr);
 
-            padding:
-                72px 0;
-        }
+        gap: 16px;
 
-
-        .zfi-pathways-heading {
-
-            margin-bottom:
-                42px;
-        }
-
-
-        .zfi-academic-program {
-
-            grid-template-columns:
-                60px
-                minmax(0, 1fr);
-
-            gap: 20px;
-
-            padding:
-                29px 27px;
-        }
-
-
-        .zfi-academic-program-index {
-
-            width: 52px;
-            height: 52px;
-        }
-
-
-        .zfi-academic-program-action {
-
-            grid-column: 2;
-
-            width: 210px;
-
-            padding-left: 0;
-
-            border-left: 0;
-        }
-
+        padding:
+            23px 20px;
     }
 
 
-    /* =========================================================
-       MOBILE
-    ========================================================== */
+    .zfi-programs-intro-icon {
 
-    @media (max-width: 767.98px) {
+        width: 50px;
+        height: 50px;
 
-        .zfi-academic-pathways-section {
-
-            padding:
-                62px 0;
-        }
-
-
-        .zfi-pathways-heading {
-
-            margin-bottom:
-                36px;
-        }
-
-
-        .zfi-pathways-heading p {
-
-            font-size:
-                15px;
-        }
-
-
-        /* =====================================================
-           HEADER
-        ====================================================== */
-
-        .zfi-pathways-topbar {
-
-            align-items:
-                flex-start;
-
-            padding:
-                25px 22px;
-        }
-
-
-        .zfi-pathways-topbar h3 {
-
-            font-size:
-                23px;
-        }
-
-
-        .zfi-pathways-topbar p {
-
-            font-size:
-                13px;
-        }
-
-
-        .zfi-pathways-topbar-icon {
-
-            width:
-                48px;
-
-            height:
-                48px;
-
-            flex-basis:
-                48px;
-
-            font-size:
-                17px;
-        }
-
-
-        /* =====================================================
-           PROGRAM ROW
-        ====================================================== */
-
-        .zfi-academic-program {
-
-            display: block;
-
-            padding:
-                27px 22px;
-        }
-
-
-        .zfi-academic-program-index {
-
-            width:
-                48px;
-
-            height:
-                48px;
-
-            margin-bottom:
-                17px;
-        }
-
-
-        .zfi-academic-program-main h3 {
-
-            font-size:
-                21px;
-        }
-
-
-        .zfi-academic-program-description {
-
-            font-size:
-                14px;
-        }
-
-
-        /* =====================================================
-           META
-        ====================================================== */
-
-        .zfi-academic-program-meta {
-
-            grid-template-columns:
-                1fr;
-        }
-
-
-        /* =====================================================
-           ACTION
-        ====================================================== */
-
-        .zfi-academic-program-action {
-
-            width:
-                100%;
-
-            margin-top:
-                19px;
-
-            padding:
-                18px 0 0;
-
-            border-top:
-                1px solid
-                var(--zfi-border);
-
-            border-left:
-                0;
-        }
-
-
-        .zfi-academic-program-link {
-
-            width:
-                auto;
-
-            min-width:
-                175px;
-        }
-
+        font-size: 18px;
     }
 
 
-    /* =========================================================
-       SMALL MOBILE
-    ========================================================== */
+    .zfi-programs-intro h3 {
 
-    @media (max-width: 480px) {
-
-        .zfi-pathways-heading h2 {
-
-            font-size:
-                29px;
-        }
-
-
-        .zfi-pathways-container {
-
-            border-radius:
-                14px;
-        }
-
-
-        .zfi-pathways-topbar {
-
-            padding:
-                23px 18px;
-        }
-
-
-        .zfi-pathways-topbar-icon {
-
-            display:
-                none;
-        }
-
-
-        .zfi-academic-program {
-
-            padding:
-                24px 18px;
-        }
-
-
-        .zfi-academic-program-main h3 {
-
-            font-size:
-                20px;
-        }
-
-
-        .zfi-academic-meta-item {
-
-            padding:
-                11px;
-        }
-
-
-        .zfi-academic-program-link {
-
-            width:
-                100%;
-        }
-
+        font-size: 19px;
     }
+
+
+    .zfi-programs-intro p {
+
+        font-size: 12.5px;
+    }
+
+
+    .zfi-programs-intro-mark {
+
+        display: none;
+    }
+
+
+    /* GRID */
+
+    .zfi-programs-grid {
+
+        grid-template-columns:
+            1fr;
+    }
+
+
+    .zfi-program-card {
+
+        min-height:
+            auto;
+    }
+
+
+    .zfi-program-card:last-child {
+
+        grid-column:
+            auto;
+
+        max-width:
+            none;
+    }
+
+
+    .zfi-program-card h3 {
+
+        font-size:
+            22px;
+    }
+
+}
+
+
+/* ==========================================================
+   SMALL MOBILE
+========================================================== */
+
+@media (max-width: 480px) {
+
+    .zfi-programs-heading h2 {
+
+        font-size:
+            29px;
+    }
+
+
+    .zfi-programs-intro {
+
+        display: block;
+
+        padding:
+            22px 18px;
+    }
+
+
+    .zfi-programs-intro-icon {
+
+        margin-bottom:
+            15px;
+    }
+
+
+    .zfi-program-card {
+
+        border-radius:
+            17px;
+    }
+
+
+    .zfi-program-card-top {
+
+        padding:
+            25px 20px 0;
+    }
+
+
+    .zfi-program-card-content {
+
+        padding:
+            22px 20px 25px;
+    }
+
+
+    .zfi-program-card-footer {
+
+        padding:
+            18px 20px 22px;
+    }
+
+
+    .zfi-program-icon {
+
+        width: 52px;
+        height: 52px;
+
+        flex-basis:
+            52px;
+
+        font-size: 18px;
+    }
+
+
+    .zfi-program-card h3 {
+
+        font-size:
+            20px;
+    }
+
+
+    .zfi-program-description {
+
+        font-size:
+            13.5px;
+    }
+
+
+    .zfi-featured-badge {
+
+        position: static;
+
+        width: fit-content;
+
+        margin:
+            18px 20px -7px;
+    }
+
+
+    .zfi-programs-bottom {
+
+        align-items:
+            flex-start;
+
+        padding:
+            16px 18px;
+    }
+
+}
 
 </style>
