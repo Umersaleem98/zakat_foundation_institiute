@@ -190,6 +190,20 @@
 
                             </a>
                         </li>
+                        <li>
+                            <a href="{{ route('contact.us') }}">
+
+                                <i
+                                    class="fa-solid fa-angle-right"
+                                    aria-hidden="true"
+                                ></i>
+
+                                <span>
+                                    Contact Us
+                                </span>
+
+                            </a>
+                        </li>
 
                     </ul>
 

@@ -230,20 +230,7 @@
     }
 
 
-    .zfi-section-label::before {
-        content: "";
-
-        display: inline-block;
-
-        width: 28px;
-        height: 2px;
-
-        margin-right: 10px;
-
-        vertical-align: middle;
-
-        background: var(--zfi-secondary);
-    }
+   
 
 
     /* =========================================================
@@ -957,14 +944,7 @@
     }
 
 
-    .zfi-alumni-story-label::before {
-        content: "";
-
-        width: 28px;
-        height: 2px;
-
-        background: var(--zfi-secondary);
-    }
+ 
 
 
     /* =========================================================
@@ -1919,128 +1899,7 @@
 
 
 
-    {{-- =========================================================
-         INTRODUCTION
-    ========================================================== --}}
-
-    <section class="zfi-alumni-intro zfi-bg-white">
-
-        <div class="container">
-
-            <div class="row align-items-center">
-
-                {{-- =============================================
-                     LEFT
-                ============================================== --}}
-
-                <div class="col-lg-5">
-
-                    <div class="zfi-alumni-intro-main">
-
-                        <span class="zfi-section-label">
-                            A Community of Change-Makers
-                        </span>
-
-
-                        <h2 class="zfi-section-title">
-                            Leadership Beyond the Classroom
-                        </h2>
-
-
-                        <p>
-                            ZFI graduates apply their academic
-                            knowledge, professional experience,
-                            and commitment to service across
-                            diverse communities and institutions.
-                        </p>
-
-                    </div>
-
-                </div>
-
-
-                {{-- =============================================
-                     RIGHT
-                ============================================== --}}
-
-                <div class="col-lg-7">
-
-                    <div class="zfi-alumni-intro-copy">
-
-                        <p>
-                            ZFI alumni contribute to humanitarian aid,
-                            philanthropy, nonprofit leadership, research,
-                            education, healthcare, social justice, and
-                            community development across the world.
-                            Their stories demonstrate how education
-                            rooted in purpose can strengthen organizations
-                            and improve lives.
-                        </p>
-
-                    </div>
-
-
-                    {{-- =========================================
-                         STATISTICS
-                    ========================================== --}}
-
-                    <div class="zfi-alumni-stats">
-
-                        <div class="zfi-stat">
-
-                            <strong>
-                                {{ $alumni->count() }}
-                            </strong>
-
-                            <span>
-                                Featured Fellows
-                            </span>
-
-                        </div>
-
-
-                        <div class="zfi-stat">
-
-                            <strong>
-
-                                {{
-                                    $alumni
-                                        ->pluck('location')
-                                        ->filter()
-                                        ->unique()
-                                        ->count()
-                                }}
-
-                            </strong>
-
-                            <span>
-                                Locations Represented
-                            </span>
-
-                        </div>
-
-
-                        <div class="zfi-stat">
-
-                            <strong>
-                                {{ $graduationYears->count() }}
-                            </strong>
-
-                            <span>
-                                Featured Cohorts
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
+   
 
 
 
@@ -2774,7 +2633,128 @@
     </section>
 
 
+ {{-- =========================================================
+         INTRODUCTION
+    ========================================================== --}}
 
+    <section class="zfi-alumni-intro zfi-bg-white">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                {{-- =============================================
+                     LEFT
+                ============================================== --}}
+
+                <div class="col-lg-5">
+
+                    <div class="zfi-alumni-intro-main">
+
+                        <span class="zfi-section-label">
+                            A Community of Change-Makers
+                        </span>
+
+
+                        <h2 class="zfi-section-title">
+                            Leadership Beyond the Classroom
+                        </h2>
+
+
+                        <p>
+                            ZFI graduates apply their academic
+                            knowledge, professional experience,
+                            and commitment to service across
+                            diverse communities and institutions.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                {{-- =============================================
+                     RIGHT
+                ============================================== --}}
+
+                <div class="col-lg-7">
+
+                    <div class="zfi-alumni-intro-copy">
+
+                        <p>
+                            ZFI alumni contribute to humanitarian aid,
+                            philanthropy, nonprofit leadership, research,
+                            education, healthcare, social justice, and
+                            community development across the world.
+                            Their stories demonstrate how education
+                            rooted in purpose can strengthen organizations
+                            and improve lives.
+                        </p>
+
+                    </div>
+
+
+                    {{-- =========================================
+                         STATISTICS
+                    ========================================== --}}
+
+                    <div class="zfi-alumni-stats">
+
+                        <div class="zfi-stat">
+
+                            <strong>
+                                {{ $alumni->count() }}
+                            </strong>
+
+                            <span>
+                                Featured Fellows
+                            </span>
+
+                        </div>
+
+
+                        <div class="zfi-stat">
+
+                            <strong>
+
+                                {{
+                                    $alumni
+                                        ->pluck('location')
+                                        ->filter()
+                                        ->unique()
+                                        ->count()
+                                }}
+
+                            </strong>
+
+                            <span>
+                                Locations Represented
+                            </span>
+
+                        </div>
+
+
+                        <div class="zfi-stat">
+
+                            <strong>
+                                {{ $graduationYears->count() }}
+                            </strong>
+
+                            <span>
+                                Featured Cohorts
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
     {{-- =========================================================
          FINAL CTA
     ========================================================== --}}

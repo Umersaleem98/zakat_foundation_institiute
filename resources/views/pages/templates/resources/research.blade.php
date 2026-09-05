@@ -217,21 +217,7 @@
     }
 
 
-    .zfi-section-label::before {
-        content: "";
-
-        display: inline-block;
-
-        width: 28px;
-        height: 2px;
-
-        margin-right: 10px;
-
-        vertical-align: middle;
-
-        background: var(--zfi-secondary);
-    }
-
+   
 
     .zfi-section-title {
         margin: 0 0 18px;
@@ -1181,36 +1167,7 @@
          RESEARCH INTRODUCTION
     ========================================================== --}}
 
-    <section class="zfi-section zfi-bg-white">
-
-        <div class="container">
-
-            <div class="zfi-research-intro">
-
-                <span class="zfi-section-label">
-                    Research at ZFI
-                </span>
-
-
-                <h2 class="zfi-section-title">
-                    Scholarship That Informs Humanitarian Practice
-                </h2>
-
-
-                <p>
-                    ZFI supports open academic dialogue and
-                    interdisciplinary research that helps scholars,
-                    practitioners, civil-society leaders, and
-                    humanitarian organizations better understand
-                    and respond to complex global challenges.
-                </p>
-
-            </div>
-
-        </div>
-
-    </section>
-
+  
 
 
     {{-- =========================================================
@@ -2074,56 +2031,7 @@
 
 
 
-    {{-- =========================================================
-         FINAL CTA
-    ========================================================== --}}
-
-    <section class="zfi-final-section">
-
-        <div class="container">
-
-            <div class="zfi-final-box">
-
-                <div>
-
-                    <span class="zfi-section-label">
-                        Advance Knowledge
-                    </span>
-
-
-                    <h2>
-                        Study Humanitarian Leadership at ZFI
-                    </h2>
-
-
-                    <p>
-                        Explore academic programs that connect
-                        rigorous scholarship, humanitarian research,
-                        philanthropy, leadership, and real-world service.
-                    </p>
-
-                </div>
-
-
-                <a
-                    href="{{ url('/programs') }}"
-                    class="zfi-button zfi-button-primary"
-                >
-
-                    Explore Our Programs
-
-                    <i
-                        class="fa fa-arrow-right"
-                        aria-hidden="true"
-                    ></i>
-
-                </a>
-
-            </div>
-
-        </div>
-
-    </section>
+   
 
 </main>
 

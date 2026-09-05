@@ -202,20 +202,7 @@
     }
 
 
-    .zfi-section-label::before {
-        content: "";
-
-        display: inline-block;
-
-        width: 28px;
-        height: 2px;
-
-        margin-right: 10px;
-
-        vertical-align: middle;
-
-        background: var(--zfi-secondary);
-    }
+    
 
 
     .zfi-section-title {
@@ -1302,39 +1289,7 @@
 
 
 
-        {{-- =========================================================
-         PARTNERS INTRODUCTION
-    ========================================================== --}}
-
-        <section class="zfi-partners-intro">
-
-            <div class="container">
-
-                <div class="zfi-partners-intro-content">
-
-
-
-
-                    <h2 class="zfi-section-title">
-                        Partnerships That Expand Opportunity
-                    </h2>
-
-
-                    <p>
-                        Zakat Foundation Institute works with respected
-                        philanthropic, academic, and development organizations
-                        that share our commitment to education and meaningful
-                        social impact. Through these partnerships, ZFI supports
-                        graduate fellowships, advanced education, professional
-                        development, and sustainable opportunities for leaders
-                        serving Muslim charities and the wider humanitarian sector.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </section>
+       
 
 
 
@@ -1363,13 +1318,7 @@
                                     alt="Zakat Foundation of America">
 
 
-                                <span class="zfi-prime-badge">
-
-                                    <i class="fa fa-star" aria-hidden="true"></i>
-
-                                    Funding Sponsor
-
-                                </span>
+                                
 
                             </div>
 
@@ -2097,33 +2046,6 @@
                         </div>
 
 
-                        {{-- =========================================
-                         BOTTOM STATEMENT
-                    ========================================== --}}
-
-                        <div class="zfi-partnership-bottom">
-
-                            <div class="zfi-partnership-bottom-icon">
-
-                                <i class="fa fa-book" aria-hidden="true"></i>
-
-                            </div>
-
-
-                            <p>
-
-                                <strong>
-                                    Academic collaboration with purpose:
-                                </strong>
-
-                                connecting specialized education,
-                                professional development, and philanthropic
-                                studies to strengthen leaders serving
-                                charitable and humanitarian organizations.
-
-                            </p>
-
-                        </div>
 
                     </div>
 

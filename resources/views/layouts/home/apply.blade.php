@@ -79,20 +79,10 @@
                 <div class="zfi-program-card-top">
 
                     <div class="zfi-program-icon">
-                        <i class="fa fa-certificate"></i>
+                        <i class="fa fa-graduation-cap"></i>
                     </div>
 
-                    <div class="zfi-program-number">
-
-                        <small>
-                            PATHWAY
-                        </small>
-
-                        <span>
-                            01
-                        </span>
-
-                    </div>
+                    
 
                 </div>
 
@@ -101,9 +91,7 @@
 
                 <div class="zfi-program-card-content">
 
-                    <span class="zfi-program-level">
-                        Graduate Pathway
-                    </span>
+                  
 
                     <h3>
                         Graduate Certificate
@@ -123,15 +111,7 @@
 
                 <div class="zfi-program-card-footer">
 
-                    <div class="zfi-program-path">
-
-                        <i class="fa fa-book-open"></i>
-
-                        <span>
-                            Graduate Academic Pathway
-                        </span>
-
-                    </div>
+                   
 
 
                     <a
@@ -166,13 +146,7 @@
 
                 <!-- FEATURED BADGE -->
 
-                <div class="zfi-featured-badge">
-
-                    <i class="fa fa-star"></i>
-
-                    Advanced Pathway
-
-                </div>
+              
 
 
                 <!-- TOP -->
@@ -183,17 +157,7 @@
                         <i class="fa fa-university"></i>
                     </div>
 
-                    <div class="zfi-program-number">
-
-                        <small>
-                            PATHWAY
-                        </small>
-
-                        <span>
-                            02
-                        </span>
-
-                    </div>
+                  
 
                 </div>
 
@@ -202,9 +166,7 @@
 
                 <div class="zfi-program-card-content">
 
-                    <span class="zfi-program-level">
-                        Advanced Graduate Pathway
-                    </span>
+                   
 
                     <h3>
                         Master of Arts
@@ -224,15 +186,7 @@
 
                 <div class="zfi-program-card-footer">
 
-                    <div class="zfi-program-path">
-
-                        <i class="fa fa-chart-line"></i>
-
-                        <span>
-                            Advanced Graduate Pathway
-                        </span>
-
-                    </div>
+                   
 
 
                     <a
@@ -273,18 +227,7 @@
                         <i class="fa fa-user-graduate"></i>
                     </div>
 
-                    <div class="zfi-program-number">
-
-                        <small>
-                            PATHWAY
-                        </small>
-
-                        <span>
-                            03
-                        </span>
-
-                    </div>
-
+                   
                 </div>
 
 
@@ -292,9 +235,7 @@
 
                 <div class="zfi-program-card-content">
 
-                    <span class="zfi-program-level">
-                        Doctoral Pathway
-                    </span>
+                    
 
                     <h3>
                         Professional Doctorate in
@@ -315,16 +256,7 @@
 
                 <div class="zfi-program-card-footer">
 
-                    <div class="zfi-program-path">
-
-                        <i class="fa fa-microscope"></i>
-
-                        <span>
-                            Professional Doctoral Pathway
-                        </span>
-
-                    </div>
-
+                   
 
                     <a
                         href="https://www.zfinstitutes.com/program-phd/"

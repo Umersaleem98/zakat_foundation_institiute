@@ -12,7 +12,7 @@
         <div class="zfi-leadership-heading">
 
             <h2>
-                Message from the Chairman
+                Message from Chairman
             </h2>
 
             {{-- <p>

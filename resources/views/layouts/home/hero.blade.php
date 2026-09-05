@@ -1302,9 +1302,7 @@
                     >
 
 
-                        <h6>
-                            Zakat Foundation Institute
-                        </h6>
+                      
 
 
                         <h2>
@@ -1323,46 +1321,7 @@
                              HERO FEATURES
                         ====================================== -->
 
-                        <div class="hero-features">
-
-
-                            <span class="hero-feature">
-
-                                <i
-                                    class="fa fa-check-circle"
-                                    aria-hidden="true"
-                                ></i>
-
-                                Specialized Education
-
-                            </span>
-
-
-                            <span class="hero-feature">
-
-                                <i
-                                    class="fa fa-check-circle"
-                                    aria-hidden="true"
-                                ></i>
-
-                                Leadership Development
-
-                            </span>
-
-
-                            <span class="hero-feature">
-
-                                <i
-                                    class="fa fa-check-circle"
-                                    aria-hidden="true"
-                                ></i>
-
-                                Global Social Impact
-
-                            </span>
-
-
-                        </div>
+                       
 
 
                     </div>

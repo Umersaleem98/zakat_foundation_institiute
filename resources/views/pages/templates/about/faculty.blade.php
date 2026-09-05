@@ -238,22 +238,7 @@
     }
 
 
-    .zfi-section-label::before {
-        content: "";
-
-        display: inline-block;
-
-        width: 28px;
-        height: 2px;
-
-        margin-right: 10px;
-
-        vertical-align: middle;
-
-        background:
-            var(--zfi-secondary);
-    }
-
+    
 
     .zfi-section-title {
         margin: 0 0 18px;
@@ -2083,26 +2068,6 @@
 
 
 
-                                    @if ($faculty->specialization)
-
-                                        <span class="zfi-faculty-badge">
-
-                                            {{
-                                                \Illuminate\Support\Str::limit(
-                                                    $faculty->specialization,
-                                                    45
-                                                )
-                                            }}
-
-                                        </span>
-
-                                    @elseif ($faculty->department)
-
-                                        <span class="zfi-faculty-badge">
-                                            {{ $faculty->department }}
-                                        </span>
-
-                                    @endif
 
 
 
@@ -2198,55 +2163,6 @@
 
 
 
-                                    {{-- QUICK INFORMATION --}}
-
-                                    @if (
-                                        $faculty->department ||
-                                        $faculty->email
-                                    )
-
-                                        <div class="zfi-faculty-card-meta">
-
-
-                                            @if ($faculty->department)
-
-                                                <div class="zfi-faculty-card-meta-item">
-
-                                                    <i
-                                                        class="fa fa-building"
-                                                        aria-hidden="true"
-                                                    ></i>
-
-                                                    <span>
-                                                        {{ $faculty->department }}
-                                                    </span>
-
-                                                </div>
-
-                                            @endif
-
-
-
-                                            @if ($faculty->email)
-
-                                                <div class="zfi-faculty-card-meta-item">
-
-                                                    <i
-                                                        class="fa fa-envelope"
-                                                        aria-hidden="true"
-                                                    ></i>
-
-                                                    <span>
-                                                        {{ $faculty->email }}
-                                                    </span>
-
-                                                </div>
-
-                                            @endif
-
-                                        </div>
-
-                                    @endif
 
 
 

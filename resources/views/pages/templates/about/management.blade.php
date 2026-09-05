@@ -233,21 +233,7 @@
     }
 
 
-    .zfi-section-label::before {
-        content: "";
-
-        display: inline-block;
-
-        width: 28px;
-        height: 2px;
-
-        margin-right: 10px;
-
-        vertical-align: middle;
-
-        background:
-            var(--zfi-secondary);
-    }
+   
 
 
     .zfi-section-title {
@@ -2302,7 +2288,7 @@
                                         {{
                                             \Illuminate\Support\Str::limit(
                                                 strip_tags($featuredLeader->bio),
-                                                390
+                                                450
                                             )
                                         }}
 
@@ -2312,103 +2298,7 @@
 
 
 
-                                @if (
-                                    $featuredLeader->qualification ||
-                                    $featuredLeader->experience ||
-                                    $featuredLeader->department
-                                )
-
-                                    <div class="zfi-leader-meta">
-
-
-                                        @if ($featuredLeader->qualification)
-
-                                            <div class="zfi-meta-item">
-
-                                                <i
-                                                    class="fa fa-graduation-cap"
-                                                    aria-hidden="true"
-                                                ></i>
-
-                                                <div>
-
-                                                    <strong>
-                                                        Qualification
-                                                    </strong>
-
-                                                    {{
-                                                        \Illuminate\Support\Str::limit(
-                                                            $featuredLeader->qualification,
-                                                            80
-                                                        )
-                                                    }}
-
-                                                </div>
-
-                                            </div>
-
-                                        @endif
-
-
-
-                                        @if ($featuredLeader->experience)
-
-                                            <div class="zfi-meta-item">
-
-                                                <i
-                                                    class="fa fa-briefcase"
-                                                    aria-hidden="true"
-                                                ></i>
-
-                                                <div>
-
-                                                    <strong>
-                                                        Experience
-                                                    </strong>
-
-                                                    {{ $featuredLeader->experience }}
-
-                                                    {{
-                                                        \Illuminate\Support\Str::plural(
-                                                            'year',
-                                                            $featuredLeader->experience
-                                                        )
-                                                    }}
-
-                                                </div>
-
-                                            </div>
-
-                                        @endif
-
-
-
-                                        @if ($featuredLeader->department)
-
-                                            <div class="zfi-meta-item">
-
-                                                <i
-                                                    class="fa fa-building"
-                                                    aria-hidden="true"
-                                                ></i>
-
-                                                <div>
-
-                                                    <strong>
-                                                        Department
-                                                    </strong>
-
-                                                    {{ $featuredLeader->department }}
-
-                                                </div>
-
-                                            </div>
-
-                                        @endif
-
-                                    </div>
-
-                                @endif
+                             
 
 
 

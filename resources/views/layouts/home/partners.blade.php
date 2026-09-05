@@ -61,25 +61,11 @@
 
                         <img src="https://www.zfinstitutes.com/wp-content/uploads/2026/01/zfi_usa.jpg"
                             alt="Zakat Foundation of America" loading="lazy">
-
-
-                        <span class="zfi-home-prime-badge">
-
-                            <i class="fa fa-star" aria-hidden="true"></i>
-
-                            Funding Sponsor
-
-                        </span>
-
                     </div>
 
                 </div>
 
 
-
-                <!-- =================================================
-                     PRIME PARTNER CONTENT
-                ================================================== -->
 
                 <div class="col-lg-7">
 
@@ -87,7 +73,7 @@
                         data-aos-delay="150">
 
                         <span class="zfi-home-partner-type">
-                            Our Foundational Humanitarian Partner
+                            Funding Sponsor
                         </span>
 
 
@@ -97,10 +83,6 @@
 
 
 
-                        <!-- =========================================
-                             HIGHLIGHT
-                        ========================================== -->
-
                         <div class="zfi-home-prime-highlight">
 
                             A strategic partnership supporting
@@ -109,11 +91,6 @@
 
                         </div>
 
-
-
-                        <!-- =========================================
-                             DESCRIPTION
-                        ========================================== -->
 
                         <p>
                             Zakat Foundation of America is ZFI's prime
@@ -125,19 +102,6 @@
                             lasting global impact.
                         </p>
 
-
-
-                        <!-- =================================================
-                             PARTNERSHIP FOCUS
-                        ================================================== -->
-
-
-
-
-
-                        <!-- =========================================
-                             CTA
-                        ========================================== -->
 
                         <a href="https://www.zakat.org/" target="_blank" rel="noopener noreferrer"
                             class="zfi-home-primary-button">

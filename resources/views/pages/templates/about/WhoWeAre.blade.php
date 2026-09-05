@@ -177,14 +177,7 @@
     }
 
 
-    .zfi-section-label::before {
-        width: 28px;
-        height: 2px;
-
-        background: var(--zfi-secondary);
-
-        content: "";
-    }
+    
 
 
     .zfi-section-title {
@@ -2045,70 +2038,6 @@
         </div>
 
     </section>
-
-
-
-   
-
-
-
-    {{-- =========================================================
-         FINAL COMMITMENT
-    ========================================================= --}}
-
-    <section class="zfi-section zfi-section-light">
-
-        <div class="container">
-
-            <div class="row">
-
-                <div class="col-lg-10 mx-auto">
-
-                    <div class="zfi-final-box">
-
-                        <span class="zfi-section-label">
-                            Our Commitment
-                        </span>
-
-
-                        <h2 class="zfi-section-title">
-                            Where Education Meets Purpose
-                        </h2>
-
-
-                        <p class="zfi-section-text mx-auto mb-4" style="max-width:850px;">
-
-                            Zakat Foundation Institute prepares
-                            thoughtful, capable, and professionally
-                            trained leaders who can strengthen
-                            Muslim charitable organizations and
-                            contribute meaningfully to the global
-                            humanitarian sector.
-
-                        </p>
-
-
-                        <p class="zfi-section-text mx-auto mb-0" style="max-width:850px;">
-
-                            Through education, professional
-                            development, collaboration, and applied
-                            learning, ZFI is helping build stronger
-                            institutions and professionals equipped
-                            to serve communities with knowledge,
-                            integrity, and lasting impact.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
 
 
     @include('layouts.home.bot')

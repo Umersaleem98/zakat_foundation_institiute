@@ -216,20 +216,7 @@
     }
 
 
-    .zfi-section-label::before {
-        content: "";
 
-        display: inline-block;
-
-        width: 28px;
-        height: 2px;
-
-        margin-right: 10px;
-
-        vertical-align: middle;
-
-        background: var(--zfi-secondary);
-    }
 
 
     .zfi-section-title {
