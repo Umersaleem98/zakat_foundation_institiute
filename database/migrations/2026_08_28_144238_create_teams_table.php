@@ -12,42 +12,78 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('teams', function (Blueprint $table) {
-             $table->id();
 
-            // Basic information
+            $table->id();
+
+            /*
+            |--------------------------------------------------------------------------
+            | Basic Information
+            |--------------------------------------------------------------------------
+            */
+
             $table->string('name');
-            $table->string('slug')->unique();
+
             $table->enum('category', [
                 'management',
                 'faculty',
             ])->index();
 
-            // Professional information
             $table->string('designation');
-            $table->string('department')->nullable();
-            $table->string('qualification')->nullable();
-            $table->string('specialization')->nullable();
-            $table->unsignedSmallInteger('experience')
-                ->nullable()
-                ->comment('Experience in years');
 
-            // Contact information
+
+            /*
+            |--------------------------------------------------------------------------
+            | Contact Information
+            |--------------------------------------------------------------------------
+            */
+
             $table->string('email')->nullable();
+
             $table->string('phone', 30)->nullable();
 
-            // Profile information
+
+            /*
+            |--------------------------------------------------------------------------
+            | Profile Information
+            |--------------------------------------------------------------------------
+            */
+
             $table->text('bio')->nullable();
+
             $table->string('image')->nullable();
 
-            // Social links
-            $table->string('linkedin_url')->nullable();
-            $table->string('facebook_url')->nullable();
-            $table->string('twitter_url')->nullable();
-            $table->string('website_url')->nullable();
 
-            // Display settings
-            $table->unsignedInteger('display_order')->default(0)->index();
-            $table->boolean('is_active')->default(true)->index();
+            /*
+            |--------------------------------------------------------------------------
+            | Social Links
+            |--------------------------------------------------------------------------
+            */
+
+            $table->string('linkedin_url')->nullable();
+
+            $table->string('facebook_url')->nullable();
+
+
+            /*
+            |--------------------------------------------------------------------------
+            | Display Settings
+            |--------------------------------------------------------------------------
+            */
+
+            $table->unsignedInteger('display_order')
+                ->default(0)
+                ->index();
+
+            $table->boolean('is_active')
+                ->default(true)
+                ->index();
+
+
+            /*
+            |--------------------------------------------------------------------------
+            | Timestamps
+            |--------------------------------------------------------------------------
+            */
 
             $table->timestamps();
         });

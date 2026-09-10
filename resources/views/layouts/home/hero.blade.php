@@ -1,11 +1,4 @@
-<!-- =========================================================
-     AOS ANIMATION LIBRARY CSS
-========================================================= -->
 
-<link
-    rel="stylesheet"
-    href="https://unpkg.com/aos@2.3.1/dist/aos.css"
->
 
 
 <style>
@@ -23,28 +16,16 @@
 
 
 /* ==========================================================
-   HERO / MAIN BANNER
+   MAIN BANNER
 ========================================================== */
 
 .main-banner {
     position: relative;
 
     width: 100%;
-
-    /*
-    |--------------------------------------------------------------------------
-    | Reduced Hero Height
-    |--------------------------------------------------------------------------
-    |
-    | Previously:
-    | height: 100vh;
-    | min-height: 650px;
-    |
-    */
-
     height: 72vh;
-    min-height: 540px;
-    max-height: 660px;
+    min-height: 560px;
+    max-height: 680px;
 
     overflow: hidden;
 
@@ -89,14 +70,42 @@
     background:
         linear-gradient(
             90deg,
-            rgba(18, 31, 39, .91) 0%,
-            rgba(31, 39, 43, .78) 48%,
-            rgba(31, 39, 43, .52) 100%
+            rgba(8, 25, 37, .94) 0%,
+            rgba(12, 42, 62, .87) 36%,
+            rgba(21, 42, 54, .67) 67%,
+            rgba(19, 35, 44, .47) 100%
         );
 }
 
 
-/* subtle bottom depth */
+/* subtle background glow */
+
+.video-overlay::before {
+    position: absolute;
+
+    top: -170px;
+    left: -170px;
+
+    width: 520px;
+    height: 520px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(130, 178, 149, .16) 0%,
+            rgba(130, 178, 149, .06) 45%,
+            transparent 72%
+        );
+
+    content: "";
+
+    pointer-events: none;
+}
+
+
+/* bottom gradient depth */
 
 .video-overlay::after {
     position: absolute;
@@ -105,12 +114,12 @@
     bottom: 0;
     left: 0;
 
-    height: 170px;
+    height: 210px;
 
     background:
         linear-gradient(
             to top,
-            rgba(14, 25, 31, .35),
+            rgba(8, 27, 39, .55),
             transparent
         );
 
@@ -126,11 +135,10 @@
 
 .main-banner .container,
 .services .container {
-    width:
-        min(
-            1170px,
-            calc(100% - 40px)
-        );
+    width: min(
+        1170px,
+        calc(100% - 40px)
+    );
 
     margin: 0 auto;
 }
@@ -150,65 +158,83 @@
 .main-banner .caption {
     position: absolute;
 
-    top: 46%;
+    top: 45%;
+
+    z-index: 5;
 
     width: 100%;
-    max-width: 820px;
+    max-width: 890px;
 
-    transform:
-        translateY(-50%);
+    transform: translateY(-50%);
 }
 
 
 /* ==========================================================
-   SMALL LABEL
+   HERO EYEBROW
 ========================================================== */
 
-.main-banner .caption h6 {
+.hero-eyebrow {
     display: inline-flex;
 
     align-items: center;
 
-    gap: 10px;
+    gap: 11px;
 
-    margin: 0 0 16px;
+    margin-bottom: 18px;
 
-    color: #82B295;
+    padding:
+        8px 15px;
+
+    border:
+        1px solid
+        rgba(130, 178, 149, .32);
+
+    border-radius: 30px;
+
+    background:
+        rgba(130, 178, 149, .09);
+
+    color: #b8dec6;
 
     font-family:
         "Poppins",
         sans-serif;
 
-    font-size: 13px;
+    font-size: 11px;
 
     font-weight: 700;
 
-    letter-spacing: 1.5px;
+    letter-spacing: 1.6px;
 
     text-transform: uppercase;
+
+    backdrop-filter:
+        blur(8px);
+
+    -webkit-backdrop-filter:
+        blur(8px);
 }
 
 
-/* little line before label */
+.hero-eyebrow i {
+    color: #82B295;
 
-.main-banner .caption h6::before {
-    display: inline-block;
+    font-size: 12px;
 
-    width: 32px;
-    height: 2px;
-
-    background: #82B295;
-
-    content: "";
+    animation:
+        zfiPulseIcon
+        2.3s
+        ease-in-out
+        infinite;
 }
 
 
 /* ==========================================================
-   MAIN HEADING
+   MAIN HERO HEADING
 ========================================================== */
 
-.main-banner .caption h2 {
-    max-width: 820px;
+.main-banner .caption h1 {
+    max-width: 880px;
 
     margin:
         0 0 20px;
@@ -221,29 +247,74 @@
 
     font-size:
         clamp(
-            38px,
-            4.2vw,
-            59px
+            39px,
+            4.15vw,
+            60px
         );
 
     font-weight: 800;
 
-    letter-spacing: -.5px;
+    letter-spacing: -1.6px;
 
     line-height: 1.12;
-
-    text-transform: none;
 }
 
 
-/* highlighted text */
+/* normal line */
 
-.main-banner .caption h2 em {
-    color: #82B295;
+.main-banner .caption h1 .hero-heading-light {
+    display: block;
 
-    font-style: normal;
+    color: #ffffff;
+}
 
-    font-weight: 800;
+
+/* highlighted line */
+
+.main-banner .caption h1 .hero-heading-highlight {
+    position: relative;
+
+    display: inline-block;
+
+    color: #9bc6ab;
+}
+
+
+/* animated underline */
+
+.main-banner .caption h1
+.hero-heading-highlight::after {
+    position: absolute;
+
+    right: 3px;
+    bottom: -7px;
+    left: 3px;
+
+    height: 3px;
+
+    border-radius: 5px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #82B295,
+            rgba(130, 178, 149, .25)
+        );
+
+    content: "";
+
+    transform:
+        scaleX(0);
+
+    transform-origin:
+        left center;
+
+    animation:
+        zfiUnderlineReveal
+        1.1s
+        .75s
+        ease
+        forwards;
 }
 
 
@@ -251,17 +322,18 @@
    HERO DESCRIPTION
 ========================================================== */
 
-.main-banner .caption p {
-    max-width: 680px;
+.hero-description {
+    max-width: 720px;
 
-    margin: 0;
+    margin:
+        0 0 0;
 
     color:
         rgba(
             255,
             255,
             255,
-            .88
+            .84
         );
 
     font-family:
@@ -272,15 +344,22 @@
 
     font-weight: 400;
 
-    line-height: 1.8;
+    line-height: 1.85;
+}
+
+
+.hero-description strong {
+    color: #ffffff;
+
+    font-weight: 600;
 }
 
 
 /* ==========================================================
-   HERO BUTTONS
+   HERO ACTIONS
 ========================================================== */
 
-.main-banner .hero-actions {
+.hero-actions {
     display: flex;
 
     align-items: center;
@@ -293,14 +372,11 @@
 }
 
 
-/* PRIMARY BUTTON */
+/* ==========================================================
+   PRIMARY BUTTON
+========================================================== */
 
-.main-banner .caption .main-button-red {
-    margin: 0;
-}
-
-
-.main-banner .caption .main-button-red a {
+.hero-primary-button {
     display: inline-flex;
 
     align-items: center;
@@ -309,16 +385,16 @@
 
     gap: 10px;
 
-    min-height: 48px;
+    min-height: 50px;
 
     padding:
-        12px 23px;
+        12px 24px;
 
     border-radius: 30px;
 
     background: #0C4A79;
 
-    color: #ffffff;
+    color: #ffffff !important;
 
     font-family:
         "Poppins",
@@ -328,40 +404,38 @@
 
     font-weight: 700;
 
-    letter-spacing: .4px;
+    letter-spacing: .45px;
 
-    text-decoration: none;
+    text-decoration: none !important;
 
     text-transform: uppercase;
 
     box-shadow:
         0 12px 28px
-        rgba(0, 0, 0, .20);
+        rgba(0, 0, 0, .22);
 
     transition:
         transform .3s ease,
-        background-color .3s ease,
+        background .3s ease,
         box-shadow .3s ease;
 }
 
 
-.main-banner .caption
-.main-button-red a:hover {
+.hero-primary-button:hover {
     background: #82B295;
 
-    color: #ffffff;
+    color: #ffffff !important;
 
     transform:
         translateY(-3px);
 
     box-shadow:
-        0 16px 34px
-        rgba(0, 0, 0, .28);
+        0 17px 34px
+        rgba(0, 0, 0, .27);
 }
 
 
-.main-banner .caption
-.main-button-red a i {
+.hero-primary-button i {
     font-size: 10px;
 
     transition:
@@ -369,10 +443,9 @@
 }
 
 
-.main-banner .caption
-.main-button-red a:hover i {
+.hero-primary-button:hover i {
     transform:
-        translateX(3px);
+        translateX(4px);
 }
 
 
@@ -387,12 +460,12 @@
 
     justify-content: center;
 
-    gap: 9px;
+    gap: 10px;
 
-    min-height: 48px;
+    min-height: 50px;
 
     padding:
-        11px 22px;
+        11px 23px;
 
     color: #ffffff !important;
 
@@ -423,17 +496,17 @@
 
     font-weight: 700;
 
-    letter-spacing: .4px;
+    letter-spacing: .45px;
 
     text-decoration: none !important;
 
     text-transform: uppercase;
 
     backdrop-filter:
-        blur(5px);
+        blur(7px);
 
     -webkit-backdrop-filter:
-        blur(5px);
+        blur(7px);
 
     transition:
         background .3s ease,
@@ -458,7 +531,7 @@
             130,
             178,
             149,
-            .65
+            .70
         );
 
     transform:
@@ -467,7 +540,7 @@
 
 
 /* ==========================================================
-   HERO SMALL FEATURES
+   HERO FEATURE / TRUST ITEMS
 ========================================================== */
 
 .hero-features {
@@ -477,13 +550,16 @@
 
     flex-wrap: wrap;
 
-    gap: 10px 24px;
+    gap:
+        12px 27px;
 
-    margin-top: 25px;
+    margin-top: 24px;
 }
 
 
 .hero-feature {
+    position: relative;
+
     display: inline-flex;
 
     align-items: center;
@@ -502,21 +578,72 @@
         "Poppins",
         sans-serif;
 
-    font-size: 10px;
+    font-size: 10.5px;
 
     font-weight: 600;
+
+    letter-spacing: .2px;
 }
 
 
 .hero-feature i {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 22px;
+    height: 22px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(
+            130,
+            178,
+            149,
+            .14
+        );
+
     color: #82B295;
 
-    font-size: 10px;
+    font-size: 9px;
 }
 
 
 /* ==========================================================
-   MISSION / VISION / MOTIVATION
+   HERO SIDE DECORATIVE LINE
+========================================================== */
+
+.hero-accent-line {
+    position: absolute;
+
+    top: 50%;
+    left: -30px;
+
+    width: 3px;
+    height: 115px;
+
+    border-radius: 5px;
+
+    background:
+        linear-gradient(
+            to bottom,
+            transparent,
+            #82B295,
+            transparent
+        );
+
+    opacity: .65;
+
+    transform:
+        translateY(-50%);
+}
+
+
+/* ==========================================================
+   SERVICES SECTION
 ========================================================== */
 
 .services {
@@ -525,12 +652,6 @@
     z-index: 20;
 
     width: 100%;
-
-    /*
-    |--------------------------------------------------------------------------
-    | Maintains same overlapping card effect
-    |--------------------------------------------------------------------------
-    */
 
     margin-top: -105px;
 
@@ -547,7 +668,7 @@
 
 
 /* ==========================================================
-   SERVICE CARD GRID
+   SERVICES GRID
 ========================================================== */
 
 .services-card-grid {
@@ -576,12 +697,12 @@
 
     flex-direction: column;
 
-    min-height: 390px;
+    min-height: 400px;
 
     overflow: hidden;
 
     padding:
-        35px 30px;
+        38px 30px 34px;
 
     border:
         1px solid
@@ -603,12 +724,12 @@
         );
 
     box-shadow:
-        0 12px 30px
+        0 13px 32px
         rgba(
             0,
             0,
             0,
-            .15
+            .16
         );
 
     text-align: center;
@@ -620,9 +741,7 @@
 }
 
 
-/* ==========================================================
-   CARD DECORATIVE CIRCLE
-========================================================== */
+/* Decorative circle */
 
 .service-card::before {
     position: absolute;
@@ -651,9 +770,7 @@
 }
 
 
-/* ==========================================================
-   BOTTOM ACCENT
-========================================================== */
+/* bottom green accent */
 
 .service-card::after {
     position: absolute;
@@ -692,16 +809,16 @@
             130,
             178,
             149,
-            .55
+            .60
         );
 
     box-shadow:
-        0 22px 45px
+        0 24px 48px
         rgba(
             0,
             0,
             0,
-            .24
+            .25
         );
 
     transform:
@@ -720,13 +837,43 @@
         );
 
     transform:
-        scale(1.18);
+        scale(1.2);
 }
 
 
 .service-card:hover::after {
     transform:
         scaleX(1);
+}
+
+
+/* ==========================================================
+   CARD NUMBER
+========================================================== */
+
+.service-card-number {
+    position: absolute;
+
+    top: 20px;
+    left: 23px;
+
+    color:
+        rgba(
+            255,
+            255,
+            255,
+            .18
+        );
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
 }
 
 
@@ -757,7 +904,7 @@
             255,
             255,
             255,
-            .13
+            .14
         );
 
     border-radius: 50%;
@@ -778,6 +925,10 @@
             255,
             .025
         );
+
+    transition:
+        transform .35s ease,
+        background .35s ease;
 }
 
 
@@ -795,14 +946,12 @@
 }
 
 
-.service-card:nth-child(2)
-.aos-animate .icon {
+.service-card:nth-child(2).aos-animate .icon {
     animation-delay: .15s;
 }
 
 
-.service-card:nth-child(3)
-.aos-animate .icon {
+.service-card:nth-child(3).aos-animate .icon {
     animation-delay: .30s;
 }
 
@@ -810,7 +959,7 @@
 .service-card .icon i {
     color: #82B295;
 
-    font-size: 52px;
+    font-size: 49px;
 
     line-height: 1;
 
@@ -820,12 +969,26 @@
 }
 
 
-.service-card:hover .icon i {
-    color: #a3d1b5;
+.service-card:hover .icon {
+    background:
+        rgba(
+            130,
+            178,
+            149,
+            .12
+        );
 
     transform:
-        scale(1.1)
-        rotate(-5deg);
+        translateY(-4px);
+}
+
+
+.service-card:hover .icon i {
+    color: #a6d4b8;
+
+    transform:
+        scale(1.08)
+        rotate(-4deg);
 }
 
 
@@ -848,9 +1011,34 @@
 }
 
 
+/* mini label */
+
+.service-card-label {
+    margin-bottom: 9px;
+
+    color: #a8d1b7;
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.6px;
+
+    text-transform: uppercase;
+}
+
+
 .service-card .down-content h4 {
+    position: relative;
+
     margin:
-        0 0 15px;
+        0 0 18px;
+
+    padding-bottom: 14px;
 
     color: #ffffff;
 
@@ -862,7 +1050,38 @@
 
     font-weight: 700;
 
-    line-height: 1.4;
+    line-height: 1.35;
+}
+
+
+/* heading underline */
+
+.service-card .down-content h4::after {
+    position: absolute;
+
+    bottom: 0;
+    left: 50%;
+
+    width: 35px;
+    height: 2px;
+
+    border-radius: 4px;
+
+    background: #82B295;
+
+    content: "";
+
+    transform:
+        translateX(-50%);
+
+    transition:
+        width .35s ease;
+}
+
+
+.service-card:hover
+.down-content h4::after {
+    width: 62px;
 }
 
 
@@ -874,21 +1093,69 @@
             255,
             255,
             255,
-            .94
+            .90
         );
 
     font-family:
         "Poppins",
         sans-serif;
 
-    font-size: 14px;
+    font-size: 13.5px;
 
-    line-height: 1.8;
+    font-weight: 400;
+
+    line-height: 1.82;
 }
 
 
 /* ==========================================================
-   ICON ANIMATION
+   CARD BOTTOM MICRO TEXT
+========================================================== */
+
+.service-card-footer {
+    position: relative;
+
+    z-index: 1;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 7px;
+
+    margin-top: 22px;
+
+    color:
+        rgba(
+            255,
+            255,
+            255,
+            .60
+        );
+
+    font-family:
+        "Poppins",
+        sans-serif;
+
+    font-size: 9px;
+
+    font-weight: 600;
+
+    letter-spacing: .3px;
+}
+
+
+.service-card-footer i {
+    color: #82B295;
+
+    font-size: 8px;
+}
+
+
+/* ==========================================================
+   ANIMATIONS
 ========================================================== */
 
 @keyframes zfiIconPop {
@@ -920,6 +1187,41 @@
 }
 
 
+@keyframes zfiUnderlineReveal {
+
+    0% {
+        transform:
+            scaleX(0);
+    }
+
+    100% {
+        transform:
+            scaleX(1);
+    }
+
+}
+
+
+@keyframes zfiPulseIcon {
+
+    0%,
+    100% {
+        opacity: .7;
+
+        transform:
+            scale(1);
+    }
+
+    50% {
+        opacity: 1;
+
+        transform:
+            scale(1.18);
+    }
+
+}
+
+
 /* ==========================================================
    TABLET
 ========================================================== */
@@ -927,9 +1229,9 @@
 @media (max-width: 991px) {
 
     .main-banner {
-        height: 68vh;
-        min-height: 570px;
-        max-height: 620px;
+        height: 70vh;
+        min-height: 590px;
+        max-height: 650px;
     }
 
 
@@ -938,8 +1240,8 @@
     }
 
 
-    .main-banner .caption h2 {
-        max-width: 720px;
+    .main-banner .caption h1 {
+        max-width: 740px;
 
         font-size:
             clamp(
@@ -947,6 +1249,16 @@
                 6vw,
                 52px
             );
+    }
+
+
+    .hero-description {
+        max-width: 650px;
+    }
+
+
+    .hero-accent-line {
+        display: none;
     }
 
 
@@ -967,10 +1279,10 @@
 
 
     .service-card {
-        min-height: 390px;
+        min-height: 405px;
 
         padding:
-            30px 25px;
+            34px 26px;
     }
 
 
@@ -987,12 +1299,6 @@
             center;
     }
 
-
-    .service-card
-    .down-content h4 {
-        font-size: 20px;
-    }
-
 }
 
 
@@ -1005,7 +1311,7 @@
     .main-banner {
         height: auto;
 
-        min-height: 560px;
+        min-height: 650px;
 
         max-height: none;
     }
@@ -1021,7 +1327,7 @@
 
 
     .main-banner .caption {
-        top: 46%;
+        top: 44%;
 
         right: 14px;
         left: 14px;
@@ -1030,22 +1336,20 @@
     }
 
 
-    .main-banner .caption h6 {
-        margin-bottom: 13px;
+    .hero-eyebrow {
+        margin-bottom: 15px;
 
-        font-size: 10px;
+        padding:
+            7px 12px;
 
-        letter-spacing: 1px;
+        font-size: 9px;
+
+        letter-spacing: 1.1px;
     }
 
 
-    .main-banner .caption h6::before {
-        width: 22px;
-    }
-
-
-    .main-banner .caption h2 {
-        margin-bottom: 16px;
+    .main-banner .caption h1 {
+        margin-bottom: 17px;
 
         font-size:
             clamp(
@@ -1054,26 +1358,27 @@
                 40px
             );
 
-        line-height: 1.15;
+        letter-spacing: -.8px;
+
+        line-height: 1.17;
     }
 
 
-    .main-banner .caption p {
+    .hero-description {
         max-width: 570px;
 
         font-size: 12.5px;
 
-        line-height: 1.7;
+        line-height: 1.72;
     }
 
 
-    .main-banner .hero-actions {
-        margin-top: 21px;
+    .hero-actions {
+        margin-top: 22px;
     }
 
 
-    .main-banner .caption
-    .main-button-red a,
+    .hero-primary-button,
     .hero-secondary-button {
         min-height: 44px;
 
@@ -1088,7 +1393,7 @@
         margin-top: 19px;
 
         gap:
-            8px 15px;
+            9px 15px;
     }
 
 
@@ -1123,7 +1428,7 @@
         min-height: auto;
 
         padding:
-            30px 22px;
+            33px 23px;
 
         border-radius: 18px;
     }
@@ -1138,7 +1443,7 @@
 
 
     .service-card .icon i {
-        font-size: 46px;
+        font-size: 43px;
     }
 
 
@@ -1152,7 +1457,7 @@
     .down-content p {
         font-size: 13px;
 
-        line-height: 1.7;
+        line-height: 1.75;
     }
 
 }
@@ -1165,24 +1470,28 @@
 @media (max-width: 480px) {
 
     .main-banner {
-        min-height: 590px;
+        min-height: 680px;
     }
 
 
     .main-banner .caption {
-        top: 45%;
+        top: 44%;
     }
 
 
-    .main-banner .caption h2 {
+    .main-banner .caption h1 {
         font-size: 31px;
     }
 
 
     .hero-actions {
-        display: flex;
-
         align-items: flex-start;
+    }
+
+
+    .hero-primary-button,
+    .hero-secondary-button {
+        width: 100%;
     }
 
 
@@ -1191,11 +1500,13 @@
 
         grid-template-columns:
             1fr;
+
+        gap: 8px;
     }
 
 
     .services {
-        margin-top: -40px;
+        margin-top: -42px;
 
         padding-bottom: 40px;
     }
@@ -1203,12 +1514,12 @@
 
     .service-card {
         padding:
-            27px 18px;
+            30px 20px;
     }
 
 
     .service-card .icon i {
-        font-size: 43px;
+        font-size: 41px;
     }
 
 }
@@ -1229,6 +1540,9 @@
     }
 
 
+    .hero-eyebrow i,
+    .main-banner .caption h1
+    .hero-heading-highlight::after,
     .service-card,
     .service-card .icon,
     .service-card .icon i,
@@ -1237,6 +1551,13 @@
         animation: none !important;
 
         transition: none !important;
+    }
+
+
+    .main-banner .caption h1
+    .hero-heading-highlight::after {
+        transform:
+            scaleX(1);
     }
 
 }
@@ -1268,7 +1589,7 @@
     >
 
         <source
-            src="templates/assets/images/course-video.mp4"
+            src="{{ asset('templates/assets/images/course-video.mp4') }}"
             type="video/mp4"
         >
 
@@ -1289,40 +1610,127 @@
 
                 <div class="col-lg-12">
 
-
                     <!-- =========================================
                          HERO CONTENT
                     ========================================== -->
 
-                    <div
-                        class="caption"
-                        data-aos="fade-right"
-                        data-aos-duration="900"
-                        data-aos-once="true"
-                    >
+                    <div class="caption">
+
+                        <span class="hero-accent-line"></span>
 
 
-                      
-
-
-                        <h2>
-
-                            Empowering the Future of
-
-                            <em>
-                                Humanitarian Leadership
-                            </em>
-
-                        </h2>
-
-
-                    
                         <!-- =====================================
-                             HERO FEATURES
+                             EYEBROW LABEL
                         ====================================== -->
 
-                       
+                        <div
+                            class="hero-eyebrow"
+                            data-aos="fade-down"
+                            data-aos-duration="650"
+                            data-aos-once="true"
+                        >
 
+                            <i
+                                class="fa fa-globe"
+                                aria-hidden="true"
+                            ></i>
+
+                            Zakat Foundation Institute
+
+                        </div>
+
+
+                        <!-- =====================================
+                             MAIN HEADING
+                        ====================================== -->
+
+                        <h1
+                            data-aos="fade-right"
+                            data-aos-duration="850"
+                            data-aos-delay="100"
+                            data-aos-once="true"
+                        >
+
+                            <span class="hero-heading-light">
+                                Educating Leaders.
+                            </span>
+
+                            <span class="hero-heading-highlight">
+                                Advancing Humanitarian Impact.
+                            </span>
+
+                        </h1>
+
+
+                        <!-- =====================================
+                             DESCRIPTION
+                        ====================================== -->
+
+                        <p
+                            class="hero-description"
+                            data-aos="fade-right"
+                            data-aos-duration="850"
+                            data-aos-delay="220"
+                            data-aos-once="true"
+                        >
+
+                            Building the next generation of
+                            <strong>
+                                knowledgeable, ethical, and
+                                compassionate humanitarian leaders
+                            </strong>
+                            through specialized education,
+                            professional development, research,
+                            and meaningful global collaboration.
+
+                        </p>
+
+
+                        <!-- =====================================
+                             ACTION BUTTONS
+                        ====================================== -->
+
+                        <div
+                            class="hero-actions"
+                            data-aos="fade-up"
+                            data-aos-duration="800"
+                            data-aos-delay="340"
+                            data-aos-once="true"
+                        >
+
+                            <a
+                                href="#"
+                                class="hero-primary-button"
+                            >
+
+                                Explore Our Programs
+
+                                <i
+                                    class="fa fa-arrow-right"
+                                    aria-hidden="true"
+                                ></i>
+
+                            </a>
+
+
+                            <a
+                                href="{{ route('who.we.are') }}"
+                                class="hero-secondary-button"
+                            >
+
+                                <i
+                                    class="fa fa-university"
+                                    aria-hidden="true"
+                                ></i>
+
+                                Discover ZFI
+
+                            </a>
+
+                        </div>
+
+
+                       
 
                     </div>
 
@@ -1357,7 +1765,7 @@
 
 
             <!-- =================================================
-                 MISSION
+                 OUR MISSION
             ================================================== -->
 
             <article
@@ -1368,6 +1776,11 @@
                 data-aos-offset="80"
                 data-aos-once="true"
             >
+
+                <span class="service-card-number">
+                    01
+                </span>
+
 
                 <div class="icon">
 
@@ -1381,6 +1794,11 @@
 
                 <div class="down-content">
 
+                    <span class="service-card-label">
+                        Our Purpose
+                    </span>
+
+
                     <h4>
                         Our Mission
                     </h4>
@@ -1388,14 +1806,26 @@
 
                     <p>
 
-                        Our mission is to offer a
-                        solution-oriented educational experience
-                        that accelerates and empowers the social
-                        good sector through specialized knowledge
-                        and professional skills, serving the goals
-                        of global humanitarianism and philanthropy.
+                        To deliver a solution-oriented educational
+                        experience that equips humanitarian and
+                        philanthropic professionals with specialized
+                        knowledge, practical skills, and ethical
+                        leadership capabilities needed to create
+                        meaningful and sustainable social impact.
 
                     </p>
+
+                </div>
+
+
+                <div class="service-card-footer">
+
+                    <i
+                        class="fa fa-circle"
+                        aria-hidden="true"
+                    ></i>
+
+                    Knowledge • Skills • Impact
 
                 </div>
 
@@ -1404,7 +1834,7 @@
 
 
             <!-- =================================================
-                 VISION
+                 OUR VISION
             ================================================== -->
 
             <article
@@ -1415,6 +1845,11 @@
                 data-aos-offset="80"
                 data-aos-once="true"
             >
+
+                <span class="service-card-number">
+                    02
+                </span>
+
 
                 <div class="icon">
 
@@ -1428,6 +1863,11 @@
 
                 <div class="down-content">
 
+                    <span class="service-card-label">
+                        Our Future
+                    </span>
+
+
                     <h4>
                         Our Vision
                     </h4>
@@ -1435,14 +1875,26 @@
 
                     <p>
 
-                        We envision building a diverse,
-                        multi-generational alumni body that develops
-                        sustainable, evolving, and socially responsive
-                        projects. These projects will foster inclusive
-                        cultures of compassion and mutual respect and
-                        help change the world for the better.
+                        To cultivate a diverse and
+                        multi-generational community of leaders who
+                        design sustainable, innovative, and socially
+                        responsive initiatives while advancing a
+                        global culture of compassion, dignity,
+                        collaboration, and mutual respect.
 
                     </p>
+
+                </div>
+
+
+                <div class="service-card-footer">
+
+                    <i
+                        class="fa fa-circle"
+                        aria-hidden="true"
+                    ></i>
+
+                    Leadership • Collaboration • Change
 
                 </div>
 
@@ -1451,7 +1903,7 @@
 
 
             <!-- =================================================
-                 MOTIVATION
+                 OUR MOTIVATION
             ================================================== -->
 
             <article
@@ -1462,6 +1914,11 @@
                 data-aos-offset="80"
                 data-aos-once="true"
             >
+
+                <span class="service-card-number">
+                    03
+                </span>
+
 
                 <div class="icon">
 
@@ -1475,6 +1932,11 @@
 
                 <div class="down-content">
 
+                    <span class="service-card-label">
+                        What Drives Us
+                    </span>
+
+
                     <h4>
                         Our Motivation
                     </h4>
@@ -1482,14 +1944,27 @@
 
                     <p>
 
-                        No human being should be subjected to
-                        preventable poverty, hunger, or displacement
-                        when the world possesses the knowledge,
-                        tools, resources, and ability required to
-                        respond effectively to humanitarian
-                        challenges.
+                        We believe preventable poverty, hunger, and
+                        displacement should never define a person's
+                        future. By connecting knowledge with action,
+                        we prepare professionals to use available
+                        resources responsibly and respond to complex
+                        humanitarian challenges with competence and
+                        compassion.
 
                     </p>
+
+                </div>
+
+
+                <div class="service-card-footer">
+
+                    <i
+                        class="fa fa-circle"
+                        aria-hidden="true"
+                    ></i>
+
+                    Compassion • Responsibility • Humanity
 
                 </div>
 
@@ -1524,11 +1999,13 @@
     "use strict";
 
 
+    /* =========================================================
+       INITIALIZE AOS
+    ========================================================= */
+
     function initializeZfiAnimations() {
 
-        if (
-            typeof AOS === "undefined"
-        ) {
+        if (typeof AOS === "undefined") {
             return;
         }
 
@@ -1545,8 +2022,7 @@
 
             delay: 0,
 
-            anchorPlacement:
-                "top-bottom",
+            anchorPlacement: "top-bottom",
 
             disable: function () {
 
@@ -1573,6 +2049,10 @@
     }
 
 
+    /* =========================================================
+       DOCUMENT READY
+    ========================================================= */
+
     if (
         document.readyState ===
         "loading"
@@ -1590,11 +2070,9 @@
     }
 
 
-    /*
-    |--------------------------------------------------------------------------
-    | Elementor Support
-    |--------------------------------------------------------------------------
-    */
+    /* =========================================================
+       ELEMENTOR SUPPORT
+    ========================================================= */
 
     if (
         typeof jQuery !== "undefined"

@@ -29,7 +29,7 @@
              PROGRAM INTRO BAR
         ====================================================== -->
 
-        <div class="zfi-programs-intro">
+        {{-- <div class="zfi-programs-intro">
 
             <div class="zfi-programs-intro-icon">
                 <i class="fa fa-graduation-cap"></i>
@@ -57,7 +57,7 @@
                 ZFI
             </div>
 
-        </div>
+        </div> --}}
 
 
         <!-- =====================================================

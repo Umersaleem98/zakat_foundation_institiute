@@ -5,6 +5,7 @@
 ========================================================= -->
 
 <style>
+
     /* =========================================================
        HEADER THEME
     ========================================================== */
@@ -186,11 +187,8 @@
 
 
     .header-area .main-nav>.nav>li>a:hover,
-
     .header-area .main-nav>.nav>li:hover>a,
-
     .header-area .main-nav>.nav>li>a.active {
-
         color:
             var(--zfi-primary);
 
@@ -200,11 +198,10 @@
 
 
     /* =========================================================
-       MAIN MENU ACTIVE / HOVER UNDERLINE
+       ACTIVE / HOVER UNDERLINE
     ========================================================== */
 
     .header-area .main-nav>.nav>li>a::after {
-
         content: "";
 
         position: absolute;
@@ -232,11 +229,8 @@
 
 
     .header-area .main-nav>.nav>li:hover>a::after,
-
     .header-area .main-nav>.nav>li>a:hover::after,
-
     .header-area .main-nav>.nav>li>a.active::after {
-
         transform:
             scaleX(1);
 
@@ -273,12 +267,9 @@
     }
 
 
-    /* Main dropdown arrow on desktop hover */
-
     @media (min-width: 992px) {
 
         .header-area .main-nav .has-sub:hover>.submenu-toggle>.submenu-arrow,
-
         .header-area .main-nav .has-sub:focus-within>.submenu-toggle>.submenu-arrow {
 
             margin-top: 3px;
@@ -292,12 +283,9 @@
 
     /* =========================================================
        FIRST LEVEL DROPDOWN
-       IMPORTANT:
-       top: 100% eliminates hover gap
     ========================================================== */
 
     .header-area .main-nav .sub-menu {
-
         position: absolute;
 
         top: 100%;
@@ -305,7 +293,7 @@
 
         z-index: 150;
 
-        width: 270px;
+        width: 280px;
 
         display: block;
 
@@ -340,12 +328,7 @@
     }
 
 
-    /* =========================================================
-       DROPDOWN POINTER
-    ========================================================== */
-
     .header-area .main-nav>.nav>.has-sub>.sub-menu::before {
-
         content: "";
 
         position: absolute;
@@ -370,17 +353,10 @@
     }
 
 
-    /* =========================================================
-       DESKTOP DROPDOWN OPEN
-       HOVER ONLY
-    ========================================================== */
-
     @media (min-width: 992px) {
 
         .header-area .main-nav .has-sub:hover>.sub-menu,
-
         .header-area .main-nav .has-sub:focus-within>.sub-menu {
-
             visibility:
                 visible;
 
@@ -395,11 +371,10 @@
 
 
     /* =========================================================
-       DROPDOWN LIST ITEMS
+       DROPDOWN ITEMS
     ========================================================== */
 
     .header-area .main-nav .sub-menu>li {
-
         position: relative;
 
         width: 100%;
@@ -410,7 +385,6 @@
 
 
     .header-area .main-nav .sub-menu li a {
-
         position: relative;
 
         width: 100%;
@@ -444,12 +418,7 @@
     }
 
 
-    /* =========================================================
-       GREEN DOT
-    ========================================================== */
-
     .header-area .main-nav .sub-menu li>a::before {
-
         content: "";
 
         position: absolute;
@@ -471,9 +440,7 @@
 
 
     .header-area .main-nav .sub-menu li:hover>a,
-
     .header-area .main-nav .sub-menu li>a:hover {
-
         padding-left:
             33px;
 
@@ -486,9 +453,7 @@
 
 
     .header-area .main-nav .sub-menu li:hover>a::before,
-
     .header-area .main-nav .sub-menu li>a:hover::before {
-
         background:
             var(--zfi-primary);
 
@@ -498,244 +463,10 @@
 
 
     /* =========================================================
-       ACADEMIC PROGRAMS NESTED MENU
-    ========================================================== */
-
-    .header-area .main-nav .sub-menu .has-sub {
-
-        position:
-            relative;
-    }
-
-
-    .header-area .main-nav .sub-menu .has-sub>.submenu-toggle {
-
-        justify-content:
-            space-between;
-
-        padding-right:
-            13px;
-
-        color:
-            var(--zfi-primary);
-
-        background:
-            var(--zfi-soft-green);
-
-        font-weight:
-            600;
-    }
-
-
-    /* =========================================================
-       NESTED DROPDOWN ARROW
-    ========================================================== */
-
-    .header-area .main-nav .sub-menu .has-sub>.submenu-toggle .submenu-arrow {
-
-        margin-top:
-            0;
-
-        margin-left:
-            auto;
-
-        transform:
-            rotate(-45deg);
-    }
-
-
-    @media (min-width: 992px) {
-
-        .header-area .main-nav .sub-menu .has-sub:hover>.submenu-toggle .submenu-arrow {
-
-            margin-top:
-                0;
-
-            transform:
-                rotate(135deg);
-        }
-
-    }
-
-
-    /* =========================================================
-       SECOND LEVEL DROPDOWN
-
-       IMPORTANT:
-       left: 100% means no mouse gap
-    ========================================================== */
-
-    .header-area .main-nav .sub-menu .sub-menu {
-
-        top: -10px;
-
-        left: 100%;
-
-        z-index: 200;
-
-        width: 325px;
-
-        margin: 0;
-
-        visibility: hidden;
-
-        opacity: 0;
-
-        pointer-events: none;
-    }
-
-
-    /* No pointer on nested menu */
-
-    .header-area .main-nav .sub-menu .sub-menu::before {
-
-        display:
-            none;
-    }
-
-
-    /* =========================================================
-       DESKTOP NESTED MENU HOVER
-    ========================================================== */
-
-    @media (min-width: 992px) {
-
-        .header-area .main-nav .sub-menu .has-sub:hover>.sub-menu,
-
-        .header-area .main-nav .sub-menu .has-sub:focus-within>.sub-menu {
-
-            visibility:
-                visible;
-
-            opacity:
-                1;
-
-            pointer-events:
-                auto;
-        }
-
-    }
-
-
-    /* =========================================================
-       ACADEMIC PROGRAM MENU ITEMS
-    ========================================================== */
-
-    .header-area .main-nav .academic-program-menu li a {
-
-        min-height:
-            58px;
-
-        align-items:
-            flex-start;
-
-        padding:
-            10px 12px 10px 28px;
-    }
-
-
-    .header-area .main-nav .academic-program-menu li a::before {
-
-        display:
-            none;
-    }
-
-
-    .header-area .main-nav .academic-program-menu li a:hover,
-
-    .header-area .main-nav .academic-program-menu li:hover>a {
-
-        padding-left:
-            28px;
-    }
-
-
-    /* =========================================================
-       ACADEMIC PROGRAM ICON
-    ========================================================== */
-
-    .zfi-program-menu-icon {
-        width: 32px;
-        height: 32px;
-
-        flex:
-            0 0 32px;
-
-        display: flex;
-        align-items: center;
-        justify-content: center;
-
-        margin-left:
-            -14px;
-
-        color:
-            var(--zfi-primary);
-
-        background:
-            var(--zfi-soft-green);
-
-        border:
-            1px solid rgba(130, 178, 149, 0.25);
-
-        border-radius:
-            8px;
-
-        font-size:
-            10px;
-
-        transition:
-            color 0.25s ease,
-            background-color 0.25s ease;
-    }
-
-
-    .header-area .academic-program-menu li:hover .zfi-program-menu-icon {
-
-        color:
-            var(--zfi-white);
-
-        background:
-            var(--zfi-primary);
-    }
-
-
-    .zfi-program-menu-text {
-        min-width: 0;
-    }
-
-
-    .zfi-program-menu-text strong {
-        display: block;
-
-        color:
-            var(--zfi-primary);
-
-        font-size: 11px;
-        font-weight: 600;
-        line-height: 1.35;
-    }
-
-
-    .zfi-program-menu-text small {
-        display: block;
-
-        margin-top: 3px;
-
-        color:
-            #7b8994;
-
-        font-size: 8px;
-        font-weight: 400;
-        line-height: 1.45;
-    }
-
-
-    /* =========================================================
        LIBRARY / LMS
     ========================================================== */
 
     .header-area .main-nav>.nav>li.nav-action>a {
-
         margin-left:
             4px;
 
@@ -760,16 +491,13 @@
 
 
     .header-area .main-nav>.nav>li.nav-action>a::after {
-
         display:
             none;
     }
 
 
     .header-area .main-nav>.nav>li.nav-action:hover>a,
-
     .header-area .main-nav>.nav>li.nav-action>a:hover {
-
         color:
             var(--zfi-white);
 
@@ -810,7 +538,6 @@
     .header-area .menu-trigger span,
     .header-area .menu-trigger span::before,
     .header-area .menu-trigger span::after {
-
         position:
             absolute;
 
@@ -840,7 +567,6 @@
 
 
     .header-area .menu-trigger span {
-
         top:
             18px;
 
@@ -856,7 +582,6 @@
 
 
     .header-area .menu-trigger span::before {
-
         top:
             -8px;
 
@@ -866,7 +591,6 @@
 
 
     .header-area .menu-trigger span::after {
-
         top:
             8px;
 
@@ -876,14 +600,12 @@
 
 
     .header-area .menu-trigger.is-active span {
-
         background:
             transparent;
     }
 
 
     .header-area .menu-trigger.is-active span::before {
-
         top:
             0;
 
@@ -893,7 +615,6 @@
 
 
     .header-area .menu-trigger.is-active span::after {
-
         top:
             0;
 
@@ -909,66 +630,53 @@
     @media (min-width: 992px) and (max-width: 1199px) {
 
         .header-area .main-nav .logo {
-
             max-width:
-                195px;
+                185px;
         }
 
 
         .header-area .main-nav .logo img {
-
             height:
-                56px;
+                54px;
         }
 
 
         .header-area .main-nav>.nav {
-
             gap:
                 0;
         }
 
 
         .header-area .main-nav>.nav>li>a {
-
             padding-right:
-                8px;
+                7px;
 
             padding-left:
-                8px;
+                7px;
 
             font-size:
-                10.5px;
+                10px;
         }
 
 
         .header-area .main-nav>.nav>li.nav-action>a {
-
             margin-left:
                 2px;
 
             padding-right:
-                10px;
+                9px;
 
             padding-left:
-                10px;
+                9px;
 
             font-size:
-                10px;
+                9.5px;
         }
 
 
         .header-area .main-nav .sub-menu {
-
             width:
-                245px;
-        }
-
-
-        .header-area .main-nav .sub-menu .sub-menu {
-
-            width:
-                290px;
+                250px;
         }
 
     }
@@ -976,21 +684,18 @@
 
     /* =========================================================
        TABLET + MOBILE
-       CLICK / TAP MODE
     ========================================================== */
 
     @media (max-width: 991px) {
 
         .header-area,
         .header-area.is-scrolled {
-
             height:
                 76px;
         }
 
 
         .header-area .main-nav .logo {
-
             max-width:
                 205px;
 
@@ -1000,27 +705,19 @@
 
 
         .header-area .main-nav .logo img,
-
         .header-area.is-scrolled .main-nav .logo img {
-
             height:
                 58px;
         }
 
 
         .header-area .menu-trigger {
-
             display:
                 block;
         }
 
 
-        /* =====================================================
-           MOBILE MAIN NAV
-        ====================================================== */
-
         .header-area .main-nav>.nav {
-
             position:
                 absolute;
 
@@ -1075,7 +772,6 @@
 
 
         .header-area .main-nav>.nav.mobile-menu-open {
-
             display:
                 block;
 
@@ -1085,7 +781,6 @@
 
 
         .header-area .main-nav>.nav>li {
-
             display:
                 block;
 
@@ -1098,14 +793,12 @@
 
 
         .header-area .main-nav>.nav>li:last-child {
-
             border-bottom:
                 0;
         }
 
 
         .header-area .main-nav>.nav>li>a {
-
             width:
                 100%;
 
@@ -1124,18 +817,12 @@
 
 
         .header-area .main-nav>.nav>li>a::after {
-
             display:
                 none;
         }
 
 
-        /* =====================================================
-           MOBILE DROPDOWN RESET
-        ====================================================== */
-
         .header-area .main-nav .sub-menu {
-
             position:
                 static;
 
@@ -1187,28 +874,19 @@
 
 
         .header-area .main-nav .sub-menu::before {
-
             display:
                 none !important;
         }
 
 
-        /* IMPORTANT:
-           No hover dropdown behavior on touch screens */
-
         .header-area .main-nav .has-sub:hover>.sub-menu,
-
         .header-area .main-nav .has-sub:focus-within>.sub-menu {
-
             display:
                 none;
         }
 
 
-        /* Only click-created class opens mobile dropdown */
-
         .header-area .main-nav .has-sub.submenu-open>.sub-menu {
-
             display:
                 block;
 
@@ -1217,12 +895,7 @@
         }
 
 
-        /* =====================================================
-           MOBILE ARROW
-        ====================================================== */
-
         .header-area .has-sub>.submenu-toggle>.submenu-arrow {
-
             margin-top:
                 -4px;
 
@@ -1232,7 +905,6 @@
 
 
         .header-area .has-sub.submenu-open>.submenu-toggle>.submenu-arrow {
-
             margin-top:
                 3px;
 
@@ -1241,12 +913,7 @@
         }
 
 
-        /* =====================================================
-           MOBILE SUBMENU LINKS
-        ====================================================== */
-
         .header-area .main-nav .sub-menu li a {
-
             min-height:
                 42px;
 
@@ -1258,120 +925,7 @@
         }
 
 
-        /* =====================================================
-           MOBILE ACADEMIC PROGRAMS
-        ====================================================== */
-
-        .header-area .main-nav .sub-menu .has-sub>.submenu-toggle {
-
-            justify-content:
-                space-between;
-
-            padding-right:
-                13px;
-
-            background:
-                rgba(130, 178, 149, 0.09);
-        }
-
-
-        .header-area .main-nav .sub-menu .has-sub>.submenu-toggle .submenu-arrow {
-
-            margin-left:
-                auto;
-
-            margin-top:
-                -4px;
-
-            transform:
-                rotate(45deg);
-        }
-
-
-        .header-area .main-nav .sub-menu .has-sub.submenu-open>.submenu-toggle .submenu-arrow {
-
-            margin-top:
-                3px;
-
-            transform:
-                rotate(225deg);
-        }
-
-
-        /* =====================================================
-           MOBILE SECOND LEVEL
-        ====================================================== */
-
-        .header-area .main-nav .sub-menu .sub-menu {
-
-            position:
-                static;
-
-            width:
-                100%;
-
-            margin:
-                5px 0 5px 7px;
-
-            padding:
-                5px 4px 5px 12px;
-
-            visibility:
-                visible;
-
-            opacity:
-                1;
-
-            pointer-events:
-                auto;
-
-            background:
-                var(--zfi-white);
-
-            border-left:
-                2px solid var(--zfi-primary);
-        }
-
-
-        .header-area .main-nav .academic-program-menu li a {
-
-            min-height:
-                55px;
-
-            padding:
-                9px 10px 9px 22px;
-        }
-
-
-        .header-area .main-nav .academic-program-menu li a:hover {
-
-            padding-left:
-                22px;
-        }
-
-
-        .zfi-program-menu-icon {
-
-            width:
-                29px;
-
-            height:
-                29px;
-
-            flex-basis:
-                29px;
-
-            margin-left:
-                -8px;
-        }
-
-
-        /* =====================================================
-           MOBILE ACTION LINKS
-        ====================================================== */
-
         .header-area .main-nav>.nav>li.nav-action>a {
-
             justify-content:
                 center;
 
@@ -1384,7 +938,6 @@
 
 
         .header-area .main-nav>.nav>li:not(.nav-action)+li.nav-action {
-
             padding-top:
                 6px;
         }
@@ -1400,30 +953,25 @@
 
         .header-area,
         .header-area.is-scrolled {
-
             height:
                 70px;
         }
 
 
         .header-area .main-nav .logo {
-
             max-width:
                 175px;
         }
 
 
         .header-area .main-nav .logo img,
-
         .header-area.is-scrolled .main-nav .logo img {
-
             height:
                 51px;
         }
 
 
         .header-area .main-nav>.nav {
-
             top:
                 70px;
 
@@ -1441,7 +989,6 @@
     @keyframes zfiMobileMenuOpen {
 
         from {
-
             opacity:
                 0;
 
@@ -1450,7 +997,6 @@
         }
 
         to {
-
             opacity:
                 1;
 
@@ -1464,7 +1010,6 @@
     @keyframes zfiDropdownOpen {
 
         from {
-
             opacity:
                 0;
 
@@ -1473,7 +1018,6 @@
         }
 
         to {
-
             opacity:
                 1;
 
@@ -1484,17 +1028,12 @@
     }
 
 
-    /* =========================================================
-       REDUCED MOTION
-    ========================================================== */
-
     @media (prefers-reduced-motion: reduce) {
 
         .header-area,
         .header-area *,
         .header-area *::before,
         .header-area *::after {
-
             animation:
                 none !important;
 
@@ -1503,15 +1042,18 @@
         }
 
     }
-</style>
 
+</style>
 
 
 <!-- =========================================================
      HEADER START
 ========================================================= -->
 
-<header class="header-area header-sticky" id="zfi-header">
+<header
+    class="header-area header-sticky"
+    id="zfi-header"
+>
 
     <div class="container">
 
@@ -1519,36 +1061,48 @@
 
             <div class="col-12">
 
-                <nav class="main-nav" aria-label="Main navigation">
+                <nav
+                    class="main-nav"
+                    aria-label="Main navigation"
+                >
 
 
-                    <!-- =================================================
+                    <!-- =========================================
                          LOGO
-                    ================================================== -->
+                    ========================================== -->
 
-                    <a href="{{ route('home') }}" class="logo" aria-label="Zakat Foundation Institute homepage">
+                    <a
+                        href="{{ url('/') }}"
+                        class="logo"
+                        aria-label="Zakat Foundation Institute homepage"
+                    >
 
-                        <img src="{{ asset('templates/assets/images/logo/logo-zfi-zfa.png') }}"
-                            alt="Zakat Foundation Institute">
+                        <img
+                            src="{{ asset('templates/assets/images/logo/logo-zfi-zfa.png') }}"
+                            alt="Zakat Foundation Institute"
+                        >
 
                     </a>
 
 
 
-                    <!-- =================================================
-                         NAVIGATION MENU
-                    ================================================== -->
+                    <!-- =========================================
+                         NAVIGATION
+                    ========================================== -->
 
-                    <ul class="nav" id="zfi-navigation-menu">
+                    <ul
+                        class="nav"
+                        id="zfi-navigation-menu"
+                    >
 
 
-                        <!-- =============================================
+                        <!-- =====================================
                              HOME
-                        ============================================== -->
+                        ====================================== -->
 
                         <li>
 
-                            <a href="{{ route('home') }}" class="active">
+                            <a href="{{ url('/') }}">
                                 Home
                             </a>
 
@@ -1556,26 +1110,31 @@
 
 
 
-                        <!-- =============================================
+                        <!-- =====================================
                              ABOUT US
-                        ============================================== -->
+                        ====================================== -->
 
                         <li class="has-sub">
 
-                            <a href="javascript:void(0)" class="submenu-toggle" aria-expanded="false">
+                            <a
+                                href="javascript:void(0)"
+                                class="submenu-toggle"
+                                aria-expanded="false"
+                            >
 
                                 <span>
                                     About Us
                                 </span>
 
-
-                                <span class="submenu-arrow" aria-hidden="true"></span>
+                                <span
+                                    class="submenu-arrow"
+                                    aria-hidden="true"
+                                ></span>
 
                             </a>
 
 
                             <ul class="sub-menu">
-
 
                                 <li>
 
@@ -1584,10 +1143,12 @@
                                     </a>
 
                                 </li>
+
+
                                 <li>
 
-                                    <a href="{{ route('our.ommitment') }}">
-                                        Our Commitment
+                                    <a href="{{ route('message.from.chairman') }}">
+                                        Message from Chairman
                                     </a>
 
                                 </li>
@@ -1619,49 +1180,47 @@
 
                                 </li>
 
-
                             </ul>
 
                         </li>
 
 
 
-                        <!-- =============================================
+                        <!-- =====================================
                              PROGRAMS
-                        ============================================== -->
-
-
-
+                        ====================================== -->
 
                         <li class="has-sub">
 
-                            <a href="javascript:void(0)" class="submenu-toggle" aria-expanded="false">
+                            <a
+                                href="javascript:void(0)"
+                                class="submenu-toggle"
+                                aria-expanded="false"
+                            >
 
                                 <span>
                                     Programs
                                 </span>
 
-
-                                <span class="submenu-arrow" aria-hidden="true"></span>
+                                <span
+                                    class="submenu-arrow"
+                                    aria-hidden="true"
+                                ></span>
 
                             </a>
 
 
                             <ul class="sub-menu">
 
-
                                 <li>
 
                                     <a href="{{ route('graducate.certificate') }}">
 
-                                      
-
-
                                         <span class="zfi-program-menu-text">
+
                                             <strong>
                                                 Graduate Certificate
                                             </strong>
-                                          
 
                                         </span>
 
@@ -1669,11 +1228,10 @@
 
                                 </li>
 
+
                                 <li>
 
                                     <a href="{{ route('master.of.arts') }}">
-
-                                     
 
                                         <span class="zfi-program-menu-text">
 
@@ -1681,8 +1239,6 @@
                                                 Master of Arts
                                             </strong>
 
-
-                                         
                                         </span>
 
                                     </a>
@@ -1694,17 +1250,11 @@
 
                                     <a href="{{ route('doctorate.program') }}">
 
-                                       
-
-
                                         <span class="zfi-program-menu-text">
 
                                             <strong>
                                                 Professional Doctorate
                                             </strong>
-
-
-                                         
 
                                         </span>
 
@@ -1713,22 +1263,15 @@
                                 </li>
 
 
-
                                 <li>
 
                                     <a href="{{ route('fellowship.program') }}">
-
-                                      
-
 
                                         <span class="zfi-program-menu-text">
 
                                             <strong>
                                                 Fellowship
                                             </strong>
-
-
-                                            
 
                                         </span>
 
@@ -1740,20 +1283,28 @@
 
                         </li>
 
-                        <!-- =============================================
+
+
+                        <!-- =====================================
                              RESOURCES
-                        ============================================== -->
+                        ====================================== -->
 
                         <li class="has-sub">
 
-                            <a href="javascript:void(0)" class="submenu-toggle" aria-expanded="false">
+                            <a
+                                href="javascript:void(0)"
+                                class="submenu-toggle"
+                                aria-expanded="false"
+                            >
 
                                 <span>
                                     Resources
                                 </span>
 
-
-                                <span class="submenu-arrow" aria-hidden="true"></span>
+                                <span
+                                    class="submenu-arrow"
+                                    aria-hidden="true"
+                                ></span>
 
                             </a>
 
@@ -1768,24 +1319,59 @@
 
                                 </li>
 
+
+                                <li>
+
+                                    <a href="{{ url('muslim.humanitarian.review') }}">
+                                        Muslim Humanitarian Review (MHR)
+                                    </a>
+
+                                </li>
+
+
+                                <li>
+
+                                    <a href="{{ url('faculty.student.blogs') }}">
+                                        Faculty and Student Blogs
+                                    </a>
+
+                                </li>
+
+
+                                <li>
+
+                                    <a href="{{ route('alumni.index') }}">
+                                        Alumni
+                                    </a>
+
+                                </li>
+
                             </ul>
 
                         </li>
 
-                        <!-- =============================================
-                             Trainings
-                        ============================================== -->
+
+
+                        <!-- =====================================
+                             TRAININGS
+                        ====================================== -->
 
                         <li class="has-sub">
 
-                            <a href="javascript:void(0)" class="submenu-toggle" aria-expanded="false">
+                            <a
+                                href="javascript:void(0)"
+                                class="submenu-toggle"
+                                aria-expanded="false"
+                            >
 
                                 <span>
                                     Trainings
                                 </span>
 
-
-                                <span class="submenu-arrow" aria-hidden="true"></span>
+                                <span
+                                    class="submenu-arrow"
+                                    aria-hidden="true"
+                                ></span>
 
                             </a>
 
@@ -1794,11 +1380,12 @@
 
                                 <li>
 
-                                    <a href="{{ route('training.program') }}">
+                                    <a href="{{ route('professional.training.program') }}">
                                         Professional Training Programs
                                     </a>
 
                                 </li>
+
 
                                 <li>
 
@@ -1814,31 +1401,58 @@
 
 
 
-                        <!-- =============================================
-                             ALUMNI
-                        ============================================== -->
+                        <!-- =====================================
+                             WORK WITH US
+                        ====================================== -->
 
-                        <li>
+                        <li class="has-sub">
 
-                            <a href="{{ route('alumni.index') }}">
-                                Alumni
+                            <a
+                                href="javascript:void(0)"
+                                class="submenu-toggle"
+                                aria-expanded="false"
+                            >
+
+                                <span>
+                                    Work With Us
+                                </span>
+
+                                <span
+                                    class="submenu-arrow"
+                                    aria-hidden="true"
+                                ></span>
+
                             </a>
+
+
+                            <ul class="sub-menu">
+
+                                <li>
+
+                                    <a href="{{ url('/careers') }}">
+                                        Careers
+                                    </a>
+
+                                </li>
+
+
+                                <li>
+
+                                    <a href="{{ url('/volunteer-opportunities') }}">
+                                        Volunteer Opportunities
+                                    </a>
+
+                                </li>
+
+                            </ul>
 
                         </li>
 
 
 
-                        <!-- =============================================
-                             CONTACT
-                        ============================================== -->
-
-
-
-
-
-                        <!-- =============================================
+                        <!-- =====================================
                              LIBRARY
-                        ============================================== -->
+                        ====================================== -->
 
                         <li class="nav-action">
 
@@ -1850,9 +1464,9 @@
 
 
 
-                        <!-- =============================================
+                        <!-- =====================================
                              LMS
-                        ============================================== -->
+                        ====================================== -->
 
                         <li class="nav-action">
 
@@ -1862,24 +1476,28 @@
 
                         </li>
 
-
                     </ul>
 
 
 
-                    <!-- =================================================
+                    <!-- =========================================
                          MOBILE MENU BUTTON
-                    ================================================== -->
+                    ========================================== -->
 
-                    <a href="javascript:void(0)" class="menu-trigger" id="zfi-menu-trigger"
-                        aria-label="Open navigation menu" aria-expanded="false" aria-controls="zfi-navigation-menu">
+                    <a
+                        href="javascript:void(0)"
+                        class="menu-trigger"
+                        id="zfi-menu-trigger"
+                        aria-label="Open navigation menu"
+                        aria-expanded="false"
+                        aria-controls="zfi-navigation-menu"
+                    >
 
                         <span>
                             Menu
                         </span>
 
                     </a>
-
 
                 </nav>
 
@@ -1896,8 +1514,8 @@
 ========================================================= -->
 
 
-
 <script>
+
     document.addEventListener(
         "DOMContentLoaded",
         function() {
@@ -1926,11 +1544,6 @@
                 );
 
 
-
-            /* =====================================================
-               CHECK MOBILE / TABLET
-            ====================================================== */
-
             function isMobileNavigation() {
 
                 return (
@@ -1939,11 +1552,6 @@
 
             }
 
-
-
-            /* =====================================================
-               MOBILE MAIN MENU BUTTON
-            ====================================================== */
 
             menuTrigger.addEventListener(
                 "click",
@@ -1972,9 +1580,9 @@
 
                     menuTrigger.setAttribute(
                         "aria-label",
-                        menuIsOpen ?
-                        "Close navigation menu" :
-                        "Open navigation menu"
+                        menuIsOpen
+                            ? "Close navigation menu"
+                            : "Open navigation menu"
                     );
 
 
@@ -1987,11 +1595,6 @@
                 }
             );
 
-
-
-            /* =====================================================
-               CLOSE ONE SUBMENU
-            ====================================================== */
 
             function closeSubmenu(
                 submenuItem
@@ -2022,13 +1625,6 @@
 
                 }
 
-
-
-                /*
-                |--------------------------------------------------------------------------
-                | Close nested dropdowns inside it
-                |--------------------------------------------------------------------------
-                */
 
                 const childSubmenus =
                     submenuItem.querySelectorAll(
@@ -2065,11 +1661,6 @@
             }
 
 
-
-            /* =====================================================
-               CLOSE ALL SUBMENUS
-            ====================================================== */
-
             function closeAllSubmenus() {
 
                 submenuItems.forEach(
@@ -2100,11 +1691,6 @@
 
             }
 
-
-
-            /* =====================================================
-               CLOSE SIBLING MOBILE SUBMENUS
-            ====================================================== */
 
             function closeSiblingSubmenus(
                 currentItem
@@ -2144,15 +1730,6 @@
             }
 
 
-
-            /* =====================================================
-               SUBMENU CLICK
-
-               IMPORTANT:
-               Desktop = NO CLICK LOGIC
-               Mobile  = CLICK / TAP
-            ====================================================== */
-
             submenuItems.forEach(
                 function(submenuItem) {
 
@@ -2171,16 +1748,6 @@
                         "click",
                         function(event) {
 
-
-                            /*
-                            |--------------------------------------------------------------------------
-                            | DESKTOP
-                            |
-                            | Dropdown is controlled completely by CSS :hover.
-                            | Clicking is not required.
-                            |--------------------------------------------------------------------------
-                            */
-
                             if (
                                 !isMobileNavigation()
                             ) {
@@ -2191,13 +1758,6 @@
 
                             }
 
-
-
-                            /*
-                            |--------------------------------------------------------------------------
-                            | MOBILE / TABLET
-                            |--------------------------------------------------------------------------
-                            */
 
                             event.preventDefault();
 
@@ -2221,7 +1781,8 @@
                                     submenuItem
                                 );
 
-                            } else {
+                            }
+                            else {
 
                                 submenuItem.classList.add(
                                     "submenu-open"
@@ -2241,11 +1802,6 @@
                 }
             );
 
-
-
-            /* =====================================================
-               CLOSE MOBILE MENU AFTER REAL LINK
-            ====================================================== */
 
             navigationMenu.addEventListener(
                 "click",
@@ -2301,12 +1857,6 @@
             );
 
 
-
-            /* =====================================================
-               CLICK OUTSIDE
-               MOBILE ONLY
-            ====================================================== */
-
             document.addEventListener(
                 "click",
                 function(event) {
@@ -2347,11 +1897,6 @@
                 }
             );
 
-
-
-            /* =====================================================
-               ESCAPE KEY
-            ====================================================== */
 
             document.addEventListener(
                 "keydown",
@@ -2401,11 +1946,6 @@
             );
 
 
-
-            /* =====================================================
-               HEADER SCROLL EFFECT
-            ====================================================== */
-
             function updateHeaderOnScroll() {
 
                 header.classList.toggle(
@@ -2418,7 +1958,8 @@
 
             window.addEventListener(
                 "scroll",
-                updateHeaderOnScroll, {
+                updateHeaderOnScroll,
+                {
                     passive: true
                 }
             );
@@ -2427,21 +1968,9 @@
             updateHeaderOnScroll();
 
 
-
-            /* =====================================================
-               WINDOW RESIZE
-            ====================================================== */
-
             window.addEventListener(
                 "resize",
                 function() {
-
-
-                    /*
-                    |--------------------------------------------------------------------------
-                    | When returning to desktop remove all mobile states.
-                    |--------------------------------------------------------------------------
-                    */
 
                     if (
                         !isMobileNavigation()
@@ -2478,6 +2007,7 @@
 
         }
     );
+
 </script>
 
 <!-- =========================================================

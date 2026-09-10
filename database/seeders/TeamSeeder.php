@@ -4,7 +4,6 @@ namespace Database\Seeders;
 
 use App\Models\Team;
 use Illuminate\Database\Seeder;
-use Illuminate\Support\Str;
 
 class TeamSeeder extends Seeder
 {
@@ -23,13 +22,8 @@ class TeamSeeder extends Seeder
 
             [
                 'name' => 'Dr. İbrahim Özdemir',
-                'slug' => Str::slug('Dr. İbrahim Özdemir'),
                 'category' => Team::CATEGORY_MANAGEMENT,
                 'designation' => 'Executive Director',
-                'department' => 'Executive Leadership',
-                'qualification' => 'Professor of Philosophy',
-                'specialization' => 'Environmental Ethics, Islamic Thought, Intercultural Dialogue, Sustainability, Religion and Society',
-                'experience' => null,
                 'email' => null,
                 'phone' => null,
 
@@ -42,26 +36,14 @@ Prof. Dr. İbrahim Özdemir has authored several influential books and has held 
                 'image' => null,
                 'linkedin_url' => null,
                 'facebook_url' => null,
-                'twitter_url' => null,
-                'website_url' => null,
                 'display_order' => 1,
                 'is_active' => true,
             ],
 
             [
                 'name' => 'Abdullah Erol Aydin',
-                'slug' => Str::slug('Abdullah Erol Aydin'),
                 'category' => Team::CATEGORY_MANAGEMENT,
-
-                // Required by database - cannot be NULL
                 'designation' => 'Senior Leadership',
-
-                'department' => 'Leadership and Humanitarian Development',
-                'qualification' => 'Industrial Engineering and Management',
-
-                'specialization' => 'Business Development, Defense Industry, Humanitarian Initiatives, Supply Chain Management, Strategic Planning and Organizational Leadership',
-
-                'experience' => 25,
                 'email' => null,
                 'phone' => null,
 
@@ -74,24 +56,14 @@ Throughout his career, he has worked on transformational projects in diverse sec
                 'image' => null,
                 'linkedin_url' => null,
                 'facebook_url' => null,
-                'twitter_url' => null,
-                'website_url' => null,
                 'display_order' => 2,
                 'is_active' => true,
             ],
 
             [
                 'name' => 'Dr. Aisha Azhar',
-                'slug' => Str::slug('Dr. Aisha Azhar'),
                 'category' => Team::CATEGORY_MANAGEMENT,
                 'designation' => 'Dean of Academics',
-                'department' => 'Academics',
-
-                'qualification' => 'PhD and Master\'s in Public Administration, Florida State University',
-
-                'specialization' => 'Public Administration, Environmental Behavior, Disaster Management, Governance and Research',
-
-                'experience' => 19,
                 'email' => null,
                 'phone' => null,
 
@@ -100,24 +72,14 @@ Throughout his career, he has worked on transformational projects in diverse sec
                 'image' => null,
                 'linkedin_url' => null,
                 'facebook_url' => null,
-                'twitter_url' => null,
-                'website_url' => null,
                 'display_order' => 3,
                 'is_active' => true,
             ],
 
             [
                 'name' => 'Dr. Mehnaz Gul',
-                'slug' => Str::slug('Dr. Mehnaz Gul'),
                 'category' => Team::CATEGORY_MANAGEMENT,
                 'designation' => 'Director of Graduate Programs',
-                'department' => 'Graduate Programs',
-
-                'qualification' => 'PhD in Communication, Florida State University; MPhil in Public Administration, University of Bergen, Norway',
-
-                'specialization' => 'Communication, Qualitative Research Methods, Management, Leadership and Academic Program Development',
-
-                'experience' => 20,
                 'email' => null,
                 'phone' => null,
 
@@ -128,24 +90,14 @@ As the former BBA Program Coordinator and current R&D Coordinator, she has demon
                 'image' => null,
                 'linkedin_url' => null,
                 'facebook_url' => null,
-                'twitter_url' => null,
-                'website_url' => null,
                 'display_order' => 4,
                 'is_active' => true,
             ],
 
             [
                 'name' => 'Dr. Selman Kesgin',
-                'slug' => Str::slug('Dr. Selman Kesgin'),
                 'category' => Team::CATEGORY_MANAGEMENT,
                 'designation' => 'Director Research and Professional Development',
-                'department' => 'Research and Professional Development',
-
-                'qualification' => 'PhD in Migration Studies; Degrees in Education Studies and Political Science',
-
-                'specialization' => 'Philanthropy, Volunteering, Migration, Disaster Settings and Humanitarian Action',
-
-                'experience' => 10,
                 'email' => null,
                 'phone' => null,
 
@@ -160,24 +112,14 @@ He has worked as the Research Partnerships Coordinator at the Turkish Red Cresce
                 'image' => null,
                 'linkedin_url' => null,
                 'facebook_url' => null,
-                'twitter_url' => null,
-                'website_url' => null,
                 'display_order' => 5,
                 'is_active' => true,
             ],
 
             [
                 'name' => 'Sheraz Tariq',
-                'slug' => Str::slug('Sheraz Tariq'),
                 'category' => Team::CATEGORY_MANAGEMENT,
                 'designation' => 'Director Admissions & Student Services',
-                'department' => 'Admissions and Student Services',
-
-                'qualification' => 'MBA with certifications in Student Life Cycle Management',
-
-                'specialization' => 'Admissions, Financial Aid, Student Services, Donor Relations, International Student Affairs and Academic Administration',
-
-                'experience' => null,
                 'email' => null,
                 'phone' => null,
 
@@ -190,24 +132,14 @@ Key achievements include spearheading one of Pakistan\'s largest financial aid p
                 'image' => null,
                 'linkedin_url' => null,
                 'facebook_url' => null,
-                'twitter_url' => null,
-                'website_url' => null,
                 'display_order' => 6,
                 'is_active' => true,
             ],
 
             [
                 'name' => 'Shahper Ahsan',
-                'slug' => Str::slug('Shahper Ahsan'),
                 'category' => Team::CATEGORY_MANAGEMENT,
                 'designation' => 'Director of Operations',
-                'department' => 'Operations',
-
-                'qualification' => 'MPhil in Human Resource Management; MBA',
-
-                'specialization' => 'Business Development, Education Management, Student Engagement, Strategic Planning and Organizational Development',
-
-                'experience' => 14,
                 'email' => null,
                 'phone' => null,
 
@@ -222,24 +154,14 @@ With an MPhil in HRM and an MBA, Ms. Shahper has a strong grasp of both local an
                 'image' => null,
                 'linkedin_url' => null,
                 'facebook_url' => null,
-                'twitter_url' => null,
-                'website_url' => null,
                 'display_order' => 7,
                 'is_active' => true,
             ],
 
             [
                 'name' => 'Zeenat Farhat',
-                'slug' => Str::slug('Zeenat Farhat'),
                 'category' => Team::CATEGORY_MANAGEMENT,
                 'designation' => 'Project Manager',
-                'department' => 'Project Management',
-
-                'qualification' => 'Bachelor of Honors in Political Science, Government College of Ajmer; Master of Political Science, Sophia\'s Girls\' College, Ajmer',
-
-                'specialization' => 'Project Management, Political Science, Social Media Management, Content Creation and Education',
-
-                'experience' => null,
                 'email' => null,
                 'phone' => null,
 
@@ -250,23 +172,14 @@ She has experience as a Social Media Manager and Content Creator for renowned br
                 'image' => null,
                 'linkedin_url' => null,
                 'facebook_url' => null,
-                'twitter_url' => null,
-                'website_url' => null,
                 'display_order' => 8,
                 'is_active' => true,
             ],
 
             [
                 'name' => 'Usman Saqib',
-                'slug' => Str::slug('Usman Saqib'),
                 'category' => Team::CATEGORY_MANAGEMENT,
                 'designation' => 'Graphic Designer',
-                'department' => 'Creative and Design',
-                'qualification' => null,
-
-                'specialization' => 'Graphic Design, Video Editing, Adobe Photoshop, Adobe Illustrator, Canva and Filmora X',
-
-                'experience' => 8,
                 'email' => 'usman.saqib@zfinstitute.com',
                 'phone' => null,
 
@@ -277,23 +190,14 @@ Having worked extensively in the educational sector, Usman has a strong backgrou
                 'image' => null,
                 'linkedin_url' => null,
                 'facebook_url' => null,
-                'twitter_url' => null,
-                'website_url' => null,
                 'display_order' => 9,
                 'is_active' => true,
             ],
 
             [
                 'name' => 'Umer Saleem',
-                'slug' => Str::slug('Umer Saleem'),
                 'category' => Team::CATEGORY_MANAGEMENT,
                 'designation' => 'Web Developer',
-                'department' => 'Information Technology',
-                'qualification' => 'Software Engineer',
-
-                'specialization' => 'Laravel, PHP, React, WordPress, MySQL, MongoDB, Firebase, API Development, Authentication Systems and Web Application Development',
-
-                'experience' => null,
                 'email' => 'umer.saleem@zfinstitute.com',
                 'phone' => null,
 
@@ -306,31 +210,20 @@ His expertise includes developing university portals, API-driven systems, authen
                 'image' => null,
                 'linkedin_url' => null,
                 'facebook_url' => null,
-                'twitter_url' => null,
-                'website_url' => null,
                 'display_order' => 10,
                 'is_active' => true,
             ],
 
             [
                 'name' => 'S. Asad',
-                'slug' => Str::slug('S. Asad'),
                 'category' => Team::CATEGORY_MANAGEMENT,
                 'designation' => 'Coordinator - Social Media and Grants',
-                'department' => 'Social Media and Grants',
-                'qualification' => null,
-                'specialization' => 'Social Media and Grants Coordination',
-                'experience' => null,
-
                 'email' => 'Asad.fahim@zfinstitue.com',
-
                 'phone' => null,
                 'bio' => null,
                 'image' => null,
                 'linkedin_url' => null,
                 'facebook_url' => null,
-                'twitter_url' => null,
-                'website_url' => null,
                 'display_order' => 11,
                 'is_active' => true,
             ],
@@ -344,16 +237,8 @@ His expertise includes developing university portals, API-driven systems, authen
 
             [
                 'name' => 'Dr. Zainab Farhat',
-                'slug' => Str::slug('Dr. Zainab Farhat'),
                 'category' => Team::CATEGORY_FACULTY,
                 'designation' => 'Assistant Professor',
-                'department' => 'Faculty',
-
-                'qualification' => 'PhD in Public Policy, Law, and Governance, Central University of Rajasthan',
-
-                'specialization' => 'Public Policy, Law and Governance, Muslim Communities, Ghettoization, Education Access and Philanthropy',
-
-                'experience' => null,
                 'email' => 'zainab.farhat@zfinstitute.com',
                 'phone' => null,
 
@@ -364,52 +249,29 @@ Prior to joining the Zakat Foundation Institute, she gained valuable academic an
                 'image' => null,
                 'linkedin_url' => null,
                 'facebook_url' => null,
-                'twitter_url' => null,
-                'website_url' => null,
                 'display_order' => 1,
                 'is_active' => true,
             ],
 
             [
                 'name' => 'Dr. Malaika Ouacha',
-                'slug' => Str::slug('Dr. Malaika Ouacha'),
                 'category' => Team::CATEGORY_FACULTY,
                 'designation' => 'Assistant Professor',
-                'department' => 'Faculty',
-                'qualification' => null,
-                'specialization' => null,
-                'experience' => null,
-
                 'email' => 'mahmudul.haq@zfinstitute.com',
-
                 'phone' => null,
                 'bio' => null,
                 'image' => null,
                 'linkedin_url' => null,
                 'facebook_url' => null,
-                'twitter_url' => null,
-                'website_url' => null,
                 'display_order' => 2,
                 'is_active' => true,
             ],
 
             [
                 'name' => 'Dr. Ken Chitwood',
-                'slug' => Str::slug('Dr. Ken Chitwood'),
                 'category' => Team::CATEGORY_FACULTY,
-
                 'designation' => 'Member of Editorial Team for ZFI Journals',
-
-                'department' => 'Research and Editorial',
-
-                'qualification' => 'Habilitation Candidate, Department for the Study of Religion, Universität Bayreuth, Germany',
-
-                'specialization' => 'Religion, Global Studies, Interfaith Engagement, Journalism, Civic Life and Globality',
-
-                'experience' => null,
-
                 'email' => 'mahmudul.haq@zfinstitute.com',
-
                 'phone' => null,
 
                 'bio' => 'Dr. Ken Chitwood is a distinguished scholar, journalist, and researcher with extensive expertise in religion, global studies, and interfaith engagement.
@@ -421,27 +283,15 @@ Beyond academia, Ken is a prominent journalist specializing in religion and civi
                 'image' => null,
                 'linkedin_url' => null,
                 'facebook_url' => null,
-                'twitter_url' => null,
-                'website_url' => null,
                 'display_order' => 3,
                 'is_active' => true,
             ],
 
             [
                 'name' => 'Dr. Zia Obaid',
-                'slug' => Str::slug('Dr. Zia Obaid'),
                 'category' => Team::CATEGORY_FACULTY,
                 'designation' => 'Faculty',
-                'department' => 'Faculty',
-
-                'qualification' => 'PhD in Public Administration & Policy, Florida State University; MPhil in Public Administration, University of Bergen; Master\'s in Public Administration, University of Peshawar',
-
-                'specialization' => 'Public Administration, Public Policy, Development Studies, Higher Education Management, Research Leadership and Academic Administration',
-
-                'experience' => null,
-
                 'email' => 'mahmudul.haq@zfinstitute.com',
-
                 'phone' => null,
 
                 'bio' => 'Dr. Zia Obaid leads academic, administrative, and financial operations. His expertise spans policy research, development studies, and higher education management, making him a key figure in academic leadership.
@@ -457,26 +307,14 @@ He has also served as Coordinator for the PhD Program at the Institute of Manage
                 'image' => null,
                 'linkedin_url' => null,
                 'facebook_url' => null,
-                'twitter_url' => null,
-                'website_url' => null,
                 'display_order' => 4,
                 'is_active' => true,
             ],
 
             [
                 'name' => 'Dr. Amjad M. Saleem',
-                'slug' => Str::slug('Dr. Amjad M. Saleem'),
                 'category' => Team::CATEGORY_FACULTY,
-
                 'designation' => 'Associate Professor - Humanitarian Studies',
-
-                'department' => 'Humanitarian Studies',
-
-                'qualification' => 'PhD in Ethno-Politics; MBA in Management & Marketing',
-
-                'specialization' => 'Humanitarian Studies, Peacebuilding, Interfaith Dialogue, Social Entrepreneurship, Volunteering, Youth Engagement and Education Development',
-
-                'experience' => 20,
                 'email' => null,
                 'phone' => null,
 
@@ -489,8 +327,6 @@ His work focuses on translating strategy into scalable, youth-led action while d
                 'image' => null,
                 'linkedin_url' => null,
                 'facebook_url' => null,
-                'twitter_url' => null,
-                'website_url' => null,
                 'display_order' => 5,
                 'is_active' => true,
             ],
@@ -504,9 +340,11 @@ His work focuses on translating strategy into scalable, youth-led action while d
         */
 
         foreach ($teams as $team) {
+
             Team::updateOrCreate(
                 [
-                    'slug' => $team['slug'],
+                    'name' => $team['name'],
+                    'category' => $team['category'],
                 ],
                 $team
             );

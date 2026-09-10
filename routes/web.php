@@ -49,10 +49,10 @@ Route::get('/partners', [
     'Partners',
 ])->name('partners');
 
-Route::get('/our-ommitment', [
+Route::get('/Message-fromChairmain', [
     AboutController::class,
-    'OurCommitment',
-])->name('our.ommitment');
+    'MessageFromChairmain',
+])->name('message.from.chairman');
 
 /*
 |--------------------------------------------------------------------------
@@ -70,6 +70,10 @@ Route::get('/training/program', [
     'Training_program',
 ])->name('training.program');
 
+Route::get('/professional/training/program', [
+    ResourcesController::class,
+    'Professional_Training_program',
+])->name('professional.training.program');
 /*
 |--------------------------------------------------------------------------
 | Contact Route

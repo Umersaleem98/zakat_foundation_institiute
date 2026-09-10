@@ -14,27 +14,19 @@ class Team extends Model
 
     protected $fillable = [
         'name',
-        'slug',
         'category',
         'designation',
-        'department',
-        'qualification',
-        'specialization',
-        'experience',
         'email',
         'phone',
         'bio',
         'image',
         'linkedin_url',
         'facebook_url',
-        'twitter_url',
-        'website_url',
         'display_order',
         'is_active',
     ];
 
     protected $casts = [
-        'experience' => 'integer',
         'display_order' => 'integer',
         'is_active' => 'boolean',
     ];

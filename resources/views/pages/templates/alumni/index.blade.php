@@ -5,16 +5,16 @@
 <style>
 
     /* =========================================================
-       ZFI ALUMNI
-       PROFESSIONAL SPOTLIGHT SLIDER
+       ZFI ALUMNI PAGE
 
        Primary   : #0C4A79
        Secondary : #82B295
-       Accent    : #9C0E25
+       Accent    : #82B295
     ========================================================== */
 
     :root {
         --zfi-primary: #0C4A79;
+        --zfi-primary-dark: #083b61;
         --zfi-secondary: #82B295;
         --zfi-accent: #82B295;
 
@@ -230,9 +230,6 @@
     }
 
 
-   
-
-
     /* =========================================================
        SECTION TITLE
     ========================================================== */
@@ -303,11 +300,30 @@
     .zfi-button:hover {
         color: var(--zfi-white) !important;
 
-        background: var(--zfi-accent);
+        background: var(--zfi-secondary);
 
-        border-color: var(--zfi-accent);
+        border-color: var(--zfi-secondary);
 
         transform: translateY(-2px);
+    }
+
+
+    .zfi-button-outline {
+        color: var(--zfi-primary) !important;
+
+        background: transparent;
+
+        border-color:
+            rgba(12, 74, 121, 0.28);
+    }
+
+
+    .zfi-button-outline:hover {
+        color: var(--zfi-white) !important;
+
+        background: var(--zfi-primary);
+
+        border-color: var(--zfi-primary);
     }
 
 
@@ -335,10 +351,6 @@
     }
 
 
-    /* =========================================================
-       INTRODUCTION RIGHT
-    ========================================================== */
-
     .zfi-alumni-intro-copy {
         padding-left: 35px;
 
@@ -359,7 +371,6 @@
 
     /* =========================================================
        STATISTICS
-       CLEAN / NO CARDS
     ========================================================== */
 
     .zfi-alumni-stats {
@@ -420,6 +431,690 @@
 
         font-size: 13px;
         font-weight: 600;
+    }
+
+
+    /* =========================================================
+       NEW - ALUMNI SUCCESS STORIES OVERVIEW
+    ========================================================== */
+
+    .zfi-success-overview {
+        position: relative;
+
+        padding: 90px 0;
+
+        overflow: hidden;
+
+        background: var(--zfi-light);
+    }
+
+
+    .zfi-success-overview::before {
+        content: "";
+
+        position: absolute;
+
+        top: -130px;
+        right: -130px;
+
+        width: 320px;
+        height: 320px;
+
+        border:
+            1px solid rgba(130, 178, 149, 0.13);
+
+        border-radius: 50%;
+    }
+
+
+    .zfi-success-heading {
+        max-width: 800px;
+
+        margin:
+            0 auto 45px;
+
+        text-align: center;
+    }
+
+
+    .zfi-success-heading .zfi-section-description {
+        margin:
+            0 auto;
+    }
+
+
+    .zfi-success-grid .row {
+        align-items: stretch;
+    }
+
+
+    .zfi-success-column {
+        display: flex;
+    }
+
+
+    .zfi-success-card {
+        position: relative;
+
+        width: 100%;
+        height: 100%;
+
+        padding: 32px 28px;
+
+        overflow: hidden;
+
+        background: var(--zfi-white);
+
+        border:
+            1px solid var(--zfi-border);
+
+        border-radius: 16px;
+
+        box-shadow:
+            0 10px 30px rgba(12, 74, 121, 0.05);
+
+        transition:
+            transform 0.3s ease,
+            box-shadow 0.3s ease,
+            border-color 0.3s ease;
+    }
+
+
+    .zfi-success-card:hover {
+        transform:
+            translateY(-6px);
+
+        border-color:
+            rgba(130, 178, 149, 0.65);
+
+        box-shadow:
+            0 18px 40px rgba(12, 74, 121, 0.10);
+    }
+
+
+    .zfi-success-card::after {
+        content: "";
+
+        position: absolute;
+
+        right: 28px;
+        bottom: 0;
+        left: 28px;
+
+        height: 4px;
+
+        background:
+            var(--zfi-secondary);
+
+        transform:
+            scaleX(0);
+
+        transform-origin: left;
+
+        transition:
+            transform 0.3s ease;
+    }
+
+
+    .zfi-success-card:hover::after {
+        transform:
+            scaleX(1);
+    }
+
+
+    .zfi-success-icon {
+        width: 54px;
+        height: 54px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        margin-bottom: 20px;
+
+        color: var(--zfi-primary);
+
+        background:
+            var(--zfi-soft-green);
+
+        border:
+            1px solid rgba(130, 178, 149, 0.25);
+
+        border-radius: 13px;
+
+        font-size: 18px;
+
+        transition:
+            background-color 0.3s ease,
+            color 0.3s ease;
+    }
+
+
+    .zfi-success-card:hover
+    .zfi-success-icon {
+        color: var(--zfi-white);
+
+        background:
+            var(--zfi-primary);
+    }
+
+
+    .zfi-success-card h3 {
+        margin:
+            0 0 11px;
+
+        color:
+            var(--zfi-primary);
+
+        font-size: 20px;
+        font-weight: 700;
+        line-height: 1.4;
+    }
+
+
+    .zfi-success-card p {
+        margin: 0;
+
+        color:
+            var(--zfi-text);
+
+        font-size: 13.5px;
+        line-height: 1.8;
+    }
+
+
+    /* =========================================================
+       NEW - ALUMNI PORTAL
+    ========================================================== */
+
+    .zfi-alumni-portal-section {
+        padding:
+            90px 0;
+
+        background:
+            var(--zfi-white);
+    }
+
+
+    .zfi-alumni-portal {
+        position: relative;
+
+        overflow: hidden;
+
+        padding:
+            55px;
+
+        background:
+            var(--zfi-primary);
+
+        border-radius: 22px;
+
+        box-shadow:
+            0 20px 48px rgba(12, 74, 121, 0.17);
+    }
+
+
+    .zfi-alumni-portal::before {
+        content: "";
+
+        position: absolute;
+
+        top: -120px;
+        right: -100px;
+
+        width: 310px;
+        height: 310px;
+
+        border:
+            1px solid rgba(255, 255, 255, 0.10);
+
+        border-radius: 50%;
+    }
+
+
+    .zfi-alumni-portal::after {
+        content: "";
+
+        position: absolute;
+
+        right: 0;
+        bottom: 0;
+        left: 0;
+
+        height: 5px;
+
+        background:
+            linear-gradient(
+                90deg,
+                var(--zfi-secondary),
+                rgba(255, 255, 255, 0.35),
+                var(--zfi-secondary)
+            );
+    }
+
+
+    .zfi-alumni-portal-content,
+    .zfi-alumni-portal-features {
+        position: relative;
+        z-index: 2;
+    }
+
+
+    .zfi-portal-label {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+
+        margin-bottom: 12px;
+
+        color:
+            var(--zfi-secondary);
+
+        font-size: 11px;
+        font-weight: 700;
+
+        letter-spacing: 1.3px;
+
+        text-transform: uppercase;
+    }
+
+
+    .zfi-alumni-portal-content h2 {
+        margin:
+            0 0 17px;
+
+        color:
+            var(--zfi-white);
+
+        font-size:
+            clamp(30px, 4vw, 42px);
+
+        font-weight: 700;
+        line-height: 1.25;
+    }
+
+
+    .zfi-alumni-portal-content p {
+        max-width: 620px;
+
+        margin:
+            0 0 25px;
+
+        color:
+            rgba(255, 255, 255, 0.76);
+
+        font-size: 15px;
+        line-height: 1.85;
+    }
+
+
+    .zfi-portal-button {
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+
+        padding:
+            13px 20px;
+
+        color:
+            var(--zfi-primary) !important;
+
+        background:
+            var(--zfi-secondary);
+
+        border:
+            1px solid var(--zfi-secondary);
+
+        border-radius: 8px;
+
+        font-size: 12px;
+        font-weight: 700;
+
+        text-decoration:
+            none !important;
+
+        transition:
+            background-color 0.3s ease,
+            transform 0.3s ease;
+    }
+
+
+    .zfi-portal-button:hover {
+        color:
+            var(--zfi-primary) !important;
+
+        background:
+            var(--zfi-white);
+
+        transform:
+            translateY(-2px);
+    }
+
+
+    .zfi-alumni-portal-features {
+        display: grid;
+
+        gap: 14px;
+    }
+
+
+    .zfi-portal-feature {
+        display: grid;
+
+        grid-template-columns:
+            42px minmax(0, 1fr);
+
+        align-items: center;
+
+        gap: 13px;
+
+        padding:
+            15px 0;
+
+        border-bottom:
+            1px solid rgba(255, 255, 255, 0.13);
+    }
+
+
+    .zfi-portal-feature:last-child {
+        border-bottom: 0;
+    }
+
+
+    .zfi-portal-feature-icon {
+        width: 42px;
+        height: 42px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        color:
+            var(--zfi-primary);
+
+        background:
+            var(--zfi-secondary);
+
+        border-radius: 10px;
+
+        font-size: 14px;
+    }
+
+
+    .zfi-portal-feature h4 {
+        margin:
+            0 0 3px;
+
+        color:
+            var(--zfi-white);
+
+        font-size: 15px;
+        font-weight: 700;
+    }
+
+
+    .zfi-portal-feature p {
+        margin: 0;
+
+        color:
+            rgba(255, 255, 255, 0.66);
+
+        font-size: 12px;
+        line-height: 1.65;
+    }
+
+
+    /* =========================================================
+       NEW - VIRTUAL MEETUPS & WEBINARS
+    ========================================================== */
+
+    .zfi-alumni-events {
+        padding:
+            90px 0;
+
+        background:
+            var(--zfi-light);
+    }
+
+
+    .zfi-alumni-events-heading {
+        max-width: 800px;
+
+        margin:
+            0 auto 45px;
+
+        text-align: center;
+    }
+
+
+    .zfi-alumni-events-heading
+    .zfi-section-description {
+        margin:
+            0 auto;
+    }
+
+
+    .zfi-event-column {
+        display: flex;
+    }
+
+
+    .zfi-event-card {
+        width: 100%;
+        height: 100%;
+
+        padding:
+            30px 27px;
+
+        background:
+            var(--zfi-white);
+
+        border:
+            1px solid var(--zfi-border);
+
+        border-radius: 16px;
+
+        box-shadow:
+            0 10px 30px rgba(12, 74, 121, 0.05);
+
+        transition:
+            transform 0.3s ease,
+            box-shadow 0.3s ease;
+    }
+
+
+    .zfi-event-card:hover {
+        transform:
+            translateY(-5px);
+
+        box-shadow:
+            0 18px 38px rgba(12, 74, 121, 0.10);
+    }
+
+
+    .zfi-event-icon {
+        width: 52px;
+        height: 52px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        margin-bottom: 18px;
+
+        color:
+            var(--zfi-white);
+
+        background:
+            var(--zfi-primary);
+
+        border-radius: 12px;
+
+        font-size: 17px;
+    }
+
+
+    .zfi-event-card h3 {
+        margin:
+            0 0 10px;
+
+        color:
+            var(--zfi-primary);
+
+        font-size: 20px;
+        font-weight: 700;
+    }
+
+
+    .zfi-event-card p {
+        margin:
+            0 0 16px;
+
+        color:
+            var(--zfi-text);
+
+        font-size: 13.5px;
+        line-height: 1.8;
+    }
+
+
+    .zfi-event-meta {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+
+        color:
+            var(--zfi-muted);
+
+        font-size: 11px;
+        font-weight: 600;
+    }
+
+
+    .zfi-event-meta i {
+        color:
+            var(--zfi-secondary);
+    }
+
+
+    /* =========================================================
+       NEW - OPPORTUNITIES & NETWORKING
+    ========================================================== */
+
+    .zfi-opportunities-section {
+        padding:
+            90px 0;
+
+        background:
+            var(--zfi-white);
+    }
+
+
+    .zfi-opportunities-wrapper {
+        display: grid;
+
+        grid-template-columns:
+            minmax(0, 0.9fr)
+            minmax(0, 1.1fr);
+
+        gap: 55px;
+
+        align-items: center;
+    }
+
+
+    .zfi-opportunities-intro {
+        max-width: 520px;
+    }
+
+
+    .zfi-opportunities-intro p {
+        margin:
+            0 0 24px;
+
+        color:
+            var(--zfi-text);
+
+        font-size: 15px;
+        line-height: 1.85;
+    }
+
+
+    .zfi-opportunities-list {
+        display: grid;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 16px;
+    }
+
+
+    .zfi-opportunity-item {
+        position: relative;
+
+        padding:
+            25px 22px;
+
+        background:
+            var(--zfi-light);
+
+        border:
+            1px solid var(--zfi-border);
+
+        border-radius: 14px;
+
+        transition:
+            background-color 0.3s ease,
+            border-color 0.3s ease,
+            transform 0.3s ease;
+    }
+
+
+    .zfi-opportunity-item:hover {
+        transform:
+            translateY(-4px);
+
+        background:
+            var(--zfi-soft-green);
+
+        border-color:
+            rgba(130, 178, 149, 0.55);
+    }
+
+
+    .zfi-opportunity-item i {
+        display: block;
+
+        margin-bottom: 14px;
+
+        color:
+            var(--zfi-primary);
+
+        font-size: 20px;
+    }
+
+
+    .zfi-opportunity-item h4 {
+        margin:
+            0 0 8px;
+
+        color:
+            var(--zfi-primary);
+
+        font-size: 16px;
+        font-weight: 700;
+    }
+
+
+    .zfi-opportunity-item p {
+        margin: 0;
+
+        color:
+            var(--zfi-text);
+
+        font-size: 12.5px;
+        line-height: 1.7;
     }
 
 
@@ -523,7 +1218,7 @@
 
 
     /* =========================================================
-       SLIDER ROOT
+       SLIDER
     ========================================================== */
 
     .zfi-alumni-slider {
@@ -555,10 +1250,6 @@
     }
 
 
-    /* =========================================================
-       EACH SLIDE
-    ========================================================== */
-
     .zfi-alumni-slide {
         width: 100%;
         min-width: 100%;
@@ -568,11 +1259,7 @@
 
 
     /* =========================================================
-       PROFESSIONAL SPOTLIGHT LAYOUT
-
-       LEFT    = SMALL NORMAL IMAGE
-       CENTER  = PROFILE
-       RIGHT   = STORY
+       SPOTLIGHT
     ========================================================== */
 
     .zfi-alumni-spotlight {
@@ -610,8 +1297,7 @@
 
         padding: 42px 30px;
 
-        background:
-            #eef3f5;
+        background: #eef3f5;
     }
 
 
@@ -630,10 +1316,6 @@
             var(--zfi-border);
     }
 
-
-    /* =========================================================
-       NORMAL IMAGE SIZE
-    ========================================================== */
 
     .zfi-alumni-photo {
         position: relative;
@@ -669,10 +1351,6 @@
     }
 
 
-    /* =========================================================
-       INITIALS
-    ========================================================== */
-
     .zfi-alumni-photo-placeholder {
         width: 100%;
         height: 100%;
@@ -696,10 +1374,6 @@
         letter-spacing: 3px;
     }
 
-
-    /* =========================================================
-       COHORT LABEL
-    ========================================================== */
 
     .zfi-alumni-cohort {
         position: absolute;
@@ -756,10 +1430,6 @@
     }
 
 
-    /* =========================================================
-       ALUMNI NAME
-    ========================================================== */
-
     .zfi-alumni-name {
         margin: 0 0 12px;
 
@@ -772,10 +1442,6 @@
         letter-spacing: -0.3px;
     }
 
-
-    /* =========================================================
-       JOB
-    ========================================================== */
 
     .zfi-alumni-job {
         margin: 0 0 5px;
@@ -804,10 +1470,6 @@
         color: var(--zfi-secondary);
     }
 
-
-    /* =========================================================
-       PROFILE INFORMATION
-    ========================================================== */
 
     .zfi-alumni-profile-info {
         display: grid;
@@ -918,10 +1580,6 @@
     }
 
 
-    /* =========================================================
-       STORY LABEL
-    ========================================================== */
-
     .zfi-alumni-story-label {
         position: relative;
         z-index: 2;
@@ -944,13 +1602,6 @@
     }
 
 
- 
-
-
-    /* =========================================================
-       STORY TITLE
-    ========================================================== */
-
     .zfi-alumni-story-title {
         position: relative;
         z-index: 2;
@@ -969,10 +1620,6 @@
     }
 
 
-    /* =========================================================
-       SHORT DESCRIPTION
-    ========================================================== */
-
     .zfi-alumni-story-lead {
         position: relative;
         z-index: 2;
@@ -988,13 +1635,6 @@
         line-height: 1.8;
     }
 
-
-    /* =========================================================
-       CONTROLLED STORY AREA
-
-       Keeps every slide visually balanced even
-       when one story is much longer.
-    ========================================================== */
 
     .zfi-alumni-story-scroll {
         position: relative;
@@ -1046,10 +1686,6 @@
     }
 
 
-    /* =========================================================
-       QUOTE
-    ========================================================== */
-
     .zfi-alumni-quote {
         position: relative;
         z-index: 2;
@@ -1075,7 +1711,7 @@
 
 
     /* =========================================================
-       NAVIGATION BAR
+       SLIDER NAVIGATION
     ========================================================== */
 
     .zfi-slider-navigation {
@@ -1091,10 +1727,6 @@
         margin-top: 28px;
     }
 
-
-    /* =========================================================
-       ARROWS
-    ========================================================== */
 
     .zfi-slider-arrows {
         display: flex;
@@ -1148,10 +1780,6 @@
     }
 
 
-    /* =========================================================
-       PROGRESS
-    ========================================================== */
-
     .zfi-slider-progress {
         position: relative;
 
@@ -1180,10 +1808,6 @@
     }
 
 
-    /* =========================================================
-       NAVIGATION RIGHT
-    ========================================================== */
-
     .zfi-slider-right {
         display: flex;
         align-items: center;
@@ -1192,10 +1816,6 @@
         gap: 15px;
     }
 
-
-    /* =========================================================
-       DOTS
-    ========================================================== */
 
     .zfi-slider-dots {
         display: flex;
@@ -1233,10 +1853,6 @@
         border-radius: 20px;
     }
 
-
-    /* =========================================================
-       PAUSE BUTTON
-    ========================================================== */
 
     .zfi-slider-pause {
         min-height: 38px;
@@ -1415,6 +2031,11 @@
                 35px 30px;
         }
 
+
+        .zfi-alumni-portal {
+            padding: 45px;
+        }
+
     }
 
 
@@ -1443,14 +2064,6 @@
             align-items: flex-start;
         }
 
-
-        /*
-        |--------------------------------------------------------------------------
-        | Tablet:
-        | Image and profile become one upper row.
-        | Story stays full width below.
-        |--------------------------------------------------------------------------
-        */
 
         .zfi-alumni-spotlight {
             grid-template-columns:
@@ -1495,6 +2108,19 @@
             max-height: 210px;
         }
 
+
+        .zfi-opportunities-wrapper {
+            grid-template-columns:
+                1fr;
+
+            gap: 35px;
+        }
+
+
+        .zfi-opportunities-intro {
+            max-width: 700px;
+        }
+
     }
 
 
@@ -1521,15 +2147,15 @@
 
 
         .zfi-section,
-        .zfi-alumni-stories {
+        .zfi-alumni-stories,
+        .zfi-success-overview,
+        .zfi-alumni-portal-section,
+        .zfi-alumni-events,
+        .zfi-opportunities-section {
             padding:
                 62px 0;
         }
 
-
-        /* =====================================================
-           INTRO
-        ====================================================== */
 
         .zfi-alumni-intro-copy {
             margin-top: 25px;
@@ -1542,10 +2168,6 @@
             font-size: 15px;
         }
 
-
-        /* =====================================================
-           STATS
-        ====================================================== */
 
         .zfi-alumni-stats {
             grid-template-columns:
@@ -1564,10 +2186,6 @@
         }
 
 
-        /* =====================================================
-           HEADER
-        ====================================================== */
-
         .zfi-stories-header {
             align-items: flex-start;
 
@@ -1577,20 +2195,12 @@
         }
 
 
-        /* =====================================================
-           SLIDE
-        ====================================================== */
-
         .zfi-alumni-spotlight {
             display: block;
 
             min-height: auto;
         }
 
-
-        /* =====================================================
-           PHOTO
-        ====================================================== */
 
         .zfi-alumni-photo-column {
             min-height: auto;
@@ -1624,10 +2234,6 @@
         }
 
 
-        /* =====================================================
-           PROFILE
-        ====================================================== */
-
         .zfi-alumni-profile-column {
             min-height: auto;
 
@@ -1651,10 +2257,6 @@
                 repeat(2, minmax(0, 1fr));
         }
 
-
-        /* =====================================================
-           STORY
-        ====================================================== */
 
         .zfi-alumni-story-column {
             min-height: auto;
@@ -1683,10 +2285,6 @@
             margin-top: 22px;
         }
 
-
-        /* =====================================================
-           NAVIGATION
-        ====================================================== */
 
         .zfi-slider-navigation {
             grid-template-columns:
@@ -1721,9 +2319,24 @@
         }
 
 
-        /* =====================================================
-           FINAL
-        ====================================================== */
+        .zfi-alumni-portal {
+            padding:
+                35px 27px;
+
+            border-radius: 17px;
+        }
+
+
+        .zfi-alumni-portal-features {
+            margin-top: 35px;
+        }
+
+
+        .zfi-opportunities-list {
+            grid-template-columns:
+                1fr;
+        }
+
 
         .zfi-final-section {
             padding:
@@ -1817,6 +2430,25 @@
             display: none;
         }
 
+
+        .zfi-success-card,
+        .zfi-event-card,
+        .zfi-opportunity-item {
+            padding:
+                25px 20px;
+        }
+
+
+        .zfi-alumni-portal {
+            padding:
+                30px 21px;
+        }
+
+
+        .zfi-alumni-portal-content h2 {
+            font-size: 29px;
+        }
+
     }
 
 
@@ -1827,8 +2459,12 @@
     @media (prefers-reduced-motion: reduce) {
 
         .zfi-alumni-slider-track,
-        .zfi-slider-progress-bar {
-            transition: none !important;
+        .zfi-slider-progress-bar,
+        .zfi-success-card,
+        .zfi-event-card,
+        .zfi-opportunity-item {
+            transition:
+                none !important;
         }
 
     }
@@ -1866,11 +2502,9 @@
                         Home
                     </a>
 
-
                     <span class="separator">
                         /
                     </span>
-
 
                     <strong>
                         Alumni
@@ -1899,12 +2533,253 @@
 
 
 
-   
+    {{-- =========================================================
+         INTRODUCTION / ABOUT OUR ALUMNI
+    ========================================================== --}}
+
+    <section class="zfi-alumni-intro zfi-bg-white">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-lg-5">
+
+                    <div class="zfi-alumni-intro-main">
+
+                        <span class="zfi-section-label">
+                            A Community of Change-Makers
+                        </span>
+
+
+                        <h2 class="zfi-section-title">
+                            Leadership Beyond the Classroom
+                        </h2>
+
+
+                        <p>
+                            ZFI graduates apply their academic
+                            knowledge, professional experience,
+                            and commitment to service across
+                            diverse communities and institutions.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-7">
+
+                    <div class="zfi-alumni-intro-copy">
+
+                        <p>
+                            ZFI alumni contribute to humanitarian aid,
+                            philanthropy, nonprofit leadership, research,
+                            education, healthcare, social justice, and
+                            community development across the world.
+                            Their stories demonstrate how education
+                            rooted in purpose can strengthen organizations
+                            and improve lives.
+                        </p>
+
+                    </div>
+
+
+                    <div class="zfi-alumni-stats">
+
+                        <div class="zfi-stat">
+
+                            <strong>
+                                {{ $alumni->count() }}
+                            </strong>
+
+                            <span>
+                                Featured Fellows
+                            </span>
+
+                        </div>
+
+
+                        <div class="zfi-stat">
+
+                            <strong>
+                                {{
+                                    $alumni
+                                        ->pluck('location')
+                                        ->filter()
+                                        ->unique()
+                                        ->count()
+                                }}
+                            </strong>
+
+                            <span>
+                                Locations Represented
+                            </span>
+
+                        </div>
+
+
+                        <div class="zfi-stat">
+
+                            <strong>
+                                {{ $graduationYears->count() }}
+                            </strong>
+
+                            <span>
+                                Featured Cohorts
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
 
 
 
     {{-- =========================================================
-         ALUMNI STORIES
+         NEW SECTION
+         OUR ALUMNI SUCCESS STORIES
+    ========================================================== --}}
+
+    <section class="zfi-success-overview">
+
+        <div class="container">
+
+            <div class="zfi-success-heading">
+
+                <span class="zfi-section-label">
+                    Our Alumni
+                </span>
+
+
+                <h2 class="zfi-section-title">
+                    Success Stories That Inspire
+                </h2>
+
+
+                <p class="zfi-section-description">
+                    Our alumni carry the ZFI mission into
+                    institutions and communities around the world.
+                    Their professional journeys demonstrate how
+                    education, ethical leadership, and service can
+                    create meaningful and lasting impact.
+                </p>
+
+            </div>
+
+
+            <div class="zfi-success-grid">
+
+                <div class="row g-4">
+
+                    <div class="col-lg-4 col-md-6 zfi-success-column">
+
+                        <article class="zfi-success-card">
+
+                            <div class="zfi-success-icon">
+                                <i
+                                    class="fa fa-globe"
+                                    aria-hidden="true"
+                                ></i>
+                            </div>
+
+
+                            <h3>
+                                Global Leadership
+                            </h3>
+
+
+                            <p>
+                                ZFI alumni contribute to humanitarian,
+                                philanthropic, academic, and nonprofit
+                                organizations across diverse regions,
+                                bringing purpose-driven leadership into
+                                their professional work.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+
+                    <div class="col-lg-4 col-md-6 zfi-success-column">
+
+                        <article class="zfi-success-card">
+
+                            <div class="zfi-success-icon">
+                                <i
+                                    class="fa fa-users"
+                                    aria-hidden="true"
+                                ></i>
+                            </div>
+
+
+                            <h3>
+                                Community Impact
+                            </h3>
+
+
+                            <p>
+                                Alumni apply their knowledge to strengthen
+                                communities, improve institutions, expand
+                                access to opportunity, and respond to
+                                complex social and humanitarian needs.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+
+                    <div class="col-lg-4 col-md-6 zfi-success-column">
+
+                        <article class="zfi-success-card">
+
+                            <div class="zfi-success-icon">
+                                <i
+                                    class="fa fa-lightbulb-o"
+                                    aria-hidden="true"
+                                ></i>
+                            </div>
+
+
+                            <h3>
+                                Knowledge in Action
+                            </h3>
+
+
+                            <p>
+                                The ZFI alumni experience extends beyond
+                                academic achievement by encouraging
+                                graduates to translate learning into
+                                responsible practice, innovation, and
+                                meaningful service.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    {{-- =========================================================
+         ALUMNI STORIES SLIDER
     ========================================================== --}}
 
     <section
@@ -1913,11 +2788,6 @@
     >
 
         <div class="container">
-
-
-            {{-- =================================================
-                 SECTION HEADER
-            ================================================== --}}
 
             <div class="zfi-stories-header">
 
@@ -1969,7 +2839,6 @@
                             class="zfi-slider-counter-total"
                             id="zfiAlumniTotal"
                         >
-
                             {{
                                 str_pad(
                                     $alumni->count(),
@@ -1978,7 +2847,6 @@
                                     STR_PAD_LEFT
                                 )
                             }}
-
                         </span>
 
                     </div>
@@ -1988,10 +2856,6 @@
             </div>
 
 
-
-            {{-- =================================================
-                 SLIDER
-            ================================================== --}}
 
             @if ($alumni->count() > 0)
 
@@ -2017,12 +2881,6 @@
 
                                 @php
 
-                                    /*
-                                    |--------------------------------------------------------------------------
-                                    | Generate Initials
-                                    |--------------------------------------------------------------------------
-                                    */
-
                                     $initials = collect(
                                         preg_split(
                                             '/\s+/',
@@ -2044,12 +2902,6 @@
                                         ->implode('');
 
 
-                                    /*
-                                    |--------------------------------------------------------------------------
-                                    | Slide Number
-                                    |--------------------------------------------------------------------------
-                                    */
-
                                     $slideNumber = str_pad(
                                         $index + 1,
                                         2,
@@ -2070,9 +2922,7 @@
                                     <div class="zfi-alumni-spotlight">
 
 
-                                        {{-- =====================================
-                                             IMAGE COLUMN
-                                        ====================================== --}}
+                                        {{-- IMAGE COLUMN --}}
 
                                         <div class="zfi-alumni-photo-column">
 
@@ -2126,9 +2976,7 @@
 
 
 
-                                        {{-- =====================================
-                                             PROFILE COLUMN
-                                        ====================================== --}}
+                                        {{-- PROFILE COLUMN --}}
 
                                         <div class="zfi-alumni-profile-column">
 
@@ -2141,38 +2989,24 @@
 
 
                                             <h3 class="zfi-alumni-name">
-
                                                 {{ $item->name }}
-
                                             </h3>
 
-
-                                            {{-- =================================
-                                                 JOB TITLE
-                                            ================================== --}}
 
                                             @if ($item->job_title)
 
                                                 <p class="zfi-alumni-job">
-
                                                     {{ $item->job_title }}
-
                                                 </p>
 
                                             @elseif ($item->department)
 
                                                 <p class="zfi-alumni-job">
-
                                                     {{ $item->department }}
-
                                                 </p>
 
                                             @endif
 
-
-                                            {{-- =================================
-                                                 COMPANY
-                                            ================================== --}}
 
                                             @if ($item->company)
 
@@ -2193,21 +3027,14 @@
                                             )
 
                                                 <p class="zfi-alumni-company">
-
                                                     {{ $item->department }}
-
                                                 </p>
 
                                             @endif
 
 
 
-                                            {{-- =================================
-                                                 PROFILE INFORMATION
-                                            ================================== --}}
-
                                             <div class="zfi-alumni-profile-info">
-
 
                                                 @if ($item->program)
 
@@ -2238,7 +3065,6 @@
                                                     </div>
 
                                                 @endif
-
 
 
                                                 @if ($item->graduation_year)
@@ -2272,7 +3098,6 @@
                                                 @endif
 
 
-
                                                 @if ($item->location)
 
                                                     <div class="zfi-alumni-profile-item">
@@ -2302,7 +3127,6 @@
                                                     </div>
 
                                                 @endif
-
 
 
                                                 @if (
@@ -2344,9 +3168,7 @@
 
 
 
-                                        {{-- =====================================
-                                             STORY COLUMN
-                                        ====================================== --}}
+                                        {{-- STORY COLUMN --}}
 
                                         <div class="zfi-alumni-story-column">
 
@@ -2355,17 +3177,10 @@
                                             </span>
 
 
-
-                                            {{-- =================================
-                                                 STORY TITLE
-                                            ================================== --}}
-
                                             @if ($item->story_title)
 
                                                 <h4 class="zfi-alumni-story-title">
-
                                                     {{ $item->story_title }}
-
                                                 </h4>
 
                                             @else
@@ -2380,17 +3195,10 @@
                                             @endif
 
 
-
-                                            {{-- =================================
-                                                 SHORT DESCRIPTION
-                                            ================================== --}}
-
                                             @if ($item->short_description)
 
                                                 <p class="zfi-alumni-story-lead">
-
                                                     {{ $item->short_description }}
-
                                                 </p>
 
                                             @elseif (!$item->story)
@@ -2410,17 +3218,11 @@
                                             @endif
 
 
-
-                                            {{-- =================================
-                                                 FULL STORY
-                                            ================================== --}}
-
                                             @if ($item->story)
 
                                                 <div class="zfi-alumni-story-scroll">
 
                                                     <p>
-
                                                         {!!
                                                             nl2br(
                                                                 e(
@@ -2428,7 +3230,6 @@
                                                                 )
                                                             )
                                                         !!}
-
                                                     </p>
 
                                                 </div>
@@ -2445,11 +3246,6 @@
 
                                             @endif
 
-
-
-                                            {{-- =================================
-                                                 QUOTE
-                                            ================================== --}}
 
                                             @if ($item->quote)
 
@@ -2475,16 +3271,9 @@
 
 
 
-                    {{-- =================================================
-                         SLIDER NAVIGATION
-                    ================================================== --}}
+                    {{-- SLIDER NAVIGATION --}}
 
                     <div class="zfi-slider-navigation">
-
-
-                        {{-- =============================================
-                             PREVIOUS / NEXT
-                        ============================================== --}}
 
                         <div class="zfi-slider-arrows">
 
@@ -2520,11 +3309,6 @@
                         </div>
 
 
-
-                        {{-- =============================================
-                             PROGRESS
-                        ============================================== --}}
-
                         <div
                             class="zfi-slider-progress"
                             aria-hidden="true"
@@ -2538,13 +3322,7 @@
                         </div>
 
 
-
-                        {{-- =============================================
-                             DOTS + PAUSE
-                        ============================================== --}}
-
                         <div class="zfi-slider-right">
-
 
                             <div
                                 class="zfi-slider-dots"
@@ -2567,7 +3345,6 @@
                                 @endforeach
 
                             </div>
-
 
 
                             @if ($alumni->count() > 1)
@@ -2598,13 +3375,7 @@
 
                 </div>
 
-
             @else
-
-
-                {{-- =================================================
-                     EMPTY
-                ================================================== --}}
 
                 <div class="zfi-alumni-empty">
 
@@ -2633,116 +3404,187 @@
     </section>
 
 
- {{-- =========================================================
-         INTRODUCTION
+
+    {{-- =========================================================
+         NEW SECTION
+         DEDICATED ALUMNI PORTAL
     ========================================================== --}}
 
-    <section class="zfi-alumni-intro zfi-bg-white">
+    <section class="zfi-alumni-portal-section">
 
         <div class="container">
 
-            <div class="row align-items-center">
+            <div class="zfi-alumni-portal">
 
-                {{-- =============================================
-                     LEFT
-                ============================================== --}}
+                <div class="row align-items-center">
 
-                <div class="col-lg-5">
+                    <div class="col-lg-6 mb-5 mb-lg-0">
 
-                    <div class="zfi-alumni-intro-main">
+                        <div class="zfi-alumni-portal-content">
 
-                        <span class="zfi-section-label">
-                            A Community of Change-Makers
-                        </span>
+                            <span class="zfi-portal-label">
 
+                                <i
+                                    class="fa fa-user-circle"
+                                    aria-hidden="true"
+                                ></i>
 
-                        <h2 class="zfi-section-title">
-                            Leadership Beyond the Classroom
-                        </h2>
-
-
-                        <p>
-                            ZFI graduates apply their academic
-                            knowledge, professional experience,
-                            and commitment to service across
-                            diverse communities and institutions.
-                        </p>
-
-                    </div>
-
-                </div>
-
-
-                {{-- =============================================
-                     RIGHT
-                ============================================== --}}
-
-                <div class="col-lg-7">
-
-                    <div class="zfi-alumni-intro-copy">
-
-                        <p>
-                            ZFI alumni contribute to humanitarian aid,
-                            philanthropy, nonprofit leadership, research,
-                            education, healthcare, social justice, and
-                            community development across the world.
-                            Their stories demonstrate how education
-                            rooted in purpose can strengthen organizations
-                            and improve lives.
-                        </p>
-
-                    </div>
-
-
-                    {{-- =========================================
-                         STATISTICS
-                    ========================================== --}}
-
-                    <div class="zfi-alumni-stats">
-
-                        <div class="zfi-stat">
-
-                            <strong>
-                                {{ $alumni->count() }}
-                            </strong>
-
-                            <span>
-                                Featured Fellows
+                                Alumni Community
                             </span>
+
+
+                            <h2>
+                                Dedicated Alumni Portal
+                            </h2>
+
+
+                            <p>
+                                The ZFI Alumni Portal is designed to keep
+                                graduates connected beyond the classroom.
+                                Alumni can access community resources,
+                                engage with fellow graduates, discover
+                                professional opportunities, and remain
+                                connected with the Institute.
+                            </p>
+
+
+                            <a
+                                href="{{ url('/alumni/login') }}"
+                                class="zfi-portal-button"
+                            >
+
+                                Alumni Portal Login
+
+                                <i
+                                    class="fa fa-sign-in"
+                                    aria-hidden="true"
+                                ></i>
+
+                            </a>
 
                         </div>
 
-
-                        <div class="zfi-stat">
-
-                            <strong>
-
-                                {{
-                                    $alumni
-                                        ->pluck('location')
-                                        ->filter()
-                                        ->unique()
-                                        ->count()
-                                }}
-
-                            </strong>
-
-                            <span>
-                                Locations Represented
-                            </span>
-
-                        </div>
+                    </div>
 
 
-                        <div class="zfi-stat">
+                    <div class="col-lg-5 offset-lg-1">
 
-                            <strong>
-                                {{ $graduationYears->count() }}
-                            </strong>
+                        <div class="zfi-alumni-portal-features">
 
-                            <span>
-                                Featured Cohorts
-                            </span>
+                            <div class="zfi-portal-feature">
+
+                                <div class="zfi-portal-feature-icon">
+
+                                    <i
+                                        class="fa fa-users"
+                                        aria-hidden="true"
+                                    ></i>
+
+                                </div>
+
+
+                                <div>
+
+                                    <h4>
+                                        Community Directory
+                                    </h4>
+
+                                    <p>
+                                        Connect with fellow alumni,
+                                        classmates, professionals,
+                                        and members of the ZFI network.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="zfi-portal-feature">
+
+                                <div class="zfi-portal-feature-icon">
+
+                                    <i
+                                        class="fa fa-calendar"
+                                        aria-hidden="true"
+                                    ></i>
+
+                                </div>
+
+
+                                <div>
+
+                                    <h4>
+                                        Alumni Events
+                                    </h4>
+
+                                    <p>
+                                        Stay informed about upcoming
+                                        webinars, community meetings,
+                                        and professional gatherings.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="zfi-portal-feature">
+
+                                <div class="zfi-portal-feature-icon">
+
+                                    <i
+                                        class="fa fa-briefcase"
+                                        aria-hidden="true"
+                                    ></i>
+
+                                </div>
+
+
+                                <div>
+
+                                    <h4>
+                                        Career Opportunities
+                                    </h4>
+
+                                    <p>
+                                        Discover opportunities shared
+                                        through the ZFI community and
+                                        partner organizations.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="zfi-portal-feature">
+
+                                <div class="zfi-portal-feature-icon">
+
+                                    <i
+                                        class="fa fa-comments"
+                                        aria-hidden="true"
+                                    ></i>
+
+                                </div>
+
+
+                                <div>
+
+                                    <h4>
+                                        Community Engagement
+                                    </h4>
+
+                                    <p>
+                                        Participate in discussions,
+                                        alumni initiatives, collaboration,
+                                        and knowledge exchange.
+                                    </p>
+
+                                </div>
+
+                            </div>
 
                         </div>
 
@@ -2755,6 +3597,329 @@
         </div>
 
     </section>
+
+
+
+    {{-- =========================================================
+         NEW SECTION
+         VIRTUAL MEETUPS & WEBINARS
+    ========================================================== --}}
+
+    <section class="zfi-alumni-events">
+
+        <div class="container">
+
+            <div class="zfi-alumni-events-heading">
+
+                <span class="zfi-section-label">
+                    Stay Connected
+                </span>
+
+
+                <h2 class="zfi-section-title">
+                    Virtual Meetups & Webinars
+                </h2>
+
+
+                <p class="zfi-section-description">
+                    ZFI continues to support alumni through
+                    opportunities to reconnect, exchange knowledge,
+                    hear from experts, and engage with emerging
+                    ideas across humanitarian and social impact fields.
+                </p>
+
+            </div>
+
+
+            <div class="row g-4">
+
+                <div class="col-lg-4 col-md-6 zfi-event-column">
+
+                    <article class="zfi-event-card">
+
+                        <div class="zfi-event-icon">
+
+                            <i
+                                class="fa fa-video-camera"
+                                aria-hidden="true"
+                            ></i>
+
+                        </div>
+
+
+                        <h3>
+                            Virtual Alumni Meetups
+                        </h3>
+
+
+                        <p>
+                            Regular online gatherings give alumni
+                            opportunities to reconnect, share experiences,
+                            discuss professional challenges, and build
+                            relationships across cohorts and regions.
+                        </p>
+
+
+                        <div class="zfi-event-meta">
+
+                            <i
+                                class="fa fa-globe"
+                                aria-hidden="true"
+                            ></i>
+
+                            Open to ZFI Alumni Community
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <div class="col-lg-4 col-md-6 zfi-event-column">
+
+                    <article class="zfi-event-card">
+
+                        <div class="zfi-event-icon">
+
+                            <i
+                                class="fa fa-microphone"
+                                aria-hidden="true"
+                            ></i>
+
+                        </div>
+
+
+                        <h3>
+                            Expert Webinars
+                        </h3>
+
+
+                        <p>
+                            Alumni can participate in webinars featuring
+                            scholars, practitioners, nonprofit leaders,
+                            and humanitarian professionals discussing
+                            current issues and emerging practices.
+                        </p>
+
+
+                        <div class="zfi-event-meta">
+
+                            <i
+                                class="fa fa-graduation-cap"
+                                aria-hidden="true"
+                            ></i>
+
+                            Professional Learning
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <div class="col-lg-4 col-md-6 zfi-event-column">
+
+                    <article class="zfi-event-card">
+
+                        <div class="zfi-event-icon">
+
+                            <i
+                                class="fa fa-comments-o"
+                                aria-hidden="true"
+                            ></i>
+
+                        </div>
+
+
+                        <h3>
+                            Alumni Conversations
+                        </h3>
+
+
+                        <p>
+                            Interactive conversations provide a space
+                            for alumni to exchange perspectives, share
+                            lessons from the field, and learn from the
+                            professional journeys of fellow graduates.
+                        </p>
+
+
+                        <div class="zfi-event-meta">
+
+                            <i
+                                class="fa fa-users"
+                                aria-hidden="true"
+                            ></i>
+
+                            Peer-to-Peer Engagement
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    {{-- =========================================================
+         NEW SECTION
+         EXCLUSIVE OPPORTUNITIES & NETWORKING
+    ========================================================== --}}
+
+    <section class="zfi-opportunities-section">
+
+        <div class="container">
+
+            <div class="zfi-opportunities-wrapper">
+
+
+                <div class="zfi-opportunities-intro">
+
+                    <span class="zfi-section-label">
+                        Alumni Benefits
+                    </span>
+
+
+                    <h2 class="zfi-section-title">
+                        Exclusive Opportunities & Networking
+                    </h2>
+
+
+                    <p>
+                        The ZFI alumni network is more than a graduate
+                        community. It is a professional ecosystem where
+                        alumni can discover opportunities, exchange
+                        expertise, strengthen relationships, and build
+                        collaborations that extend across institutions,
+                        sectors, and regions.
+                    </p>
+
+
+                    <a
+                        href="{{ url('/contact-us') }}"
+                        class="zfi-button zfi-button-outline"
+                    >
+
+                        Connect With Alumni Network
+
+                        <i
+                            class="fa fa-arrow-right"
+                            aria-hidden="true"
+                        ></i>
+
+                    </a>
+
+                </div>
+
+
+
+                <div class="zfi-opportunities-list">
+
+                    <article class="zfi-opportunity-item">
+
+                        <i
+                            class="fa fa-briefcase"
+                            aria-hidden="true"
+                        ></i>
+
+
+                        <h4>
+                            Career Opportunities
+                        </h4>
+
+
+                        <p>
+                            Access relevant professional,
+                            research, nonprofit, and
+                            humanitarian opportunities.
+                        </p>
+
+                    </article>
+
+
+                    <article class="zfi-opportunity-item">
+
+                        <i
+                            class="fa fa-handshake-o"
+                            aria-hidden="true"
+                        ></i>
+
+
+                        <h4>
+                            Professional Networking
+                        </h4>
+
+
+                        <p>
+                            Build relationships with alumni,
+                            faculty, practitioners, and
+                            institutional partners.
+                        </p>
+
+                    </article>
+
+
+                    <article class="zfi-opportunity-item">
+
+                        <i
+                            class="fa fa-users"
+                            aria-hidden="true"
+                        ></i>
+
+
+                        <h4>
+                            Alumni Collaboration
+                        </h4>
+
+
+                        <p>
+                            Connect around research,
+                            community initiatives, projects,
+                            and shared professional interests.
+                        </p>
+
+                    </article>
+
+
+                    <article class="zfi-opportunity-item">
+
+                        <i
+                            class="fa fa-star"
+                            aria-hidden="true"
+                        ></i>
+
+
+                        <h4>
+                            Exclusive Invitations
+                        </h4>
+
+
+                        <p>
+                            Receive invitations to selected
+                            ZFI events, webinars, discussions,
+                            and professional activities.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
     {{-- =========================================================
          FINAL CTA
     ========================================================== --}}
@@ -2819,18 +3984,6 @@
 
 {{-- =============================================================
      ALUMNI SLIDER JAVASCRIPT
-
-     Desktop:
-     - Autoplay
-     - Arrows
-     - Pagination
-     - Pause on hover
-     - Keyboard navigation
-
-     Mobile:
-     - Arrows
-     - Swipe
-     - Autoplay
 ============================================================= --}}
 
 @if ($alumni->count() > 0)
@@ -2840,10 +3993,6 @@
     document.addEventListener(
         'DOMContentLoaded',
         function () {
-
-            /* =====================================================
-               ELEMENTS
-            ====================================================== */
 
             const slider =
                 document.getElementById(
@@ -2919,11 +4068,6 @@
             }
 
 
-
-            /* =====================================================
-               SETTINGS
-            ====================================================== */
-
             const totalSlides =
                 slides.length;
 
@@ -2952,11 +4096,6 @@
                 0;
 
 
-
-            /* =====================================================
-               FORMAT NUMBER
-            ====================================================== */
-
             function formatNumber(number) {
 
                 return String(number)
@@ -2967,11 +4106,6 @@
 
             }
 
-
-
-            /* =====================================================
-               UPDATE COUNTER
-            ====================================================== */
 
             function updateCounter() {
 
@@ -2987,11 +4121,6 @@
 
             }
 
-
-
-            /* =====================================================
-               UPDATE PROGRESS
-            ====================================================== */
 
             function updateProgress() {
 
@@ -3012,11 +4141,6 @@
 
             }
 
-
-
-            /* =====================================================
-               UPDATE SLIDES
-            ====================================================== */
 
             function updateSlides() {
 
@@ -3066,11 +4190,6 @@
             }
 
 
-
-            /* =====================================================
-               RESET STORY SCROLL
-            ====================================================== */
-
             function resetStoryScroll() {
 
                 const currentSlide =
@@ -3097,11 +4216,6 @@
 
             }
 
-
-
-            /* =====================================================
-               GO TO SLIDE
-            ====================================================== */
 
             function goToSlide(
                 index,
@@ -3160,11 +4274,6 @@
             }
 
 
-
-            /* =====================================================
-               NEXT
-            ====================================================== */
-
             function nextSlide(
                 restart = true
             ) {
@@ -3184,11 +4293,6 @@
             }
 
 
-
-            /* =====================================================
-               PREVIOUS
-            ====================================================== */
-
             function previousSlide() {
 
                 if (
@@ -3204,11 +4308,6 @@
 
             }
 
-
-
-            /* =====================================================
-               AUTOPLAY
-            ====================================================== */
 
             function startAutoPlay() {
 
@@ -3238,11 +4337,6 @@
             }
 
 
-
-            /* =====================================================
-               STOP AUTOPLAY
-            ====================================================== */
-
             function stopAutoPlay() {
 
                 if (!timer) {
@@ -3261,11 +4355,6 @@
             }
 
 
-
-            /* =====================================================
-               RESTART
-            ====================================================== */
-
             function restartAutoPlay() {
 
                 stopAutoPlay();
@@ -3274,11 +4363,6 @@
 
             }
 
-
-
-            /* =====================================================
-               PREVIOUS BUTTON
-            ====================================================== */
 
             if (previousButton) {
 
@@ -3289,11 +4373,6 @@
 
             }
 
-
-
-            /* =====================================================
-               NEXT BUTTON
-            ====================================================== */
 
             if (nextButton) {
 
@@ -3308,11 +4387,6 @@
 
             }
 
-
-
-            /* =====================================================
-               DOT NAVIGATION
-            ====================================================== */
 
             dots.forEach(
                 function (dot) {
@@ -3346,11 +4420,6 @@
                 }
             );
 
-
-
-            /* =====================================================
-               PLAY / PAUSE
-            ====================================================== */
 
             function updatePauseButton() {
 
@@ -3423,7 +4492,6 @@
             }
 
 
-
             if (pauseButton) {
 
                 pauseButton.addEventListener(
@@ -3453,11 +4521,6 @@
 
             }
 
-
-
-            /* =====================================================
-               KEYBOARD
-            ====================================================== */
 
             slider.addEventListener(
                 'keydown',
@@ -3490,11 +4553,6 @@
             );
 
 
-
-            /* =====================================================
-               PAUSE ON HOVER
-            ====================================================== */
-
             slider.addEventListener(
                 'mouseenter',
                 function () {
@@ -3526,11 +4584,6 @@
                 }
             );
 
-
-
-            /* =====================================================
-               PAUSE WHEN KEYBOARD FOCUSED
-            ====================================================== */
 
             slider.addEventListener(
                 'focusin',
@@ -3566,11 +4619,6 @@
                 }
             );
 
-
-
-            /* =====================================================
-               TOUCH SWIPE
-            ====================================================== */
 
             viewport.addEventListener(
                 'touchstart',
@@ -3661,11 +4709,6 @@
             );
 
 
-
-            /* =====================================================
-               PAGE VISIBILITY
-            ====================================================== */
-
             document.addEventListener(
                 'visibilitychange',
                 function () {
@@ -3688,11 +4731,6 @@
                 }
             );
 
-
-
-            /* =====================================================
-               ONE SLIDE ONLY
-            ====================================================== */
 
             if (
                 totalSlides === 1
@@ -3719,11 +4757,6 @@
             }
 
 
-
-            /* =====================================================
-               REDUCED MOTION
-            ====================================================== */
-
             const reduceMotion =
                 window.matchMedia(
                     '(prefers-reduced-motion: reduce)'
@@ -3742,11 +4775,6 @@
 
             }
 
-
-
-            /* =====================================================
-               INITIALIZE
-            ====================================================== */
 
             goToSlide(
                 0,
@@ -3771,6 +4799,7 @@
 </script>
 
 @endif
+
 
 </body>
 </html>

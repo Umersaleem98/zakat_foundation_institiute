@@ -14,6 +14,11 @@
     <!-- Bootstrap core CSS -->
     <link href="{{ asset('templates/vendor/bootstrap/css/bootstrap.min.css') }}" rel="stylesheet">
 
+<link
+    rel="stylesheet"
+    href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+>
+
     <!-- Additional CSS Files -->
     <link rel="stylesheet" href="{{ asset('templates/assets/css/fontawesome.css') }}">
     <link rel="stylesheet" href="{{ asset('templates/assets/css/templatemo-edu-meeting.css') }}">

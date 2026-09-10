@@ -84,10 +84,10 @@ class AboutController extends Controller
         );
     }
     
-    public function OurCommitment()
+    public function MessageFromChairmain()
     {
         return view(
-            'pages.templates.about.ourcommitment'
+            'pages.templates.about.messagefromchairman'
         );
     }
 }

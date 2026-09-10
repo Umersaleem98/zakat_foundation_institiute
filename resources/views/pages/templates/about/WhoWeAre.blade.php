@@ -1599,127 +1599,157 @@
 
             </div>
 
+             <div class="zfi-learning-wrapper">
+
+                <div class="zfi-learning-content">
+
+                    <div class="row align-items-center">
 
 
-            <div class="row">
+                        {{-- LEFT CONTENT --}}
+
+                        <div class="col-lg-5 mb-5 mb-lg-0">
+
+                            <span class="zfi-section-label" style="color:#82B295;">
+                                The ZFI Experience
+                            </span>
 
 
-                {{-- FOUNDED --}}
+                            <h2 class="zfi-learning-title mb-4">
 
-                <div class="col-lg-3 col-md-6 mb-4">
+                                Flexible Learning.
+                                Practical Experience.
+                                Global Perspective.
 
-                    <div class="zfi-fact-card">
-
-                        <span class="zfi-fact-value">
-                            2020
-                        </span>
+                            </h2>
 
 
-                        <strong>
-                            Founded
-                        </strong>
+                            <p class="zfi-learning-description mb-0">
+
+                                Since welcoming its first cohort in
+                                Fall 2020, ZFI has brought together
+                                fellows from the United States and
+                                abroad. Coursework is primarily
+                                delivered online, complemented by
+                                selected in-person seminars and
+                                practical internship experiences.
+
+                            </p>
+
+                        </div>
 
 
-                        <small>
 
-                            Established by Zakat
-                            Foundation of America
+                        {{-- RIGHT CARDS --}}
 
-                        </small>
+                        <div class="col-lg-6 offset-lg-1">
+
+                            <div class="row">
+
+
+                                <div class="col-md-6 mb-4">
+
+                                    <div class="zfi-learning-card">
+
+                                        <h5>
+                                            Online Learning
+                                        </h5>
+
+
+                                        <p>
+
+                                            Accessible academic delivery
+                                            designed around the needs of
+                                            working professionals.
+
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+
+
+                                <div class="col-md-6 mb-4">
+
+                                    <div class="zfi-learning-card">
+
+                                        <h5>
+                                            Webinar (Online)
+                                        </h5>
+
+
+                                        <p>
+
+                                            Selected opportunities for
+                                            direct academic engagement
+                                            and collaboration.
+
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+
+
+                                <div class="col-md-6 mb-4">
+
+                                    <div class="zfi-learning-card">
+
+                                        <h5>
+                                            Practical Internships
+                                        </h5>
+
+
+                                        <p>
+
+                                            Professional experiences
+                                            connecting academic learning
+                                            with practical work.
+
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+
+
+                                <div class="col-md-6 mb-4">
+
+                                    <div class="zfi-learning-card">
+
+                                        <h5>
+                                            Global Community
+                                        </h5>
+
+
+                                        <p>
+
+                                            Bringing together
+                                            professionals and fellows
+                                            from diverse communities
+                                            around the world.
+
+                                        </p>
+
+                                    </div>
+
+                                </div>
+
+
+                            </div>
+
+                        </div>
+
 
                     </div>
 
                 </div>
-
-
-
-                {{-- ACCREDITED --}}
-
-                <div class="col-lg-3 col-md-6 mb-4">
-
-                    <div class="zfi-fact-card">
-
-                        <span class="zfi-fact-value" style="color:#82B295;">
-                            ✓
-                        </span>
-
-
-                        <strong>
-                            Accredited
-                        </strong>
-
-
-                        <small>
-
-                            Indiana Board for
-                            Proprietary Education
-
-                        </small>
-
-                    </div>
-
-                </div>
-
-
-
-                {{-- GLOBAL --}}
-
-                <div class="col-lg-3 col-md-6 mb-4">
-
-                    <div class="zfi-fact-card">
-
-                        <span class="zfi-fact-value">
-                            Global
-                        </span>
-
-
-                        <strong>
-                            Learning Community
-                        </strong>
-
-
-                        <small>
-
-                            Fellows from the United
-                            States and abroad
-
-                        </small>
-
-                    </div>
-
-                </div>
-
-
-
-                {{-- LEARNING MODEL --}}
-
-                <div class="col-lg-3 col-md-6 mb-4">
-
-                    <div class="zfi-fact-card">
-
-                        <span class="zfi-fact-value" style="color:#82B295;">
-                            Async
-                        </span>
-
-
-                        <strong>
-                            Learning Model
-                        </strong>
-
-
-                        <small>
-
-                            Online learning, seminars,
-                            and practical experience
-
-                        </small>
-
-                    </div>
-
-                </div>
-
 
             </div>
+
 
         </div>
 
@@ -1872,172 +1902,6 @@
 
     </section>
 
-
-
-
-
-    {{-- =========================================================
-         LEARNING EXPERIENCE
-    ========================================================= --}}
-
-    <section class="zfi-section zfi-section-light">
-
-        <div class="container">
-
-            <div class="zfi-learning-wrapper">
-
-                <div class="zfi-learning-content">
-
-                    <div class="row align-items-center">
-
-
-                        {{-- LEFT CONTENT --}}
-
-                        <div class="col-lg-5 mb-5 mb-lg-0">
-
-                            <span class="zfi-section-label" style="color:#82B295;">
-                                The ZFI Experience
-                            </span>
-
-
-                            <h2 class="zfi-learning-title mb-4">
-
-                                Flexible Learning.
-                                Practical Experience.
-                                Global Perspective.
-
-                            </h2>
-
-
-                            <p class="zfi-learning-description mb-0">
-
-                                Since welcoming its first cohort in
-                                Fall 2020, ZFI has brought together
-                                fellows from the United States and
-                                abroad. Coursework is primarily
-                                delivered online, complemented by
-                                selected in-person seminars and
-                                practical internship experiences.
-
-                            </p>
-
-                        </div>
-
-
-
-                        {{-- RIGHT CARDS --}}
-
-                        <div class="col-lg-6 offset-lg-1">
-
-                            <div class="row">
-
-
-                                <div class="col-md-6 mb-4">
-
-                                    <div class="zfi-learning-card">
-
-                                        <h5>
-                                            Online Learning
-                                        </h5>
-
-
-                                        <p>
-
-                                            Accessible academic delivery
-                                            designed around the needs of
-                                            working professionals.
-
-                                        </p>
-
-                                    </div>
-
-                                </div>
-
-
-
-                                <div class="col-md-6 mb-4">
-
-                                    <div class="zfi-learning-card">
-
-                                        <h5>
-                                            Webinar (Online)
-                                        </h5>
-
-
-                                        <p>
-
-                                            Selected opportunities for
-                                            direct academic engagement
-                                            and collaboration.
-
-                                        </p>
-
-                                    </div>
-
-                                </div>
-
-
-
-                                <div class="col-md-6 mb-4">
-
-                                    <div class="zfi-learning-card">
-
-                                        <h5>
-                                            Practical Internships
-                                        </h5>
-
-
-                                        <p>
-
-                                            Professional experiences
-                                            connecting academic learning
-                                            with practical work.
-
-                                        </p>
-
-                                    </div>
-
-                                </div>
-
-
-
-                                <div class="col-md-6 mb-4">
-
-                                    <div class="zfi-learning-card">
-
-                                        <h5>
-                                            Global Community
-                                        </h5>
-
-
-                                        <p>
-
-                                            Bringing together
-                                            professionals and fellows
-                                            from diverse communities
-                                            around the world.
-
-                                        </p>
-
-                                    </div>
-
-                                </div>
-
-
-                            </div>
-
-                        </div>
-
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
 
 
     @include('layouts.home.bot')
