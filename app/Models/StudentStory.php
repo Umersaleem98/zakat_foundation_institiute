@@ -2,8 +2,10 @@
 
 namespace App\Models;
 
+use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Support\Str;
 
 class StudentStory extends Model
 {
@@ -48,12 +50,79 @@ class StudentStory extends Model
     protected $appends = [
         'image_url',
         'video_file_url',
+        'display_video_url',
+        'is_published',
     ];
+
+    /*
+    |--------------------------------------------------------------------------
+    | Route Binding
+    |--------------------------------------------------------------------------
+    */
 
     public function getRouteKeyName(): string
     {
         return 'slug';
     }
+
+
+    /*
+    |--------------------------------------------------------------------------
+    | Active Stories
+    |--------------------------------------------------------------------------
+    */
+
+    public function scopeActive(Builder $query): Builder
+    {
+        return $query->where('is_active', true);
+    }
+
+
+    /*
+    |--------------------------------------------------------------------------
+    | Published Stories
+    |--------------------------------------------------------------------------
+    |
+    | NULL published_at means publish immediately.
+    |
+    */
+
+    public function scopePublished(Builder $query): Builder
+    {
+        return $query->where(function (Builder $query) {
+
+            $query
+                ->whereNull('published_at')
+                ->orWhere(
+                    'published_at',
+                    '<=',
+                    now()
+                );
+        });
+    }
+
+
+    /*
+    |--------------------------------------------------------------------------
+    | Homepage Ordering
+    |--------------------------------------------------------------------------
+    */
+
+    public function scopeOrdered(Builder $query): Builder
+    {
+        return $query
+            ->orderByDesc('is_featured')
+            ->orderBy('sort_order')
+            ->orderByDesc('published_at')
+            ->orderByDesc('id');
+    }
+
+
+    /*
+    |--------------------------------------------------------------------------
+    | Image URL
+    |--------------------------------------------------------------------------
+    */
 
     public function getImageUrlAttribute(): ?string
     {
@@ -61,11 +130,33 @@ class StudentStory extends Model
             return null;
         }
 
+        if (
+            Str::startsWith(
+                $this->image,
+                ['http://', 'https://']
+            )
+        ) {
+            return $this->image;
+        }
+
+        $image = ltrim($this->image, '/');
+
+        if (Str::startsWith($image, 'templates/')) {
+            return asset($image);
+        }
+
         return asset(
             'templates/images/student-stories/' .
-            basename($this->image)
+            basename($image)
         );
     }
+
+
+    /*
+    |--------------------------------------------------------------------------
+    | Video File URL
+    |--------------------------------------------------------------------------
+    */
 
     public function getVideoFileUrlAttribute(): ?string
     {
@@ -73,11 +164,46 @@ class StudentStory extends Model
             return null;
         }
 
+        if (
+            Str::startsWith(
+                $this->video,
+                ['http://', 'https://']
+            )
+        ) {
+            return $this->video;
+        }
+
+        $video = ltrim($this->video, '/');
+
+        if (Str::startsWith($video, 'templates/')) {
+            return asset($video);
+        }
+
         return asset(
             'templates/videos/student-stories/' .
-            basename($this->video)
+            basename($video)
         );
     }
+
+
+    /*
+    |--------------------------------------------------------------------------
+    | Video To Display
+    |--------------------------------------------------------------------------
+    */
+
+    public function getDisplayVideoUrlAttribute(): ?string
+    {
+        return $this->video_file_url
+            ?: $this->video_url;
+    }
+
+
+    /*
+    |--------------------------------------------------------------------------
+    | Publication Status
+    |--------------------------------------------------------------------------
+    */
 
     public function getIsPublishedAttribute(): bool
     {
@@ -85,7 +211,10 @@ class StudentStory extends Model
             return false;
         }
 
-        return is_null($this->published_at) ||
-            $this->published_at->isPast();
+        if (!$this->published_at) {
+            return true;
+        }
+
+        return $this->published_at->lte(now());
     }
 }

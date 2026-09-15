@@ -1623,21 +1623,7 @@
                              EYEBROW LABEL
                         ====================================== -->
 
-                        <div
-                            class="hero-eyebrow"
-                            data-aos="fade-down"
-                            data-aos-duration="650"
-                            data-aos-once="true"
-                        >
-
-                            <i
-                                class="fa fa-globe"
-                                aria-hidden="true"
-                            ></i>
-
-                            Zakat Foundation Institute
-
-                        </div>
+                       
 
 
                         <!-- =====================================
@@ -1777,9 +1763,7 @@
                 data-aos-once="true"
             >
 
-                <span class="service-card-number">
-                    01
-                </span>
+              
 
 
                 <div class="icon">
@@ -1820,12 +1804,7 @@
 
                 <div class="service-card-footer">
 
-                    <i
-                        class="fa fa-circle"
-                        aria-hidden="true"
-                    ></i>
-
-                    Knowledge • Skills • Impact
+                   
 
                 </div>
 
@@ -1846,9 +1825,6 @@
                 data-aos-once="true"
             >
 
-                <span class="service-card-number">
-                    02
-                </span>
 
 
                 <div class="icon">
@@ -1889,12 +1865,7 @@
 
                 <div class="service-card-footer">
 
-                    <i
-                        class="fa fa-circle"
-                        aria-hidden="true"
-                    ></i>
-
-                    Leadership • Collaboration • Change
+                   
 
                 </div>
 
@@ -1915,9 +1886,7 @@
                 data-aos-once="true"
             >
 
-                <span class="service-card-number">
-                    03
-                </span>
+               
 
 
                 <div class="icon">
@@ -1959,12 +1928,6 @@
 
                 <div class="service-card-footer">
 
-                    <i
-                        class="fa fa-circle"
-                        aria-hidden="true"
-                    ></i>
-
-                    Compassion • Responsibility • Humanity
 
                 </div>
 

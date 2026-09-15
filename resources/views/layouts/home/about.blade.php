@@ -1349,9 +1349,7 @@
                                 aria-expanded="true"
                             >
 
-                                <span class="program-number">
-                                    01
-                                </span>
+                             
 
 
                                 <span class="program-title">
@@ -1406,10 +1404,7 @@
                                 aria-expanded="false"
                             >
 
-                                <span class="program-number">
-                                    02
-                                </span>
-
+                              
 
                                 <span class="program-title">
                                     Master of Arts
@@ -1464,9 +1459,7 @@
                                 aria-expanded="false"
                             >
 
-                                <span class="program-number">
-                                    03
-                                </span>
+                              
 
 
                                 <span class="program-title">

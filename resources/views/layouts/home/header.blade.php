@@ -1180,6 +1180,14 @@
 
                                 </li>
 
+                                 <li>
+
+                                    <a href="{{ route('alumni.index') }}">
+                                       Our Alumni
+                                    </a>
+
+                                </li>
+
                             </ul>
 
                         </li>
@@ -1338,13 +1346,7 @@
                                 </li>
 
 
-                                <li>
-
-                                    <a href="{{ route('alumni.index') }}">
-                                        Alumni
-                                    </a>
-
-                                </li>
+                               
 
                             </ul>
 

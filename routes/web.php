@@ -21,7 +21,48 @@ use Illuminate\Support\Facades\Route;
 |--------------------------------------------------------------------------
 */
 
-Route::get("/", [HomeController::class, 'index'])->name('home');
+Route::get(
+    '/',
+    [HomeController::class, 'index']
+)->name('home');
+
+
+/*
+|--------------------------------------------------------------------------
+| Student Success Stories
+|--------------------------------------------------------------------------
+*/
+
+/*
+| All Stories Page
+|
+| URL:
+| /student-stories
+*/
+Route::get(
+    '/student-stories',
+    [HomeController::class, 'stories']
+)->name('student-stories.index');
+
+
+/*
+| Single Story Page
+|
+| URL:
+| /student-stories/{slug}
+|
+| Because StudentStory model uses:
+|
+| public function getRouteKeyName(): string
+| {
+|     return 'slug';
+| }
+|
+*/
+Route::get(
+    '/student-stories/{studentStory}',
+    [HomeController::class, 'story']
+)->name('student-stories.show');
 
 /*
 |--------------------------------------------------------------------------
