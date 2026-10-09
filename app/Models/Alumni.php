@@ -81,7 +81,7 @@ class Alumni extends Model
             str_replace('\\', '/', $this->image)
         );
 
-        return asset(
+        return \App\Support\SiteAsset::url(
             'templates/images/alumni/' . $fileName
         );
     }

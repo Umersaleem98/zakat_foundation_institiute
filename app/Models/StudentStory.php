@@ -142,10 +142,10 @@ class StudentStory extends Model
         $image = ltrim($this->image, '/');
 
         if (Str::startsWith($image, 'templates/')) {
-            return asset($image);
+            return \App\Support\SiteAsset::url($image);
         }
 
-        return asset(
+        return \App\Support\SiteAsset::url(
             'templates/images/student-stories/' .
             basename($image)
         );
@@ -176,10 +176,10 @@ class StudentStory extends Model
         $video = ltrim($this->video, '/');
 
         if (Str::startsWith($video, 'templates/')) {
-            return asset($video);
+            return \App\Support\SiteAsset::url($video);
         }
 
-        return asset(
+        return \App\Support\SiteAsset::url(
             'templates/videos/student-stories/' .
             basename($video)
         );

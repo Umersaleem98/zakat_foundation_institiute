@@ -2,10 +2,13 @@
 
 <title>Student Success Stories | Zakat Foundation Institute</title>
 
-<body>
+</head>
+<body class="zfi-site">
 
 @include('layouts.home.header')
-@include('layouts.home.preloader')
+<main id="main-content">
+@include('layouts.home.page-header', ['page' => 'stories'])
+
 
 
 <section
@@ -63,7 +66,7 @@
         ====================================================== --}}
         <div
             class="zfi-success-filters"
-            role="tablist"
+            role="group"
             aria-label="Filter student success stories"
         >
 
@@ -189,6 +192,7 @@
 )
 
 
+</main>
 @include('layouts.home.bot')
 @include('layouts.home.footer')
 @include('layouts.home.script')

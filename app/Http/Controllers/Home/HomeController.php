@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Home;
 
 use App\Http\Controllers\Controller;
 use App\Models\StudentStory;
+use App\Models\Alumni;
 use Illuminate\Database\Eloquent\Builder;
 
 class HomeController extends Controller
@@ -20,13 +21,22 @@ class HomeController extends Controller
     public function index()
     {
         $studentStories = StudentStory::query()
+            ->active()
+            ->published()
             ->ordered()
             ->limit(6)
             ->get();
 
+        $communityStats = [
+            'programs' => 4,
+            'alumni' => Alumni::query()->where('is_active', true)
+                ->where(fn ($query) => $query->whereNull('published_at')->orWhere('published_at', '<=', now()))->count(),
+            'stories' => StudentStory::query()->active()->published()->count(),
+        ];
+
         return view(
             'index',
-            compact('studentStories')
+            compact('studentStories', 'communityStats')
         );
     }
 
@@ -40,6 +50,8 @@ class HomeController extends Controller
     public function stories()
     {
         $studentStories = StudentStory::query()
+            ->active()
+            ->published()
             ->ordered()
             ->get();
 
@@ -58,13 +70,14 @@ class HomeController extends Controller
 
     public function story(StudentStory $studentStory)
     {
+        abort_unless($studentStory->is_published, 404);
         /*
         |--------------------------------------------------------------------------
         | Start Related Story Query
         |--------------------------------------------------------------------------
         */
 
-        $relatedQuery = StudentStory::query()
+        $relatedQuery = StudentStory::query()->active()->published()
             ->where(
                 'id',
                 '!=',
@@ -124,6 +137,8 @@ class HomeController extends Controller
         */
 
         $relatedStories = $relatedQuery
+            ->active()
+            ->published()
             ->ordered()
             ->limit(6)
             ->get();
@@ -152,7 +167,9 @@ class HomeController extends Controller
                     'id',
                     $excludeIds
                 )
-                ->ordered()
+                ->active()
+            ->published()
+            ->ordered()
                 ->limit($remaining)
                 ->get();
 

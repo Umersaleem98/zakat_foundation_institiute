@@ -1,16 +1,19 @@
 @include('layouts.home.head')
 <title>Zakat Foundation Institute</title>
 
-<body>
+</head>
+<body class="zfi-site">
 
     @include('layouts.home.header')
-    @include('layouts.home.preloader')
+<main id="main-content">
+    
     @include('layouts.home.hero')
 
     @include('layouts.home.fact')
     @include('layouts.home.apply')
     @include('layouts.home.stories')
-    @include('layouts.home.bot')
+    </main>
+@include('layouts.home.bot')
     @include('layouts.home.footer')
 
 

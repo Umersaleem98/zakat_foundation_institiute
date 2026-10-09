@@ -49,7 +49,7 @@
                         src="{{ $imageUrl }}"
                         alt="{{ $story->name }} - {{ $story->story_title }}"
                         loading="lazy"
-                    >
+                     decoding="async">
 
                 @else
 
@@ -130,7 +130,7 @@
                         <img
                             src="{{ $imageUrl }}"
                             alt="{{ $story->name }}"
-                        >
+                         loading="lazy" decoding="async">
 
                     @else
 

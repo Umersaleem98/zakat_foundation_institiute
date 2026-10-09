@@ -28,13 +28,13 @@ Table of contents
 font & reset css
 --------------------------------------------- 
 */
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Roboto:wght@400;500;700;900&display=swap");
+200;300;400;500;600;700;800;900&family=Roboto:wght@400;500;700;900&display=swap");
 
 /* ZFI brand design tokens — Brand Guidelines 2024 */
 :root {
   --zfi-blue: #055296;
   --zfi-light-blue: #85A7D5;
-  --zfi-green: #82B295;
+  --zfi-green: #679e7c;
   --zfi-brown: #845A39;
   --zfi-white: #FFFFFF;
   --zfi-ink: #1E1E1E;
@@ -109,7 +109,7 @@ a {
 }
 
 a:hover {
-	color: #82B295;
+	color: #679e7c;
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -144,12 +144,12 @@ body {
 }
 
 ::selection {
-  background: #82B295;
+  background: #679e7c;
   color: #fff;
 }
 
 ::-moz-selection {
-  background: #82B295;
+  background: #679e7c;
   color: #fff;
 }
 
@@ -172,7 +172,7 @@ body {
 .main-button-red a {
   font-size: 13px;
   color: #fff;
-  background-color: #82B295;
+  background-color: #679e7c;
   padding: 12px 30px;
   display: inline-block;
   border-radius: 22px;
@@ -188,7 +188,7 @@ body {
 .main-button-yellow a {
   font-size: 13px;
   color: #fff;
-  background-color: #82B295;
+  background-color: #679e7c;
   padding: 12px 30px;
   display: inline-block;
   border-radius: 22px;
@@ -390,7 +390,7 @@ section.our-courses {
 }
 
 .our-courses .item .down-content .info ul li i {
-  color: #82B295;
+  color: #679e7c;
   font-size: 14px;
 }
 
@@ -539,7 +539,7 @@ section.our-facts h2 {
 
 .count-digit {
     margin: 5px 0px;
-    color: #82B295;
+    color: #679e7c;
     font-weight: 700;
     font-size: 36px;
 }
@@ -696,7 +696,7 @@ section.contact-us .right-info ul li span {
 }
 
 .footer p a {
-  color: #82B295;
+  color: #679e7c;
 }
 
 
@@ -928,7 +928,7 @@ section.meetings-page .pagination ul li a:hover {
 }
 
 .meeting-single-item .down-content .share ul li a:hover {
-  color: #82B295;
+  color: #679e7c;
 }
 
 /* Meeting item column */

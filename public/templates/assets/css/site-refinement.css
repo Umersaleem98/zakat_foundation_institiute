@@ -1,0 +1,124 @@
+/* Shared public-site layout and responsive section rhythm. */
+:root{--site-navy:#005399;--site-green:#679e7c;--site-ink:#172b3b;--site-muted:#566b7a;--site-line:#dfe8ed;--site-soft:#f4f8f9;--site-radius:16px}
+html{scroll-padding-top:110px}
+body.zfi-site{margin:0;background:#fff;color:var(--site-ink);font-family:Poppins,sans-serif;line-height:1.7;overflow-x:clip}
+.zfi-site *{box-sizing:border-box}
+.zfi-site img{max-width:100%}
+.zfi-site p{color:var(--site-muted)}
+.zfi-site a{transition:color .2s,background .2s}
+.zfi-site :focus-visible{outline:3px solid #3275b7;outline-offset:5px;border-radius:4px}
+.zfi-site .container{width:min(1170px,calc(100% - 48px));max-width:1170px;padding-left:0;padding-right:0;margin-inline:auto}
+.zfi-skip-link{position:fixed;left:16px;top:-80px;z-index:10000;background:#fff;padding:12px 20px;color:var(--site-navy);box-shadow:0 4px 20px #0002}
+.zfi-skip-link:focus{top:12px}
+.zfi-site-header{position:sticky;top:0;z-index:1000;background:#fff;border-bottom:1px solid var(--site-line)}
+.zfi-nav-shell{width:min(1440px,calc(100% - 48px));min-height:88px;margin:auto;display:flex;align-items:center;gap:28px;justify-content:space-between}
+.zfi-brand{flex:0 0 238px;display:flex;align-items:center;padding-block:12px}
+.zfi-brand img{width:238px;height:auto;object-fit:contain}
+.zfi-site-navigation{display:flex;align-items:center;gap:18px;font-size:13px;font-weight:500;color:var(--site-ink)}
+.zfi-site-navigation a,.zfi-nav-group summary{color:var(--site-ink);text-decoration:none}
+.zfi-site-navigation a:hover,.zfi-site-navigation a[aria-current=page]{color:var(--site-navy);text-decoration:underline;text-underline-offset:6px}
+.zfi-nav-group{position:relative}
+.zfi-nav-group summary{list-style:none;display:flex;align-items:center;gap:7px;cursor:pointer;padding-block:26px;white-space:nowrap}
+.zfi-nav-group summary::-webkit-details-marker{display:none}
+.zfi-nav-group[open] summary{color:var(--site-navy)}
+.zfi-nav-dropdown{position:absolute;top:100%;left:-18px;min-width:245px;background:#fff;border:1px solid var(--site-line);border-radius:12px;padding:10px;box-shadow:0 14px 35px #00539924}
+.zfi-nav-dropdown a{display:block;padding:10px 12px;border-radius:6px;line-height:1.45}
+.zfi-nav-dropdown a:hover{background:var(--site-soft)}
+.zfi-nav-tools{display:flex;gap:8px}
+.zfi-nav-tools a{border:1px solid var(--site-line);border-radius:8px;padding:9px 12px}
+.zfi-nav-tools a:last-child{background:var(--site-navy);border-color:var(--site-navy);color:#fff}
+.zfi-menu-toggle{display:none;border:1px solid var(--site-line);background:#fff;border-radius:8px;padding:9px 12px;color:var(--site-navy);align-items:center;gap:8px;font-weight:600;font-size:13px}
+.zfi-demo-notice{padding:9px 24px;display:flex;align-items:center;justify-content:center;gap:9px;background:#edf5f1;color:#335646;font-size:11px;line-height:1.6;text-align:center}
+.zfi-demo-dot{width:6px;height:6px;flex:0 0 6px;border-radius:50%;background:#3d7f61}
+.zfi-eyebrow{display:block;color:#47715b;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:2px;margin-bottom:15px}
+.zfi-home-hero{position:relative;min-height:650px;display:flex;align-items:center;background:var(--site-navy);isolation:isolate;overflow:hidden}
+.zfi-hero-video,.zfi-hero-shade{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.zfi-hero-shade{z-index:-1;background:linear-gradient(90deg,rgba(8,32,48,.91),rgba(8,32,48,.68) 60%,rgba(8,32,48,.35))}
+.zfi-hero-content{padding-block:100px 120px}
+.zfi-home-hero .zfi-eyebrow{color:#b8dcc6}
+.zfi-home-hero h1{font-size:clamp(36px,4.5vw,62px);font-weight:700;line-height:1.15;letter-spacing:-1.8px;max-width:900px;margin:0 0 25px;color:#fff}
+.zfi-home-hero h1 span{color:#b1d5bf}
+.zfi-home-hero p{max-width:660px;color:#e2ebee;font-size:16px;line-height:1.8;margin-bottom:30px}
+.zfi-hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+.zfi-button{display:inline-flex;align-items:center;justify-content:center;gap:20px;background:var(--site-green);color:#143b2b!important;border:1px solid transparent;border-radius:8px;padding:14px 24px;font-size:13px;font-weight:600;text-decoration:none!important;line-height:1.6}
+.zfi-button:hover{background:#a6ccb5}
+.zfi-button-outline{background:transparent;border-color:#ffffff70;color:#fff!important}
+.zfi-button-outline:hover{background:#ffffff15}
+.zfi-button-light{background:#fff;color:var(--site-navy)!important;white-space:nowrap}
+.zfi-video-toggle{position:absolute;right:24px;bottom:24px;background:#0b233bcc;border:1px solid #ffffff60;border-radius:6px;color:#fff;font-size:11px;padding:8px 12px}
+.zfi-purpose-section{background:var(--site-soft);padding:0 0 75px}
+.zfi-purpose-grid{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:-45px!important;z-index:2}
+.zfi-purpose-grid article{background:#fff;border:1px solid var(--site-line);border-radius:var(--site-radius);padding:32px;box-shadow:0 12px 35px #173e5510}
+.zfi-purpose-number{font-size:11px;text-transform:uppercase;letter-spacing:1.2px;color:#47715b;font-weight:600}
+.zfi-purpose-grid h2{font-size:21px;line-height:1.4;margin:16px 0 14px;letter-spacing:-.4px;color:var(--site-navy)}
+.zfi-purpose-grid p{font-size:13px;line-height:1.8;margin:0}
+.zfi-home-programs{padding:88px 0}
+.zfi-section-intro{max-width:750px;margin-bottom:40px}
+.zfi-section-intro h2,.zfi-community-section h2{font-size:clamp(27px,3vw,39px);font-weight:600;line-height:1.3;letter-spacing:-.8px;margin:0 0 18px}
+.zfi-section-intro p{font-size:14px;line-height:1.8}
+.zfi-pathway-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.zfi-pathway-card{border:1px solid var(--site-line);border-radius:var(--site-radius);padding:26px;display:flex;flex-direction:column;background:#fff;transition:transform .2s,box-shadow .2s}
+.zfi-pathway-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px #00539912}
+.zfi-pathway-top{display:flex;justify-content:space-between;gap:8px;align-items:start;margin-bottom:28px;color:#47715b;font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:1px}
+.zfi-pathway-top span:last-child{color:#a6b6c1;font-size:18px}
+.zfi-pathway-card h3{color:var(--site-navy);font-size:21px;line-height:1.35;margin:0 0 18px}
+.zfi-pathway-card p{font-size:12px;line-height:1.85;margin:0 0 28px}
+.zfi-pathway-card a{display:flex;justify-content:space-between;gap:10px;margin-top:auto;border-top:1px solid var(--site-line);padding-top:18px;font-size:12px;color:var(--site-navy);font-weight:600}
+.zfi-section-link{display:flex;flex-wrap:wrap;gap:16px 32px;margin-top:28px;font-size:12px;font-weight:600}
+.zfi-section-link a{color:var(--site-navy)}
+.zfi-community-section{padding:78px 0;background:#0c3d61;color:#fff}
+.zfi-community-section .zfi-eyebrow{color:#b2d4c0}
+.zfi-community-section p{color:#cbdbe6;font-size:14px;max-width:570px}
+.zfi-community-section .zfi-stat-note{font-size:11px;margin-top:22px;color:#b4c8d6}
+.zfi-community-layout{display:grid;grid-template-columns:1.25fr 1fr;gap:70px;align-items:center}
+.zfi-community-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.zfi-community-stats div{padding:20px 0;border-top:1px solid #ffffff40}
+.zfi-community-stats strong{display:block;font-size:44px;font-weight:600;letter-spacing:-1px;line-height:1.5}
+.zfi-community-stats span{display:block;font-size:11px;color:#cbdbe6;line-height:1.6}
+.zfi-site .zfi-success-section{padding:85px 0;background:#f6f9fa}
+.zfi-site .zfi-success-decoration{display:none}
+.zfi-site .zfi-success-header h2,.zfi-site .zfi-success-header h1{font-size:clamp(28px,3.2vw,40px);line-height:1.3;color:var(--site-navy)}
+.zfi-site .zfi-success-header p{font-size:14px;max-width:720px;margin-inline:auto;line-height:1.8}
+.zfi-site .zfi-success-card{border-radius:var(--site-radius);border:1px solid var(--site-line);box-shadow:0 8px 28px #0053990b}
+.zfi-site .zfi-page-header{height:auto!important;min-height:255px!important;margin-top:0!important;padding:60px 0!important}
+.zfi-site .zfi-page-header h1{font-size:clamp(28px,3.3vw,46px)!important;line-height:1.25!important;max-width:970px;letter-spacing:-.8px}
+.zfi-site .zfi-section,.zfi-site .zfi-prime-section,.zfi-site .zfi-leadership-section,.zfi-site .zfi-alumni-intro,.zfi-site .zfi-alumni-stories,.zfi-site .zfi-alumni-events,.zfi-site .zfi-contact-section,.zfi-site .zfi-program-intro,.zfi-site .zfi-success-overview,.zfi-site .zfi-final-section{padding-top:76px;padding-bottom:76px}
+.zfi-site .zfi-story-detail-section{padding-top:55px}
+.zfi-site .zfi-section h2{font-size:clamp(25px,2.8vw,36px);line-height:1.35}
+.zfi-site .zfi-quick-nav,.zfi-site .zfi-program-quick-nav{position:relative!important;top:auto!important}
+.zfi-site .zfi-section p{line-height:1.85}
+.zfi-story-all-link{text-align:center;margin-top:35px}
+.zfi-site-footer{background:#082e49;color:#fff;padding:65px 0 0}
+.zfi-footer-cta{display:flex;align-items:center;justify-content:space-between;gap:30px;padding-bottom:50px;border-bottom:1px solid #ffffff26;margin-bottom:50px}
+.zfi-site-footer .zfi-eyebrow{color:#b1d5bf}
+.zfi-footer-cta h2{font-size:clamp(23px,2.5vw,33px);line-height:1.35;font-weight:600;margin-bottom:12px;letter-spacing:-.5px}
+.zfi-site-footer p{color:#bfd0dc;font-size:12px;line-height:1.9;margin:0}
+.zfi-footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:40px;padding-bottom:45px}
+.zfi-footer-wordmark{display:block;color:#fff;line-height:1.5;font-size:19px;margin-bottom:20px}
+.zfi-footer-wordmark strong{color:#b1d5bf;font-size:27px;font-weight:500}
+.zfi-site-footer .zfi-footer-demo{margin-top:18px;font-size:10px;color:#a5bdcd}
+.zfi-site-footer h3{font-size:13px;font-weight:600;margin-bottom:20px;color:#fff}
+.zfi-site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:11px}
+.zfi-site-footer a{color:#d9e5ed;text-decoration:none;font-size:12px;line-height:1.65}
+.zfi-site-footer a:hover{color:#b1d5bf;text-decoration:underline;text-underline-offset:5px}
+.zfi-footer-base{border-top:1px solid #ffffff26;padding:23px 0;display:flex;align-items:center;gap:25px;flex-wrap:wrap}
+.zfi-footer-base p{margin-right:auto;font-size:10px}
+.zfi-footer-base a{font-size:10px}
+.zfi-info-page{padding:75px 0 90px}
+.zfi-info-page .zfi-section-intro{max-width:760px}
+.zfi-info-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:35px 0}
+.zfi-info-card{border:1px solid var(--site-line);border-radius:var(--site-radius);padding:28px;background:var(--site-soft)}
+.zfi-info-card h2{font-size:20px;margin-bottom:14px;color:var(--site-navy)}
+.zfi-info-card p{font-size:13px;line-height:1.9}
+.zfi-info-notice{border-left:3px solid var(--site-green);padding:18px 24px;background:var(--site-soft);font-size:13px;margin-bottom:30px}
+@media(min-width:1101px) and (max-width:1300px){.zfi-brand{flex-basis:200px}.zfi-brand img{width:200px}.zfi-site-navigation{gap:12px;font-size:12px}.zfi-nav-shell{gap:18px;width:calc(100% - 40px)}}
+@media(max-width:1100px){.zfi-menu-toggle{display:flex}.zfi-nav-shell{position:relative;min-height:80px}.zfi-site-navigation{display:none;position:absolute;left:-24px;right:-24px;top:100%;background:#fff;border-bottom:1px solid var(--site-line);padding:18px 24px;max-height:calc(100dvh - 80px);overflow:auto;box-shadow:0 18px 30px #082e4915}.zfi-site-navigation.is-open{display:block}.zfi-nav-home{display:block;padding:10px 0}.zfi-nav-group summary{padding:13px 0;justify-content:space-between}.zfi-nav-dropdown{position:static;min-width:0;box-shadow:none;border:none;background:var(--site-soft);padding:8px;margin-bottom:8px}.zfi-nav-tools{padding:15px 0 6px}.zfi-nav-tools a{flex:1;text-align:center}.zfi-pathway-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.zfi-community-layout{gap:35px;grid-template-columns:1fr}.zfi-community-stats{max-width:600px}.zfi-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:35px}.zfi-nav-group summary span{font-size:18px}}
+@media(max-width:767px){html{scroll-padding-top:85px}.zfi-site .container{width:calc(100% - 36px)}.zfi-nav-shell{width:calc(100% - 36px);min-height:74px}.zfi-brand{flex:0 1 200px}.zfi-brand img{width:200px}.zfi-site-navigation{left:-18px;right:-18px;padding-inline:18px}.zfi-demo-notice{font-size:10px;flex-wrap:wrap;gap:3px 7px;padding:8px 18px}.zfi-demo-separator{display:none}.zfi-home-hero{min-height:570px}.zfi-hero-content{padding-block:65px 90px}.zfi-home-hero h1{font-size:clamp(32px,8vw,44px);letter-spacing:-.9px}.zfi-home-hero p{font-size:13px}.zfi-button{padding:12px 18px;font-size:12px}.zfi-video-toggle{font-size:10px;bottom:15px;right:18px}.zfi-purpose-grid{grid-template-columns:1fr;gap:14px;margin-top:0!important;padding-top:24px}.zfi-purpose-grid article{padding:24px}.zfi-purpose-grid h2{font-size:20px;margin:12px 0}.zfi-purpose-section{padding-bottom:45px}.zfi-home-programs,.zfi-community-section{padding-block:55px}.zfi-pathway-grid,.zfi-info-grid{grid-template-columns:1fr}.zfi-pathway-card{padding:24px}.zfi-pathway-top{margin-bottom:20px}.zfi-community-stats{gap:16px}.zfi-community-stats strong{font-size:36px}.zfi-community-stats span{font-size:10px}.zfi-site .zfi-page-header{min-height:210px!important;padding:45px 0!important}.zfi-site .zfi-section,.zfi-site .zfi-prime-section,.zfi-site .zfi-leadership-section,.zfi-site .zfi-alumni-intro,.zfi-site .zfi-alumni-stories,.zfi-site .zfi-alumni-events,.zfi-site .zfi-contact-section,.zfi-site .zfi-program-intro,.zfi-site .zfi-success-section,.zfi-site .zfi-success-overview,.zfi-site .zfi-final-section{padding-block:50px}.zfi-footer-cta{flex-direction:column;align-items:flex-start;gap:24px;padding-bottom:35px;margin-bottom:35px}.zfi-site-footer{padding-top:45px}.zfi-footer-grid{gap:30px 20px}.zfi-footer-intro{grid-column:1/-1;max-width:420px}.zfi-footer-base{gap:15px}.zfi-footer-base p{width:100%;margin:0}.zfi-info-page{padding-block:45px 60px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.zfi-site *,.zfi-site *::before,.zfi-site *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}[data-aos]{opacity:1!important;transform:none!important}}
+
+.zfi-site{--zfi-primary:#005399;--zfi-secondary:#679e7c;--zfi-accent:#47715b;--zfi-dark:#172b3b;--zfi-text:#566b7a}
+.zfi-demo-notice{align-items:center;flex-wrap:nowrap}
+.zfi-demo-notice strong{font-weight:600}
+.zfi-info-page h1{font-size:clamp(30px,4vw,48px);font-weight:600;line-height:1.25;letter-spacing:-1px;margin:0 0 22px;color:var(--site-navy)}
+.zfi-site .zfi-success-header h1{font-weight:700;margin:0 0 20px}
+@media(max-width:767px){.zfi-site .zfi-chat-notification{display:none!important}.zfi-demo-notice{align-items:flex-start}.zfi-demo-dot{margin-top:5px}.zfi-site .zfi-chat-launcher{width:58px;height:58px}}

@@ -602,7 +602,7 @@
                                     {{-- CURRENT IMAGE --}}
 
                                     <img
-                                        src="{{ asset('templates/images/teams/' . $team->image) }}"
+                                        src="{{ \App\Support\SiteAsset::url('templates/images/teams/' . $team->image) }}"
                                         alt="{{ $team->name }}"
                                         id="imagePreview"
                                         class="

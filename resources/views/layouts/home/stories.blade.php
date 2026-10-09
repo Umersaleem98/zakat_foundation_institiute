@@ -64,7 +64,7 @@
         ====================================================== --}}
         <div
             class="zfi-success-filters"
-            role="tablist"
+            role="group"
             aria-label="Filter student success stories"
         >
 
@@ -150,6 +150,7 @@
 
     </div>
 
+<div class="zfi-story-all-link"><a class="zfi-button" href="{{ route('student-stories.index') }}">View all student stories →</a></div>
 </section>
 
 

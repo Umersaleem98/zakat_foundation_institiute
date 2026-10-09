@@ -231,6 +231,7 @@ Route::get('/admin', function () {
         : redirect()->route('login');
 })->name('admin.entry');
 
+Route::middleware('auth')->group(function () {
 // All team members
 Route::get(
     '/admin/teams',
@@ -284,6 +285,8 @@ Route::delete(
     '/admin/teams/{team}',
     [AdminTeamController::class, 'destroy']
 )->name('admin.teams.destroy');
+
+});
 
 // Display all alumni
 Route::get('/admin/alumni', [AdminAlumniController::class, 'index'])
@@ -367,3 +370,15 @@ Route::delete(
 )
     ->middleware('auth')
     ->name('admin.student-stories.destroy');
+// Informational destinations used by the public navigation.
+Route::get('/message-from-chairman', [AboutController::class, 'MessageFromChairmain'])->name('chairman.message');
+Route::get('/careers', [\App\Http\Controllers\Home\SitePageController::class, 'careers'])->name('careers');
+Route::get('/volunteer-opportunities', [\App\Http\Controllers\Home\SitePageController::class, 'volunteer'])->name('volunteer.opportunities');
+Route::get('/library', [\App\Http\Controllers\Home\SitePageController::class, 'library'])->name('library');
+Route::get('/lms', [\App\Http\Controllers\Home\SitePageController::class, 'lms'])->name('lms');
+Route::get('/humanitarian-review', [\App\Http\Controllers\Home\SitePageController::class, 'review'])->name('resources.review');
+Route::get('/faculty-student-blogs', [\App\Http\Controllers\Home\SitePageController::class, 'blogs'])->name('resources.blogs');
+Route::redirect('/muslim.humanitarian.review', '/humanitarian-review');
+Route::redirect('/faculty.student.blogs', '/faculty-student-blogs');
+
+Route::post('/api/chatbot', \App\Http\Controllers\Home\ChatbotController::class)->middleware('throttle:10,1')->name('chatbot.answer');

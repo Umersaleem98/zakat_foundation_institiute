@@ -7,7 +7,7 @@
 
   <img
     class="zfi-loader-logo"
-    src="{{ asset('templates/assets/images/logo/logo-zfi-zfa.png') }}"
+    src="{{ \App\Support\SiteAsset::url('templates/assets/images/logo/logo-zfi-zfa.png') }}"
     alt="Zakat Foundation Institute — A Project of Zakat Foundation of America"
   >
 
