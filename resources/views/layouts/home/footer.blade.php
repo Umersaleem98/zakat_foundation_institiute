@@ -35,6 +35,6 @@
                 <li><a href="{{ route('lms') }}">Learning Platform</a></li>
             </ul></div>
         </div>
-        <div class="zfi-footer-base"><p>© {{ date('Y') }} Zakat Foundation Institute. All rights reserved.</p><a href="{{ route('login') }}">Staff sign in</a><a href="#main-content">Back to top ↑</a></div>
+        <div class="zfi-footer-base"><p>© {{ date('Y') }} Zakat Foundation Institute. All rights reserved.</p><a href="{{ config('site.links.official') }}" target="_blank" rel="noopener noreferrer">Official Website ↗</a><a href="{{ route('login') }}">Staff sign in</a><a href="#main-content">Back to top ↑</a></div>
     </div>
 </footer>

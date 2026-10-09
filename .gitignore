@@ -22,3 +22,9 @@
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+# Private preview environments and local database files
+.env.*
+!.env.example
+/database/*.sqlite
+/database/*.sqlite-*

@@ -1,59 +1,86 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
-
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+  <img src="public/templates/assets/images/logo/logo-zfi-zfa.png" width="420" alt="Zakat Foundation Institute">
 </p>
 
-## About Laravel
+<h1 align="center">Zakat Foundation Institute</h1>
+<p align="center">Education, humanitarian leadership, philanthropy, and professional development.</p>
+<p align="center">
+  <a href="https://zfi.infinityfreeapp.com/"><strong>Live Laravel Website</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://www.zfinstitutes.com/"><strong>Official ZFI Website</strong></a>
+  &nbsp; · &nbsp;
+  <a href="CHATBOT-KNOWLEDGE.md"><strong>Chatbot Content Guide</strong></a>
+</p>
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+![ZFI Global Footprint](docs/images/global-footprint.png)
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Website and design
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+The Laravel site includes academic program pages, faculty and management profiles, alumni testimonials, student stories, research, training, and contact inquiries. Shared blue and green colors, reusable page headers, responsive layouts, compressed WebP photographs, and SVG artwork keep the design consistent.
 
-## Learning Laravel
+| Explore | Live page |
+| --- | --- |
+| Programs | [Academic pathways](https://zfi.infinityfreeapp.com/programs) |
+| Alumni | [Alumni testimonials](https://zfi.infinityfreeapp.com/alumni) |
+| Student stories | [Student experiences](https://zfi.infinityfreeapp.com/student-stories) |
+| Global Footprint | [Homepage infographic](https://zfi.infinityfreeapp.com/#global-footprint) |
+| Contact | [Contact and admissions inquiries](https://zfi.infinityfreeapp.com/contact-us) |
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+### Alumni testimonials
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+Circular portraits, profile details, quotes, and accessible slider controls.
 
-## Laravel Sponsors
+![Alumni testimonial page](docs/images/alumni-testimonials.png)
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+### Student story pages
 
-### Premium Partners
+A clear reading layout with student information, story text, quotations, and related stories.
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+![Student story page](docs/images/student-story.png)
 
-## Contributing
+## Local setup
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+Requires PHP 8.2 or newer, Composer, and a supported database. Public front-end assets are included.
 
-## Code of Conduct
+```sh
+composer install
+cp .env.example .env
+php artisan key:generate
+```
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+On Windows, copy `.env.example` to `.env` in your editor or with PowerShell. Set `APP_URL` and database settings in the private `.env`, then:
 
-## Security Vulnerabilities
+```sh
+php artisan migrate
+php artisan db:seed --class=ChatbotKnowledgeSeeder
+php artisan serve
+```
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+`DemoContentSeeder` optionally adds fictional demonstration profiles. Review seeders before running them on an existing production database. Preserve the existing `APP_KEY` when updating an installed site.
 
-## License
+## Edit the chatbot
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Edit [`database/data/chatbot-knowledge.json`](database/data/chatbot-knowledge.json). It contains approved FAQ answers, question variants, source-page paths, and website information. Saved changes are read on the next request. Upload this file to `/htdocs/database/data/` to update InfinityFree; a local edit does not automatically update hosting.
+
+Read [the content guide](CHATBOT-KNOWLEDGE.md) for examples. Exact FAQ matches return the approved answer. Other questions use website content search, with optional OpenAI generation when enabled and API credit is available.
+
+Keep API keys in the private `.env`. Do not place credentials or private student information in the knowledge file. Current records include explicitly identified sample profiles and stories.
+
+## Customize pages and images
+
+| File or directory | Purpose |
+| --- | --- |
+| `config/page_headers.php` | Page titles, descriptions, and banner mapping |
+| `config/site.php` | Website links and Global Footprint figures |
+| `public/templates/assets/css/theme-polish.css` | Shared blue/green theme and latest component styling |
+| `public/templates/assets/css/pages/` | Page-specific CSS |
+| `public/templates/images/banners/modern/` | Responsive page banners in WebP |
+| `config/media.php` | Optimized image mappings |
+| `resources/views/layouts/home/` | Shared header, footer, homepage sections, and chatbot |
+| `resources/views/pages/templates/` | Public page templates |
+
+Use relevant banner images from the existing page mapping. Keep photographs in compressed WebP and vector artwork in SVG. A photograph wrapped in SVG is still a raster image.
+
+## Deployment
+
+See [UPDATED-CODE-README.md](UPDATED-CODE-README.md) for the current deployment and application paths. Serve Laravel from `public/` and keep private environment files, runtime caches, and dependencies out of Git. InfinityFree uses the existing root rewrite configuration and uploaded Composer dependencies.
